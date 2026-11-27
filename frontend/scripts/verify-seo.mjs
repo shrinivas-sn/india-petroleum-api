@@ -2,10 +2,12 @@
 // Checks what a site actually ships to crawlers, for any stack.
 //   Build:  node scripts/verify-seo.mjs --dist dist
 //   Live:   node scripts/verify-seo.mjs --live https://www.example.com
+//   Page:   node scripts/verify-seo.mjs --page https://www.example.com/a-page (can it be indexed?)
 // Errors exit 1 (add --report-only to never fail). Warnings never fail.
 
+import { spawnSync } from 'node:child_process';
 import { existsSync, readFileSync, statSync } from 'node:fs';
-import { join, resolve, sep } from 'node:path';
+import { dirname, join, resolve, sep } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { parseArgs } from 'node:util';
 
@@ -13,13 +15,22 @@ const TITLE_MAX = 60;
 const DESCRIPTION_MIN = 50;
 const DESCRIPTION_MAX = 160;
 const IMAGE_KB = 300;
-const SEARCH_BOTS = ['Googlebot', 'Bingbot', 'OAI-SearchBot', 'PerplexityBot'];
+const MAX_HOPS = 5;
+const SEARCH_BOTS =['Googlebot', 'Bingbot', 'OAI-SearchBot', 'PerplexityBot'];
 const ONE_PER_PAGE = ['og:title', 'og:description', 'og:type', 'og:url', 'og:image', 'twitter:card', 'twitter:title', 'twitter:description', 'twitter:image'];
 const ATTRS = String.raw`((?:[^>"']|"[^"]*"|'[^']*')*)`;
 // Google's recommended Article properties. dateModified is left out on purpose: it belongs
 // only when a post really changed, so its absence is not a gap.
 const ARTICLE_TYPES = ['Article', 'BlogPosting', 'NewsArticle'];
 const ARTICLE_FIELDS = ['headline', 'author', 'datePublished', 'image'];
+// hreflang form, from https://developers.google.com/search/docs/specialty/international/localized-versions
+// (read 11/11/2026): an ISO 639-1 language code, optionally an ISO 15924 script, optionally an
+// ISO 3166-1 alpha-2 region; case-insensitive; x-default is reserved; es-419 is not supported.
+// Each version lists itself, and two pages that do not both point to each other are ignored.
+const HREFLANG = /^(x-default|[a-z]{2}(-[a-z]{4})?(-[a-z]{2})?)$/i;
+// Viewport, from https://developer.chrome.com/docs/lighthouse/best-practices/viewport (read
+// 11/11/2026; Google Search's mobile pages do not name the tag): a meta viewport tag in the
+// head whose content includes width=.
 const NAMED = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
 
 function decode(text) {
@@ -89,6 +100,9 @@ export function parsePage(html) {
     canonicals: tags(headHtml, 'link')
       .filter((link) => (link.rel || '').toLowerCase().split(/\s+/).includes('canonical'))
       .map((link) => (link.href ?? '').trim()),
+    alternates: tags(headHtml, 'link')
+      .filter((link) => (link.rel || '').toLowerCase().split(/\s+/).includes('alternate') && Object.hasOwn(link, 'hreflang'))
+      .map((link) => ({ hreflang: link.hreflang.trim(), href: (link.href ?? '').trim() })),
     jsonLd,
     h1Count: tags(bodyHtml, 'h1').length,
     hrefs: anchors.map((anchor) => anchor.href).filter((href) => href !== undefined),
@@ -99,7 +113,7 @@ export function parsePage(html) {
   };
 }
 
-export function checkPage(html, { url, home }) {
+export function checkPage(html, { url, home, requireTypes = [] }) {
   const page = parsePage(html);
   const errors = [];
   const warnings = [];
@@ -155,11 +169,29 @@ export function checkPage(html, { url, home }) {
       const missing = ARTICLE_FIELDS.filter((field) => node[field] == null || node[field] === '');
       if (missing.length) warnings.push(`${node['@type']} JSON-LD has no ${missing.join(', ')} (recommended, not required)`);
     }
+    for (const { type, fields } of requireTypes) {
+      for (const node of jsonLdNodes(data)) {
+        if (![].concat(node['@type'] ?? []).includes(type)) continue;
+        const missing = fields.filter((field) => node[field] == null || node[field] === '');
+        if (missing.length) warnings.push(`${type} JSON-LD has no ${missing.join(', ')} (required by --require-type)`);
+      }
+    }
   });
   if (home && page.jsonLd.length === 0) warnings.push('no JSON-LD on the home page (WebSite, Person or Organization)');
 
   if (page.h1Count !== 1) warnings.push(`${page.h1Count} <h1> elements (expected 1)`);
   if (!page.lang) warnings.push('no lang attribute on <html>');
+  const viewport = page.meta('viewport')[0];
+  if (viewport === undefined) warnings.push('no viewport meta tag, so phones may show a zoomed-out desktop layout');
+  else if (!/width\s*=/i.test(viewport)) warnings.push(`the viewport meta tag has no width= (content="${viewport}")`);
+
+  for (const { hreflang } of page.alternates) {
+    if (!HREFLANG.test(hreflang)) errors.push(`hreflang "${hreflang}" is not a language code, language-script or language-region code, or x-default`);
+  }
+  const alternates = [...new Set(page.alternates
+    .filter((link) => URL.canParse(link.href, url))
+    .map((link) => normalize(new URL(link.href, url).href)))];
+  if (page.alternates.length && !alternates.includes(normalize(url))) warnings.push('the hreflang set does not list this page itself');
   if (page.missingAlt > 0) warnings.push(`${page.missingAlt} img elements without an alt attribute (use alt="" for decorative images)`);
 
   const root = normalize(new URL('/', url).href);
@@ -178,7 +210,7 @@ export function checkPage(html, { url, home }) {
     .map((link) => normalize(link.href))
     .filter((link) => link !== self))];
 
-  return { url, errors, warnings, notes, title, description, images: page.images, links: outbound };
+  return { url, errors, warnings, notes, title, description, images: page.images, links: outbound, alternates };
 }
 
 function parseRobots(text) {
@@ -207,12 +239,46 @@ function parseRobots(text) {
       inRules = true;
       if (field === 'disallow' && value === '/' && agents.includes('*')) blocksAll = true;
       if (group && value === '/') group[field === 'allow' ? 'allowRoot' : 'disallowRoot'] = true;
+      // An empty value matches no path (RFC 9309 gives path patterns only).
+      if (group && value) (group.rules ??= []).push({ allow: field === 'allow', pattern: value });
     }
   }
   // A * group never names a bot; the whole-site error covers it.
   const blockedBots = SEARCH_BOTS.filter((bot) => groups.some((entry) => entry.disallowRoot && !entry.allowRoot
     && entry.agents.some((agent) => agent.toLowerCase() === bot.toLowerCase())));
-  return { sitemaps, blocksAll, blockedBots };
+  return { sitemaps, blocksAll, blockedBots, groups };
+}
+
+// RFC 9309 (https://www.rfc-editor.org/rfc/rfc9309.html, read 11/11/2026): groups that name
+// the same agent (any case) combine; the longest matching rule wins and allow wins a tie
+// (2.2.2); * matches any characters and a final $ ends the pattern (2.2.3).
+function ruleMatches(pattern, path) {
+  const anchored = pattern.endsWith('$');
+  const body = anchored ? pattern.slice(0, -1) : pattern;
+  const source = body.split('*').map((part) => part.replace(/[.+?^${}()|[\]\\]/g, '\\$&')).join('.*');
+  return new RegExp(`^${source}${anchored ? '$' : ''}`).test(path);
+}
+
+function robotsBlocks({ groups }, path) {
+  const byAgent = new Map();
+  for (const group of groups) {
+    for (const agent of group.agents) {
+      const key = agent.toLowerCase();
+      const entry = byAgent.get(key) || { agent, rules: [] };
+      entry.rules.push(...(group.rules || []));
+      byAgent.set(key, entry);
+    }
+  }
+  const blocks = [];
+  for (const { agent, rules } of byAgent.values()) {
+    let best = null;
+    for (const rule of rules) {
+      if (!ruleMatches(rule.pattern, path)) continue;
+      if (!best || rule.pattern.length > best.pattern.length || (rule.pattern.length === best.pattern.length && rule.allow)) best = rule;
+    }
+    if (best && !best.allow) blocks.push({ agent, rule: `Disallow: ${best.pattern}` });
+  }
+  return blocks.sort((a, b) => (b.agent === '*') - (a.agent === '*'));
 }
 
 function parseSitemap(xml) {
@@ -239,7 +305,7 @@ async function readSitemaps(get, roots) {
   return { entries, found };
 }
 
-async function audit({ target, origin, get, probe404, imageSize, imageKb }) {
+async function audit({ target, origin, get, probe404, imageSize, imageKb, requireTypes }) {
   const site = { errors: [], warnings: [] };
 
   const robots = await get(`${origin}/robots.txt`);
@@ -269,6 +335,13 @@ async function audit({ target, origin, get, probe404, imageSize, imageKb }) {
 
   const pages = [];
   const seen = new Set();
+  // Every URL is fetched once: sitemap pages, then the internal links they carry.
+  const fetched = new Map();
+  const fetchOnce = async (url) => {
+    const key = normalize(url);
+    if (!fetched.has(key)) fetched.set(key, await get(url));
+    return fetched.get(key);
+  };
   for (const { loc } of entries) {
     if (seen.has(normalize(loc))) continue;
     seen.add(normalize(loc));
@@ -277,11 +350,15 @@ async function audit({ target, origin, get, probe404, imageSize, imageKb }) {
       issue('sitemap entry is not an absolute URL');
       continue;
     }
-    const res = await get(loc);
+    const res = await fetchOnce(loc);
     if (res.status >= 300 && res.status < 400) issue(`redirects to ${res.location}; list the final URL in the sitemap`);
     else if (res.status === 404) issue('listed in the sitemap but not found (404)');
     else if (res.status !== 200) issue(`returns status ${res.status || res.error}`);
-    else pages.push(checkPage(res.text, { url: loc, home: new URL(loc).pathname === '/' }));
+    else {
+      const checked = checkPage(res.text, { url: loc, home: new URL(loc).pathname === '/', requireTypes });
+      if (/\bnoindex\b/i.test(res.robotsTag || '')) checked.errors.push(`the X-Robots-Tag header says noindex (${res.robotsTag}) but the sitemap lists this URL`);
+      pages.push(checked);
+    }
   }
 
   const missing404 = await probe404();
@@ -292,6 +369,39 @@ async function audit({ target, origin, get, probe404, imageSize, imageKb }) {
   const linked = new Set(loaded.flatMap((page) => page.links));
   for (const page of loaded) {
     if (new URL(page.url).pathname !== '/' && !linked.has(normalize(page.url))) page.warnings.push('no other page in the sitemap links here');
+  }
+
+  const linkedFrom = new Map();
+  for (const page of loaded) {
+    for (const link of page.links) linkedFrom.set(link, [...(linkedFrom.get(link) || []), page.url]);
+  }
+  const isRedirect = (res) => res.status >= 300 && res.status < 400 && res.location;
+  for (const [link, from] of linkedFrom) {
+    const source = `(linked from ${from.join(', ')})`;
+    let res = await fetchOnce(link);
+    let url = link;
+    let hops = 0;
+    while (isRedirect(res) && hops < MAX_HOPS) {
+      hops += 1;
+      url = new URL(res.location, url).href;
+      res = await fetchOnce(url);
+    }
+    if (isRedirect(res)) site.warnings.push(`internal link to ${link} redirects more than ${MAX_HOPS} times ${source}`);
+    else if (hops === 1) site.warnings.push(`internal link to ${link} redirects to ${url}; link to the final URL ${source}`);
+    else if (hops > 1) site.warnings.push(`internal link to ${link} redirects ${hops} times before a final answer; link to the final URL ${source}`);
+    else if (res.status !== 200) site.errors.push(`internal link to ${link} returns ${res.status || res.error} ${source}`);
+  }
+
+  // Return links: only alternates this run loaded can be checked.
+  const byUrl = new Map(loaded.map((page) => [normalize(page.url), page]));
+  for (const page of loaded) {
+    const self = normalize(page.url);
+    for (const alt of page.alternates || []) {
+      const other = byUrl.get(alt);
+      if (alt !== self && other && !(other.alternates || []).includes(self)) {
+        page.warnings.push(`hreflang alternate ${alt} does not link back to this page, so Google may ignore the pair`);
+      }
+    }
   }
 
   for (const field of ['title', 'description']) {
@@ -327,7 +437,23 @@ function fileFor(root, pathname) {
   return candidates.find((file) => (file === root || file.startsWith(root + sep)) && existsSync(file) && statSync(file).isFile());
 }
 
-export function runBuild({ dist, imageKb = IMAGE_KB }) {
+// The skill keeps a site's seo/ folder out of git. Outside a git repository: no finding.
+function seoGitWarnings(dir) {
+  const top = spawnSync('git', ['-C', dir, 'rev-parse', '--show-toplevel'], { encoding: 'utf8' });
+  if (top.status !== 0) return [];
+  const git = (...args) => spawnSync('git', ['-C', top.stdout.trim(), ...args], { encoding: 'utf8' });
+  const warnings = [];
+  // --no-index: a tracked file still counts as ignored when .gitignore names it.
+  if (git('check-ignore', '-q', '--no-index', 'seo/plan.md').status === 1) {
+    warnings.push('seo/ is not git-ignored in this repository; add a seo/ line to .gitignore');
+  }
+  const tracked = git('ls-files', 'seo');
+  const count = tracked.status === 0 ? tracked.stdout.split('\n').filter(Boolean).length : 0;
+  if (count) warnings.push(`git tracks ${count} ${count === 1 ? 'file' : 'files'} under seo/; untracking ${count === 1 ? 'it' : 'them'} is the owner's call`);
+  return warnings;
+}
+
+export function runBuild({ dist, imageKb = IMAGE_KB, requireTypes = [] }) {
   const root = resolve(dist);
   // Sitemap URLs carry the production domain; files are found by path alone.
   const get = async (url) => {
@@ -344,6 +470,10 @@ export function runBuild({ dist, imageKb = IMAGE_KB }) {
       return file ? statSync(file).size : 0;
     },
     imageKb,
+    requireTypes,
+  }).then((result) => {
+    result.site.warnings.push(...seoGitWarnings(dirname(root)));
+    return result;
   });
 }
 
@@ -351,9 +481,14 @@ function liveGetter(fetchImpl) {
   return async (url) => {
     try {
       const res = await fetchImpl(url, { redirect: 'manual', headers: { 'user-agent': 'Mozilla/5.0 (compatible; verify-seo)' } });
-      return { status: res.status, text: res.status === 200 ? await res.text() : '', location: res.headers.get('location') || '' };
+      return {
+        status: res.status,
+        text: res.status === 200 ? await res.text() : '',
+        location: res.headers.get('location') || '',
+        robotsTag: res.headers.get('x-robots-tag') || '',
+      };
     } catch (err) {
-      return { status: 0, text: '', location: '', error: err.message };
+      return { status: 0, text: '', location: '', robotsTag: '', error: err.message };
     }
   };
 }
@@ -375,13 +510,14 @@ export async function hostChecks(site, fetchImpl = fetch) {
   return warnings;
 }
 
-export async function runLive({ site, fetchImpl = fetch }) {
+export async function runLive({ site, fetchImpl = fetch, requireTypes = [] }) {
   const origin = new URL(site).origin;
   const get = liveGetter(fetchImpl);
   const result = await audit({
     target: `live ${origin}`,
     origin,
     get,
+    requireTypes,
     probe404: async () => {
       const res = await get(`${origin}/__verify-seo-${Date.now().toString(36)}`);
       if (res.status === 404 || res.status === 410) return null;
@@ -393,8 +529,45 @@ export async function runLive({ site, fetchImpl = fetch }) {
   return result;
 }
 
+// One URL: everything that can keep it out of the index, as a crawler receives it.
+export async function runPage({ url, fetchImpl = fetch }) {
+  const target = new URL(url);
+  const get = liveGetter(fetchImpl);
+  const errors = [];
+  const warnings = [];
+
+  const res = await get(url);
+  if (res.status >= 300 && res.status < 400) errors.push(`returns ${res.status}, a redirect to ${res.location || '(no Location header)'}`);
+  else if (res.status !== 200) errors.push(`returns status ${res.status || res.error}`);
+  else {
+    if (/\bnoindex\b/i.test(res.robotsTag)) errors.push(`the X-Robots-Tag header says noindex (${res.robotsTag})`);
+    const page = parsePage(res.text);
+    const robots = [...page.meta('robots'), ...page.meta('googlebot')].join(',').toLowerCase();
+    if (/\bnoindex\b/.test(robots)) errors.push('a robots meta tag says noindex');
+    for (const canonical of page.canonicals) {
+      if (normalize(canonical) !== normalize(url)) errors.push(`canonical points to ${canonical}, not to this page`);
+    }
+  }
+
+  const path = `${target.pathname}${target.search}`;
+  const robotsFile = await get(`${target.origin}/robots.txt`);
+  let roots = [];
+  if (robotsFile.status === 200) {
+    const parsed = parseRobots(robotsFile.text);
+    for (const { agent, rule } of robotsBlocks(parsed, path)) errors.push(`robots.txt blocks ${path} for ${agent} (${rule})`);
+    roots = parsed.sitemaps;
+  }
+  const tried = [...new Set([...roots, `${target.origin}/sitemap.xml`])];
+  const { entries, found } = await readSitemaps(get, tried);
+  if (!entries.some((entry) => normalize(entry.loc) === normalize(url))) {
+    warnings.push(`no sitemap lists this URL (read ${found} of ${tried.join(', ')})`);
+  }
+
+  return { target: `page ${url}`, scope: 'one URL', site: { errors: [], warnings: [] }, pages: [{ url, errors, warnings, notes: [] }] };
+}
+
 export function format(result) {
-  const lines = [`verify-seo: ${result.target}, ${result.pages.length} pages from the sitemap`];
+  const lines = [`verify-seo: ${result.target}, ${result.scope ?? `${result.pages.length} pages from the sitemap`}`];
   const block = (label, { errors, warnings, notes = [] }) => {
     if (!errors.length && !warnings.length) return;
     lines.push('', label);
@@ -411,7 +584,15 @@ export function format(result) {
   return { text: lines.join('\n'), errors, warnings };
 }
 
-const USAGE = 'Usage: verify-seo --dist <dir> | --live <url> [--report-only] [--image-kb 300]';
+const USAGE = 'Usage: verify-seo --dist <dir> | --live <url> | --page <url> [--report-only] [--image-kb 300] [--require-type Type:field,field ...]';
+
+// "Product:name,offers" -> { type: 'Product', fields: ['name', 'offers'] }; null when malformed.
+function parseRequireType(value) {
+  const match = value.match(/^([^:\s]+):(.+)$/);
+  if (!match) return null;
+  const fields = match[2].split(',').map((field) => field.trim()).filter(Boolean);
+  return fields.length ? { type: match[1], fields } : null;
+}
 
 export async function main(argv = process.argv.slice(2)) {
   let values;
@@ -421,21 +602,29 @@ export async function main(argv = process.argv.slice(2)) {
       options: {
         dist: { type: 'string' },
         live: { type: 'string' },
+        page: { type: 'string' },
         'report-only': { type: 'boolean', default: false },
         'image-kb': { type: 'string' },
+        'require-type': { type: 'string', multiple: true, default: [] },
       },
     }));
   } catch (err) {
     console.error(`${err.message}\n${USAGE}`);
     return 2;
   }
-  if (Boolean(values.dist) === Boolean(values.live)) {
+  if ([values.dist, values.live, values.page].filter(Boolean).length !== 1) {
     console.error(USAGE);
     return 2;
   }
-  const result = values.dist
-    ? await runBuild({ dist: values.dist, imageKb: Number(values['image-kb'] ?? IMAGE_KB) })
-    : await runLive({ site: values.live });
+  const requireTypes = values['require-type'].map(parseRequireType);
+  if (requireTypes.includes(null)) {
+    console.error(`--require-type takes Type:field,field\n${USAGE}`);
+    return 2;
+  }
+  let result;
+  if (values.dist) result = await runBuild({ dist: values.dist, imageKb: Number(values['image-kb'] ?? IMAGE_KB), requireTypes });
+  else if (values.live) result = await runLive({ site: values.live, requireTypes });
+  else result = await runPage({ url: values.page });
   const report = format(result);
   console.log(report.text);
   if (report.errors && !values['report-only']) {

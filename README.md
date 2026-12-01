@@ -57,3 +57,9 @@ cd frontend && npm install && npm run build   # portal into frontend/dist, serve
 ## Status
 
 The fuel module is live at https://india-petroleum-api.vercel.app (deployed from the local source with the Vercel CLI). New data reaches it without a deploy, because the API reads the repository. The Vercel project is not yet linked to this GitHub repository, so a code change needs `vercel deploy --prod`; what is left, and who does it, is in `docs/GO-LIVE.md`. Monthly petroleum statistics (consumption, production and trade from data.gov.in) are not built. `docs/DECISIONS.md` records why the code looks the way it does, and `docs/DATA-NOTES.md` records how PPAC's file is read and checked.
+
+## Licence
+
+- **Code:** Licensed under the [MIT License](LICENSE).
+- **Dataset:** PPAC terms: material may be reproduced free of charge if reproduced accurately, not in a misleading context, and with the source prominently acknowledged (https://ppac.gov.in/terms-conditions). Keep `meta.attribution` with any republished figures.
+

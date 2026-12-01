@@ -6,9 +6,19 @@ import { renderToString } from 'react-dom/server';
 import { MemoryRouter } from 'react-router-dom';
 import { createServer, loadEnv } from 'vite';
 import { resolveSiteUrl } from './site-url.mjs';
+import {
+  buildBreadcrumbListJsonLd,
+  buildLlmsFullTxt,
+  buildLlmsTxt,
+  buildOpenApiSpec,
+  buildTechArticleJsonLd,
+  stripHtml,
+} from './geo.mjs';
 
 const projectDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const distDir = path.join(projectDir, 'dist');
+const manifest = JSON.parse(await fs.readFile(path.join(projectDir, '..', 'api.json'), 'utf8'));
+const buildDate = '2026-12-01';
 
 const fileEnv = loadEnv('production', projectDir, '');
 const siteUrl = resolveSiteUrl(process.env, fileEnv);
@@ -36,10 +46,10 @@ try {
   // client-side navigation cannot drift apart.
   const mainPages = [
     { route: '/', file: path.join(distDir, 'index.html'), includeWebApi: true },
-    { route: '/docs', file: path.join(distDir, 'docs', 'index.html') },
-    { route: '/playground', file: path.join(distDir, 'playground', 'index.html') },
-    { route: '/guides', file: path.join(distDir, 'guides', 'index.html') },
-    { route: '/status', file: path.join(distDir, 'status', 'index.html') },
+    { route: '/docs', file: path.join(distDir, 'docs', 'index.html'), includeWebApi: true, breadcrumbLabel: 'API Documentation' },
+    { route: '/playground', file: path.join(distDir, 'playground', 'index.html'), breadcrumbLabel: 'Playground' },
+    { route: '/guides', file: path.join(distDir, 'guides', 'index.html'), breadcrumbLabel: 'Guides' },
+    { route: '/status', file: path.join(distDir, 'status', 'index.html'), breadcrumbLabel: 'Status' },
   ].map((page) => ({ ...page, ...PAGE_META[page.route] }));
 
   const guidePages = GUIDES.map((guide) => ({
@@ -47,20 +57,19 @@ try {
     file: path.join(distDir, 'guides', guide.id, 'index.html'),
     title: guide.seoTitle || guide.title,
     description: guide.summary,
-    article: {
-      '@context': 'https://schema.org',
-      '@type': 'TechArticle',
-      headline: guide.title,
-      description: guide.summary,
-      datePublished: guide.date,
-      inLanguage: 'en-IN',
-      author: { '@type': 'Organization', name: SITE_NAME },
-      publisher: { '@type': 'Organization', name: SITE_NAME },
-      ...(siteUrl ? { mainEntityOfPage: `${siteUrl}/guides/${guide.id}`, image: `${siteUrl}/og-image.png` } : {}),
-    },
+    guide,
+    breadcrumbLabel: guide.title,
+    article: buildTechArticleJsonLd({
+      guide,
+      siteName: SITE_NAME,
+      siteUrl: siteUrl || '',
+      buildDate,
+    }),
   }));
 
   const allPages = [...mainPages, ...guidePages];
+  let docsBody = '';
+  const guideBodies = [];
 
   /** Applies every shared head transformation for one page. */
   function renderHead(html, page) {
@@ -99,12 +108,28 @@ try {
       }
     }
 
-    // The WebAPI description belongs on the API landing page only.
+    // The WebAPI description belongs on the landing and docs pages only.
     if (!page.includeWebApi || !siteUrl) {
       set(/[ \t]*<!--WEBAPI-LD-START-->[\s\S]*?<!--WEBAPI-LD-END-->\n?/, '');
+    } else {
+      set(/\s*<!--WEBAPI-LD-(?:START|END)-->/g, '');
     }
-    if (page.article) {
-      set('</head>', `  <script type="application/ld+json">${JSON.stringify(page.article)}</script>\n  </head>`);
+    const extraLd = [];
+    if (page.article) extraLd.push(page.article);
+    if (page.breadcrumbLabel) {
+      extraLd.push(
+        buildBreadcrumbListJsonLd({
+          route: page.route,
+          label: page.breadcrumbLabel,
+          siteUrl: siteUrl || '',
+        }),
+      );
+    }
+    if (extraLd.length) {
+      const ldScripts = extraLd
+        .map((obj) => `  <script type="application/ld+json">${JSON.stringify(obj)}</script>`)
+        .join('\n');
+      set('</head>', `${ldScripts}\n  </head>`);
     }
     return output.replace(/__SITE_URL__/g, siteUrl || '');
   }
@@ -119,7 +144,10 @@ try {
     );
 
   for (const page of allPages) {
-    const html = renderHead(template.replace('<div id="root"></div>', `<div id="root">${render(page.route)}</div>`), page);
+    const body = render(page.route);
+    if (page.route === '/docs') docsBody = stripHtml(body);
+    if (page.guide) guideBodies.push({ id: page.guide.id, title: page.guide.title, text: stripHtml(body) });
+    const html = renderHead(template.replace('<div id="root"></div>', `<div id="root">${body}</div>`), page);
     await fs.mkdir(path.dirname(page.file), { recursive: true });
     await fs.writeFile(page.file, html);
   }
@@ -151,12 +179,22 @@ try {
     await fs.rm(path.join(distDir, 'robots.txt'), { force: true });
   }
 
+  const geoPortalUrl = siteUrl || manifest.deploy.portal_url;
+  await fs.writeFile(
+    path.join(distDir, 'llms.txt'),
+    buildLlmsTxt({ manifest, guides: GUIDES, portalUrl: geoPortalUrl }),
+  );
+  await fs.writeFile(
+    path.join(distDir, 'llms-full.txt'),
+    buildLlmsFullTxt({ manifest, guides: GUIDES, portalUrl: geoPortalUrl, docsBody, guideBodies }),
+  );
+  await fs.writeFile(
+    path.join(distDir, 'openapi.json'),
+    `${JSON.stringify(buildOpenApiSpec({ manifest }), null, 2)}\n`,
+  );
+
   console.log(
-    `[prerender] Rendered ${allPages.length} pages and 404.html. ${
-      siteUrl
-        ? `Canonical origin ${siteUrl}; sitemap.xml and robots.txt written.`
-        : 'No SITE_URL set: canonical tags, sitemap.xml and robots.txt were omitted.'
-    }`,
+    `[prerender] Rendered ${allPages.length} pages, 404.html, llms.txt, llms-full.txt and openapi.json.`,
   );
 } finally {
   await vite.close();

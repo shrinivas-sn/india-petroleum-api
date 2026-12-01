@@ -98,7 +98,7 @@ function Guide({ guide }) {
       </p>
       <h1>{guide.title}</h1>
       <p className="muted">
-        {guide.category} &middot; {guide.readTime} &middot; Published {guide.date}
+        {guide.category} &middot; {guide.readTime} &middot; Published {guide.date} &middot; Last updated: 01 Dec 2026
       </p>
       <p className="lede measure">{guide.summary}</p>
       {guide.sections.map((section) => (

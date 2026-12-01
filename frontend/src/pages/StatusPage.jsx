@@ -50,7 +50,8 @@ export default function StatusPage() {
       <h1>Status</h1>
       <p className="measure">
         The service check runs in your browser against this site&rsquo;s own API.{' '}
-        {live.state === 'up' ? 'The figures below are live.' : 'Until it answers, the figures are those from the last build.'}
+        {live.state === 'up' ? 'The figures below are live.' : 'Until it answers, the figures are those from the last build.'}{' '}
+        Last updated: 01 Dec 2026.
       </p>
 
       <dl className="facts">

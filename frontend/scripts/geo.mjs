@@ -18,8 +18,66 @@ export function stripHtml(html) {
     .trim();
 }
 
-export function buildLlmsTxt({ manifest, guides = [], portalUrl }) {
-  const portal = (portalUrl || manifest?.deploy?.portal_url || '').replace(/\/+$/, '');
+export function personNode(identity) {
+  const p = identity.person;
+  return { '@type': 'Person', '@id': p.id, name: p.name, url: p.url, sameAs: p.sameAs };
+}
+
+export function personRef(identity) {
+  const p = identity.person;
+  return { '@type': 'Person', '@id': p.id, name: p.name, url: p.url };
+}
+
+export function jsonLdScript(obj) {
+  return `<script type="application/ld+json">${JSON.stringify(obj).replace(/</g, '\\u003c')}</script>`;
+}
+
+export function buildWebApiGraph({ identity, manifest }) {
+  const p = identity.person;
+  const project = identity.project;
+  const portal = (project.portal || manifest?.deploy?.portal_url || '').replace(/\/+$/, '');
+  const repo = (project.repo || manifest?.repo || '').replace(/\/+$/, '');
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      personNode(identity),
+      {
+        '@type': 'WebAPI',
+        '@id': `${portal}/#webapi`,
+        name: project.name,
+        description: manifest?.one_liner || '',
+        url: portal,
+        documentation: `${portal}/docs`,
+        termsOfService: `${repo}/blob/main/LICENSE`,
+        provider: { '@id': p.id },
+      },
+    ],
+  };
+}
+
+export function buildAboutPageGraph({ identity, about, title }) {
+  const p = identity.person;
+  const portal = (identity.project.portal || '').replace(/\/+$/, '');
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      personNode(identity),
+      {
+        '@type': 'AboutPage',
+        '@id': `${portal}/about#page`,
+        url: `${portal}/about`,
+        name: title,
+        description: about.summary,
+        about: { '@id': `${portal}/#webapi` },
+        author: { '@id': p.id },
+        dateModified: about.updated,
+      },
+    ],
+  };
+}
+
+export function buildLlmsTxt({ manifest, guides = [], portalUrl, identity }) {
+  const portal = (portalUrl || identity?.project?.portal || manifest?.deploy?.portal_url || '').replace(/\/+$/, '');
   const apiBase = (manifest?.deploy?.api_base_url || portal).replace(/\/+$/, '');
   const apiRoutes = (manifest?.routes || []).filter((r) => r.kind === 'api');
 
@@ -40,8 +98,8 @@ export function buildLlmsTxt({ manifest, guides = [], portalUrl }) {
     '',
     '## Data',
     '',
-    `- Source: ${manifest.source?.name || ''}${manifest.source?.url ? ` (${manifest.source.url})` : ''}`,
-    `- Licence: ${manifest.source?.license || 'MIT'}`,
+    `- Source: ${manifest.source?.name || ''} (${manifest.source?.url || ''})`,
+    `- Licence: ${manifest.source?.license || ''}`,
   ];
 
   if (Array.isArray(manifest.not_provided) && manifest.not_provided.length > 0) {
@@ -51,20 +109,35 @@ export function buildLlmsTxt({ manifest, guides = [], portalUrl }) {
     }
   }
 
+  if (identity?.person && identity?.project) {
+    lines.push(
+      '',
+      '## About',
+      '',
+      `- [About this API and how to contact the maintainer](${portal}/about): Why it exists, how the data is made, and how to report bugs, data errors or feature requests`,
+      `- Maintainer: ${identity.person.name} (${identity.person.url})`,
+      `- Source code: ${identity.project.repo}`,
+    );
+  }
+
   return `${lines.join('\n')}\n`;
 }
 
-export function buildLlmsFullTxt({ manifest, guides = [], portalUrl, docsBody = '', guideBodies = [] }) {
-  const header = buildLlmsTxt({ manifest, guides, portalUrl }).trimEnd();
+export function buildLlmsFullTxt({ manifest, guides = [], portalUrl, docsBody = '', guideBodies = [], identity, aboutBody = '' }) {
+  const header = buildLlmsTxt({ manifest, guides, portalUrl, identity }).trimEnd();
   const sections = [header, '', '---', '', '## Documentation Page (/docs)', '', docsBody.trim()];
   for (const g of guideBodies) {
     sections.push('', '---', '', `## Guide: ${g.title} (/guides/${g.id})`, '', g.text.trim());
   }
+  if (aboutBody && aboutBody.trim()) {
+    sections.push('', '---', '', '## About', '', aboutBody.trim());
+  }
   return `${sections.join('\n')}\n`;
 }
 
-export function buildOpenApiSpec({ manifest }) {
+export function buildOpenApiSpec({ manifest, identity }) {
   const apiBase = (manifest?.deploy?.api_base_url || manifest?.deploy?.portal_url || '').replace(/\/+$/, '');
+  const portal = (identity?.project?.portal || manifest?.deploy?.portal_url || '').replace(/\/+$/, '');
   const apiRoutes = (manifest?.routes || []).filter((r) => r.kind === 'api');
 
   const queryParamsByPath = new Map();
@@ -128,6 +201,15 @@ export function buildOpenApiSpec({ manifest }) {
       version: '1.0.0',
       description: manifest.one_liner,
       license: { name: manifest.source?.license || 'MIT' },
+      ...(identity
+        ? {
+            contact: {
+              name: identity.person.name,
+              url: `${portal}/about#contact`,
+              email: identity.contact.primaryEmail,
+            },
+          }
+        : {}),
     },
     servers: [{ url: apiBase }],
     paths,
@@ -162,17 +244,18 @@ export function buildOpenApiSpec({ manifest }) {
   };
 }
 
-export function buildTechArticleJsonLd({ guide, siteName, siteUrl, buildDate }) {
+export function buildTechArticleJsonLd({ guide, siteName, siteUrl, buildDate, identity }) {
+  const actor = identity ? personRef(identity) : { '@type': 'Organization', name: siteName };
   return {
     '@context': 'https://schema.org',
     '@type': 'TechArticle',
     headline: guide.title,
     description: guide.summary,
-    datePublished: guide.date || '2026-10-24',
+    datePublished: guide.date,
     dateModified: buildDate,
     inLanguage: 'en-IN',
-    author: { '@type': 'Organization', name: siteName },
-    publisher: { '@type': 'Organization', name: siteName },
+    author: actor,
+    publisher: actor,
     ...(siteUrl ? { mainEntityOfPage: `${siteUrl}/guides/${guide.id}`, image: `${siteUrl}/og-image.png` } : {}),
   };
 }

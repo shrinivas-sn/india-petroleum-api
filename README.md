@@ -63,3 +63,8 @@ The fuel module is live at https://india-petroleum-api.vercel.app (deployed from
 - **Code:** Licensed under the [MIT License](LICENSE).
 - **Dataset:** PPAC terms: material may be reproduced free of charge if reproduced accurately, not in a misleading context, and with the source prominently acknowledged (https://ppac.gov.in/terms-conditions). Keep `meta.attribution` with any republished figures.
 
+<!-- identity:start -->
+## Built by
+
+Built and maintained by [Shrinivas Nemagoudar](https://www.shrinivasn.com/) ([GitHub](https://github.com/shrinivas-sn)). Why this API exists, and how to report a bug, a data error or a feature request: [About page](https://india-petroleum-api.vercel.app/about).
+<!-- identity:end -->

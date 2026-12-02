@@ -19,7 +19,7 @@ const ENDPOINTS = [
   'GET /v1/meta',
 ];
 const distDir = fileURLToPath(new URL('../../frontend/dist', import.meta.url));
-const PAGES = ['/', '/docs', '/playground', '/status', '/guides'];
+const PAGES = ['/', '/docs', '/playground', '/status', '/guides', '/about'];
 
 export function createApp(options = {}) {
   const app = express();

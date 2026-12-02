@@ -1,3 +1,5 @@
+import about from './about.json' with { type: 'json' };
+
 /**
  * Per-route titles and descriptions: the single source for the prerenderer (static HTML) and
  * the app (client-side navigation), so the two cannot disagree.
@@ -29,6 +31,10 @@ export const PAGE_META = {
     title: 'Status and data freshness | India Petroleum API',
     description:
       'Live service status for the India Petroleum API: newest price date, PPAC table date, days behind, and where the stored data comes from.',
+  },
+  '/about': {
+    title: 'About & Contact | India Petroleum API',
+    description: about.summary,
   },
 };
 

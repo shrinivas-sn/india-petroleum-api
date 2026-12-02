@@ -10,7 +10,7 @@ import { GUIDES } from '../../src/content/guidesData.js';
 
 const dist = (p) => fileURLToPath(new URL(`../../dist/${p}`, import.meta.url));
 const read = (p) => fs.readFileSync(dist(p), 'utf8');
-const ROUTES = ['/', '/docs', '/playground', '/guides', '/status', ...GUIDES.map((g) => `/guides/${g.id}`)];
+const ROUTES = ['/', '/docs', '/playground', '/guides', '/status', '/about', ...GUIDES.map((g) => `/guides/${g.id}`)];
 const fileFor = (route) => (route === '/' ? 'index.html' : `${route.slice(1)}/index.html`);
 const head = (html, re) => re.exec(html)?.[1];
 

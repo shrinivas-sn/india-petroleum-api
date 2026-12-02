@@ -7,17 +7,22 @@ import { MemoryRouter } from 'react-router-dom';
 import { createServer, loadEnv } from 'vite';
 import { resolveSiteUrl } from './site-url.mjs';
 import {
+  buildAboutPageGraph,
   buildBreadcrumbListJsonLd,
   buildLlmsFullTxt,
   buildLlmsTxt,
   buildOpenApiSpec,
   buildTechArticleJsonLd,
+  buildWebApiGraph,
+  jsonLdScript,
   stripHtml,
 } from './geo.mjs';
 
 const projectDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const distDir = path.join(projectDir, 'dist');
 const manifest = JSON.parse(await fs.readFile(path.join(projectDir, '..', 'api.json'), 'utf8'));
+const identity = JSON.parse(await fs.readFile(path.join(projectDir, 'src', 'content', 'identity.json'), 'utf8'));
+const about = JSON.parse(await fs.readFile(path.join(projectDir, 'src', 'content', 'about.json'), 'utf8'));
 const buildDate = '2026-12-01';
 
 const fileEnv = loadEnv('production', projectDir, '');
@@ -50,6 +55,7 @@ try {
     { route: '/playground', file: path.join(distDir, 'playground', 'index.html'), breadcrumbLabel: 'Playground' },
     { route: '/guides', file: path.join(distDir, 'guides', 'index.html'), breadcrumbLabel: 'Guides' },
     { route: '/status', file: path.join(distDir, 'status', 'index.html'), breadcrumbLabel: 'Status' },
+    { route: '/about', file: path.join(distDir, 'about', 'index.html'), breadcrumbLabel: 'About' },
   ].map((page) => ({ ...page, ...PAGE_META[page.route] }));
 
   const guidePages = GUIDES.map((guide) => ({
@@ -64,6 +70,7 @@ try {
       siteName: SITE_NAME,
       siteUrl: siteUrl || '',
       buildDate,
+      identity,
     }),
   }));
 
@@ -112,9 +119,13 @@ try {
     if (!page.includeWebApi || !siteUrl) {
       set(/[ \t]*<!--WEBAPI-LD-START-->[\s\S]*?<!--WEBAPI-LD-END-->\n?/, '');
     } else {
-      set(/\s*<!--WEBAPI-LD-(?:START|END)-->/g, '');
+      set(
+        /[ \t]*<!--WEBAPI-LD-START-->[\s\S]*?<!--WEBAPI-LD-END-->/,
+        `  ${jsonLdScript(buildWebApiGraph({ identity, manifest }))}`,
+      );
     }
     const extraLd = [];
+    if (page.route === '/about') extraLd.push(buildAboutPageGraph({ identity, about }));
     if (page.article) extraLd.push(page.article);
     if (page.breadcrumbLabel) {
       extraLd.push(
@@ -127,7 +138,7 @@ try {
     }
     if (extraLd.length) {
       const ldScripts = extraLd
-        .map((obj) => `  <script type="application/ld+json">${JSON.stringify(obj)}</script>`)
+        .map((obj) => `  ${jsonLdScript(obj)}`)
         .join('\n');
       set('</head>', `${ldScripts}\n  </head>`);
     }
@@ -182,15 +193,15 @@ try {
   const geoPortalUrl = siteUrl || manifest.deploy.portal_url;
   await fs.writeFile(
     path.join(distDir, 'llms.txt'),
-    buildLlmsTxt({ manifest, guides: GUIDES, portalUrl: geoPortalUrl }),
+    buildLlmsTxt({ manifest, guides: GUIDES, portalUrl: geoPortalUrl, identity }),
   );
   await fs.writeFile(
     path.join(distDir, 'llms-full.txt'),
-    buildLlmsFullTxt({ manifest, guides: GUIDES, portalUrl: geoPortalUrl, docsBody, guideBodies }),
+    buildLlmsFullTxt({ manifest, guides: GUIDES, portalUrl: geoPortalUrl, docsBody, guideBodies, identity }),
   );
   await fs.writeFile(
     path.join(distDir, 'openapi.json'),
-    `${JSON.stringify(buildOpenApiSpec({ manifest }), null, 2)}\n`,
+    `${JSON.stringify(buildOpenApiSpec({ manifest, identity }), null, 2)}\n`,
   );
 
   console.log(

@@ -52,9 +52,9 @@ Developers and analysts working with Indian energy data currently face two disco
 - Steps: Opens `/statistics` (from the navbar or homepage), `/playground`, `/docs`, or `/status`; views prerendered latest monthly summary and interactive tables/filters for consumption, production, and import/export by year and product, tries statistics endpoints in `/playground`, and views both feeds' freshness in `/status`.
 - Release: v1
 - Depends on: none
-- Empty, error and edge cases: If the live API fails, `/statistics` retains build-time snapshot figures with a visible notice; empty filter combination shows a clear empty-state message; at mobile (`390px`) tables scroll horizontally within their container with zero page overflow; unknown paths still return 404.
+- Empty, error and edge cases: If the live API fails, `/statistics` retains build-time snapshot figures with a visible notice; empty filter combination shows a clear empty-state message; at mobile (`390px`) tables scroll horizontally within their container with zero page overflow; prerendered JSON-LD/HTML escapes `<` as `\u003c` on external `source_product`/`notes` strings and `/playground` encodes filter inputs via `URLSearchParams`; unknown paths still return 404.
 - Features: none — static React+Vite portal calling the same-origin API
-- Not needed: twice-or-together — read-only browsing; hostile-input — client filters map to fixed API query params and unknown paths render 404; who-may — public read-only portal; data-life — no user-saved data
+- Not needed: twice-or-together — read-only browsing; who-may — public read-only portal; data-life — no user-saved data
 
 ### J6 — Ingest, clean, and validate PPAC monthly petroleum statistics from data.gov.in
 - Who: the scheduled ingestion job (`stats-ingest.yml`) or maintainer running ingest locally

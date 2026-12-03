@@ -45,6 +45,7 @@
 - 2026-12-03 survey: QA mapped & locked J1-1, J2-1, J2-2, J3-1, J3-F1; `wf check` exit 0 across all 5 baseline checks (`usage-report.js` had no separate helper line for the Antigravity subagent). Next: shape.
 - 2026-12-03 shape: drafted Module B journeys `J4`, `J5`, `J6` (`outside-data-api` pack), `## Similar products`, `## Risks`, `## Changes`, and `## Owner said` in `product.md`. Next: specify.
 - 2026-12-03 specify: tech-lead filled `design.md`; QA added all Module B journey/failure/release/profile/pack checks to `checks.json` and marked `http-api/repeat-safe` `na`; `wf lint` clean (`findings: []`). Next: plan-review (`security`, `owner`).
+- 2026-12-03 specify: `owner` plan-review (`e11b2bcb9ef5`) found `none`; `security` plan-review (`e11b2bcb9ef5`) raised 3 major + 2 minor findings; updated `design.md`, `product.md`, and `checks.json` (`d4281363f4b1`). Next: re-review (`security`, `owner`) at `d4281363f4b1`.
 
 ## Problems
 
@@ -57,3 +58,6 @@
 |---|---|---|---|---|---|---|
 | 2026-12-03 | survey | qa | standard | subagent (`qa-write`) | not reported | 3.5 |
 | 2026-12-03 | specify | qa | standard | subagent (`qa-write`) | not reported | 2.8 |
+| 2026-12-03 | specify | reviewer | standard | subagent (`plan-review`: `owner`) | not reported | 0.9 |
+| 2026-12-03 | specify | reviewer | deep | subagent (`plan-review`: `security`) | not reported | 1.9 |
+| 2026-12-03 | specify | qa | standard | subagent (`qa-write` re-edit) | not reported | 0.7 |

@@ -136,7 +136,7 @@
         "user-told",
         "owner-sees"
       ],
-      "says": "WHEN an API caller queries /v1/consumption, /v1/production, /v1/trade, /v1/products, /v1/stats/latest, /v1/meta, or /health without an API key THEN valid filters return JSON with canonical products, normalized units, provisional flags, dataset vintage, PPAC attribution, and owner refresh status, empty valid filters return 200 with count 0, invalid parameters or unknown values return 400 or 404 JSON error envelopes, and existing /v1/prices endpoints stay unchanged",
+      "says": "WHEN an API caller queries /v1/consumption, /v1/production, /v1/trade, /v1/products, /v1/stats/latest, /v1/meta, or /health without an API key THEN valid filters return JSON with canonical products, normalized units, provisional flags, dataset vintage, PPAC attribution, and owner refresh status, empty valid filters return 200 with count 0, invalid parameters or unknown values return 400 or 404 JSON error envelopes, all five new /v1 endpoints enforce express-rate-limit 429 RATE_LIMITED with trust proxy set to 1, and existing /v1/prices endpoints stay unchanged",
       "run": "node --test backend/test/stats-api.test.js backend/test/stats-dataset.test.js",
       "files": [
         "backend/test/stats-api.test.js",
@@ -155,10 +155,11 @@
       "angles": [
         "before-after",
         "outside-fails",
+        "hostile-input",
         "user-told",
         "owner-sees"
       ],
-      "says": "WHEN a developer or analyst opens /statistics, /playground, /docs, or /status in the portal THEN prerendered HTML shows snapshot petroleum statistics before API fetch, interactive filters, units, provisional badges, empty-state messages, and dual-feed freshness status work, an unreachable API keeps snapshot figures with a visible notice, and all existing routes remain intact",
+      "says": "WHEN a developer or analyst opens /statistics, /playground, /docs, or /status in the portal THEN prerendered HTML shows snapshot petroleum statistics before API fetch with less-than characters escaped as \\u003c in inline JSON-LD and state for external source_product or notes strings, /playground builds query strings with URLSearchParams, interactive filters, units, provisional badges, empty-state messages, and dual-feed freshness status work, an unreachable API keeps snapshot figures with a visible notice, and all existing routes remain intact",
       "run": "npm --prefix frontend run build && node --prefix frontend --test scripts/docs-parity.test.mjs scripts/snapshot.test.mjs scripts/ssr.test.mjs src/lib/api.test.mjs src/lib/stats.test.mjs scripts/after-build/dist.test.mjs scripts/after-build/verify-build.test.mjs scripts/after-build/stats-ui.test.mjs",
       "files": [
         "frontend/src/lib/stats.test.mjs",
@@ -186,11 +187,12 @@
         "twice-or-together",
         "data-life"
       ],
-      "says": "WHEN the scheduled statistics ingestion job paginates the three PPAC data-gov-in resources with a valid key THEN it strips headers and footnotes, maps aliases to canonical slugs preserving source labels and notes, tracks vintage and provisional status, writes data/stats JSON atomically without duplicates on re-run, and backend DataStore refreshes it cleanly",
-      "run": "node --test ingest/run-stats.test.js ingest/stats-normalize.test.js backend/test/stats-store.test.js",
+      "says": "WHEN the scheduled statistics ingestion job paginates the three PPAC data-gov-in resources with a valid key and stats-ingest workflow permissions and env handling are checked THEN it strips headers and footnotes, maps aliases to canonical slugs preserving source labels and notes, tracks vintage and provisional status, writes data/stats JSON atomically without duplicates on re-run, backend DataStore refreshes it cleanly, and stats-ingest workflow keeps least-privilege permissions and safe env usage",
+      "run": "node --test ingest/run-stats.test.js ingest/stats-normalize.test.js ingest/workflows.test.js backend/test/stats-store.test.js",
       "files": [
         "ingest/run-stats.test.js",
         "ingest/stats-normalize.test.js",
+        "ingest/workflows.test.js",
         "backend/test/stats-store.test.js"
       ],
       "covers": [
@@ -210,7 +212,7 @@
         "user-told",
         "owner-sees"
       ],
-      "says": "WHEN data-gov-in OGD API fails with 429 or 5xx, times out, rejects DATA_GOV_API_KEY, or returns changed or malformed schema, or when GitHub raw refresh fails THEN ingest fails closed with a clear diagnostic without modifying data/stats or leaking the key and backend keeps last good data reporting refresh_error",
+      "says": "WHEN data-gov-in OGD API fails with 429 or 5xx, times out, rejects DATA_GOV_API_KEY, or returns changed or malformed schema, or when GitHub raw refresh times out via AbortController, redirects, exceeds the 8 MB MAX_BYTES cap, or fails atomic validation across all five data/stats JSON files THEN ingest fails closed with a clear diagnostic without modifying data/stats or leaking the key and backend keeps last good data in memory reporting a sanitized refresh_error free of local paths, URLs, stack traces, and raw upstream bodies",
       "run": "node --test ingest/stats-client.test.js ingest/stats-validate.test.js backend/test/stats-store.test.js",
       "files": [
         "ingest/stats-client.test.js",
@@ -219,7 +221,8 @@
       ],
       "covers": [
         "ingest/",
-        "backend/src/data-store.js"
+        "backend/src/data-store.js",
+        "backend/src/stats-dataset.js"
       ],
       "release": "v1"
     },
@@ -298,7 +301,7 @@
       "angles": [
         "owner-sees"
       ],
-      "says": "WHEN any statistics ingest run succeeds or fails THEN no DATA_GOV_API_KEY or api-key query parameter appears in stdout, stderr, logs, or written JSON files",
+      "says": "WHEN any statistics ingest run succeeds or fails THEN requests carrying DATA_GOV_API_KEY require https and redirect error mode so credentials never leak across redirects and no DATA_GOV_API_KEY or api-key query parameter appears in stdout, stderr, logs, or written JSON files",
       "run": "node --test ingest/stats-no-secret-leak.test.js",
       "files": [
         "ingest/stats-no-secret-leak.test.js"
@@ -429,7 +432,7 @@
     {
       "id": "http-api/input-validation",
       "kind": "quality",
-      "says": "WHEN a caller sends unknown product, trade, or series values, invalid year, month, or period ranges, or oversized query strings THEN the API responds with 400 or 404 JSON error envelopes and changes nothing",
+      "says": "WHEN a caller sends unknown product, trade, or series values, invalid year, month, or period ranges, repeated array or object query parameters in Express 5, or oversized query strings THEN the API responds with 400 or 404 JSON error envelopes instead of unhandled 500 TypeErrors and changes nothing",
       "run": "node --test backend/test/stats-validation.test.js",
       "files": [
         "backend/test/stats-validation.test.js"

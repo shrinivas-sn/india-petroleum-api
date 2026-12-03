@@ -47,6 +47,7 @@
 - 2026-12-03 specify: tech-lead filled `design.md`; QA added all Module B journey/failure/release/profile/pack checks to `checks.json` and marked `http-api/repeat-safe` `na`; `wf lint` clean (`findings: []`). Next: plan-review (`security`, `owner`).
 - 2026-12-03 specify: `owner` plan-review (`e11b2bcb9ef5`) found `none`; `security` plan-review (`e11b2bcb9ef5`) raised 3 major + 2 minor findings; updated `design.md`, `product.md`, and `checks.json` (`d4281363f4b1`). Next: re-review (`security`, `owner`) at `d4281363f4b1`.
 - 2026-12-03 specify: `owner` and `security` re-reviews at `d4281363f4b1` both returned `none found` (`closed`); all 5 prior `e11b2bcb9ef5` findings closed. Next: owner plan approval.
+- 2026-12-03 design: owner approved plan (`"go ahead"` at `d4281363f4b1`); wrote `PICKS.md` keeping existing PPAC circular system for `/statistics` & portal updates; paused at design approval (`owner_needed: true`) per owner request to resume from AGY terminal.
 
 ## Problems
 

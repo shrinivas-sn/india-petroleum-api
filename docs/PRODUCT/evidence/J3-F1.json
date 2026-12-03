@@ -1,0 +1,18 @@
+{
+  "id": "J3-F1",
+  "exit": 0,
+  "at": "2026-12-03T16:42:30.365Z",
+  "ms": 5696,
+  "head": "e7065d80ff5c2591ba6789ecdbeba8f93a2f800a",
+  "dirty": true,
+  "fingerprint": "7f0c4b8de02d769bb6554c6adb8f8c15a7cdfe87ad0e4371a800253b405dfa4f",
+  "tail": "  ...\n# Subtest: a hash that differs from the download record is refused before anything is built\nok 58 - a hash that differs from the download record is refused before anything is built\n  ---\n  duration_ms: 2.1277\n  type: 'test'\n  ...\n# Subtest: a run that adds one day carries a commit message with the new date and posted date\nok 59 - a run that adds one day carries a commit message with the new date and posted date\n  ---\n  duration_ms: 9.0576\n  type: 'test'\n  ...\n# Subtest: a first run lists the whole range in the commit message\nok 60 - a first run lists the whole range in the commit message\n  ---\n  duration_ms: 4.2743\n  type: 'test'\n  ...\n# Subtest: a published shock exits 3 and lists its dates, and goes through once those dates are in approvedMoves\nok 61 - a published shock exits 3 and lists its dates, and goes through once those dates are in approvedMoves\n  ---\n  duration_ms: 7.5271\n  type: 'test'\n  ...\n# Subtest: a source older than the stored data exits 0 with a notice that names both dates and changes nothing\nok 62 - a source older than the stored data exits 0 with a notice that names both dates and changes nothing\n  ---\n  duration_ms: 8.957\n  type: 'test'\n  ...\n1..62\n# tests 62\n# suites 0\n# pass 62\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 5519.4555",
+  "history": [
+    {
+      "exit": 0,
+      "at": "2026-12-03T16:42:30.365Z",
+      "head": "e7065d80ff5c2591ba6789ecdbeba8f93a2f800a",
+      "fingerprint": "7f0c4b8de02d769bb6554c6adb8f8c15a7cdfe87ad0e4371a800253b405dfa4f"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "J3-1",
+  "exit": 0,
+  "at": "2026-12-03T16:42:24.529Z",
+  "ms": 711,
+  "head": "e7065d80ff5c2591ba6789ecdbeba8f93a2f800a",
+  "dirty": true,
+  "fingerprint": "1684c9d2ca7819a49469061f14191dab1e02c0887aa48f9f99d2286cf2961fd2",
+  "tail": "  ...\n# Subtest: fuel-ingest runs on a schedule several times a day and can still be started by hand\nok 102 - fuel-ingest runs on a schedule several times a day and can still be started by hand\n  ---\n  duration_ms: 1.7262\n  type: 'test'\n  ...\n# Subtest: fuel-ingest never overlaps itself\nok 103 - fuel-ingest never overlaps itself\n  ---\n  duration_ms: 1.9373\n  type: 'test'\n  ...\n# Subtest: fetch-proof has no schedule, so two jobs do not both ask PPAC for the same file\nok 104 - fetch-proof has no schedule, so two jobs do not both ask PPAC for the same file\n  ---\n  duration_ms: 2.1754\n  type: 'test'\n  ...\n# Subtest: the commit step retries pull and push, so a concurrent push does not lose a day\nok 105 - the commit step retries pull and push, so a concurrent push does not lose a day\n  ---\n  duration_ms: 1.8984\n  type: 'test'\n  ...\n# Subtest: a failed or stale run opens one rolling issue and a good run closes it\nok 106 - a failed or stale run opens one rolling issue and a good run closes it\n  ---\n  duration_ms: 1.7539\n  type: 'test'\n  ...\n1..106\n# tests 106\n# suites 0\n# pass 106\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 547.6155",
+  "history": [
+    {
+      "exit": 0,
+      "at": "2026-12-03T16:42:24.529Z",
+      "head": "e7065d80ff5c2591ba6789ecdbeba8f93a2f800a",
+      "fingerprint": "1684c9d2ca7819a49469061f14191dab1e02c0887aa48f9f99d2286cf2961fd2"
+    }
+  ]
+}

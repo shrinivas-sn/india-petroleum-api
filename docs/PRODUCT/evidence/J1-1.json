@@ -1,0 +1,18 @@
+{
+  "id": "J1-1",
+  "exit": 0,
+  "at": "2026-12-03T16:42:19.336Z",
+  "ms": 6319,
+  "head": "e7065d80ff5c2591ba6789ecdbeba8f93a2f800a",
+  "dirty": true,
+  "fingerprint": "2e21e37d211561dc68e0d87a318e812523bc4d8b194c55a99b7fada45f1f28ac",
+  "tail": "  ...\n# Subtest: CORS allows every origin, including the preflight\nok 57 - CORS allows every origin, including the preflight\n  ---\n  duration_ms: 15.8741\n  type: 'test'\n  ...\n# Subtest: an unexpected error becomes a JSON 500 without a stack\nok 58 - an unexpected error becomes a JSON 500 without a stack\n  ---\n  duration_ms: 10.3073\n  type: 'test'\n  ...\n# Subtest: the rate limit answers 429 in the error envelope\nok 59 - the rate limit answers 429 in the error envelope\n  ---\n  duration_ms: 37.4954\n  type: 'test'\n  ...\n# Subtest: the service refuses a data folder that is missing\nok 60 - the service refuses a data folder that is missing\n  ---\n  duration_ms: 1.0365\n  type: 'test'\n  ...\n# Subtest: /health states the rate limit with the same per-instance caveat as the docs\nok 61 - /health states the rate limit with the same per-instance caveat as the docs\n  ---\n  duration_ms: 3.3391\n  type: 'test'\n  ...\n1..61\n# tests 61\n# suites 0\n# pass 61\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 5577.5573",
+  "history": [
+    {
+      "exit": 0,
+      "at": "2026-12-03T16:42:19.336Z",
+      "head": "e7065d80ff5c2591ba6789ecdbeba8f93a2f800a",
+      "fingerprint": "2e21e37d211561dc68e0d87a318e812523bc4d8b194c55a99b7fada45f1f28ac"
+    }
+  ]
+}

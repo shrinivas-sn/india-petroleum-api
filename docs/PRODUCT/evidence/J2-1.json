@@ -1,0 +1,18 @@
+{
+  "id": "J2-1",
+  "exit": 0,
+  "at": "2026-12-03T16:42:22.294Z",
+  "ms": 2846,
+  "head": "e7065d80ff5c2591ba6789ecdbeba8f93a2f800a",
+  "dirty": true,
+  "fingerprint": "7e4cb29c6fe7db65e7af11e75c2cd0f249a2552c6aca4bb94544d177a00a9ecf",
+  "tail": "  ...\n# Subtest: no rows, or no row for the newest day, gives nothing to show\nok 104 - no rows, or no row for the newest day, gives nothing to show\n  ---\n  duration_ms: 0.4092\n  type: 'test'\n  ...\n# Subtest: rows missing a city or fuel do not throw: that cell is unknown\nok 105 - rows missing a city or fuel do not throw: that cell is unknown\n  ---\n  duration_ms: 1.8282\n  type: 'test'\n  ...\n# Subtest: heldFor counts the days from the last change to the newest day\nok 106 - heldFor counts the days from the last change to the newest day\n  ---\n  duration_ms: 0.4372\n  type: 'test'\n  ...\n# Subtest: heldFor is null when the API gave no usable last change for that price\nok 107 - heldFor is null when the API gave no usable last change for that price\n  ---\n  duration_ms: 0.4771\n  type: 'test'\n  ...\n# Subtest: a price is announced as held only from the longest period the board shows\nok 108 - a price is announced as held only from the longest period the board shows\n  ---\n  duration_ms: 0.4592\n  type: 'test'\n  ...\n1..108\n# tests 108\n# suites 0\n# pass 108\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 1306.4897",
+  "history": [
+    {
+      "exit": 0,
+      "at": "2026-12-03T16:42:22.294Z",
+      "head": "e7065d80ff5c2591ba6789ecdbeba8f93a2f800a",
+      "fingerprint": "7e4cb29c6fe7db65e7af11e75c2cd0f249a2552c6aca4bb94544d177a00a9ecf"
+    }
+  ]
+}

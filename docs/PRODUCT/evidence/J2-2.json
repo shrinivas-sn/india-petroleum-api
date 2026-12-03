@@ -1,0 +1,18 @@
+{
+  "id": "J2-2",
+  "exit": 0,
+  "at": "2026-12-03T16:42:23.708Z",
+  "ms": 1286,
+  "head": "e7065d80ff5c2591ba6789ecdbeba8f93a2f800a",
+  "dirty": true,
+  "fingerprint": "f9cba9b9944c4293345773b0b89c8cac408bc10726c55f2d8366b908eca02004",
+  "tail": "  ...\n# Subtest: the home page carries the real latest prices and the 4 Nov 2021 move, not placeholders\nok 4 - the home page carries the real latest prices and the 4 Nov 2021 move, not placeholders\n  ---\n  duration_ms: 2.6678\n  type: 'test'\n  ...\n# Subtest: 404.html is noindex and carries no canonical\nok 5 - 404.html is noindex and carries no canonical\n  ---\n  duration_ms: 0.984\n  type: 'test'\n  ...\n# Subtest: canonical tags, sitemap and robots agree with whether SITE_URL was set\nok 6 - canonical tags, sitemap and robots agree with whether SITE_URL was set\n  ---\n  duration_ms: 6.5385\n  type: 'test'\n  ...\n# Subtest: served through the backend: pages answer HTML, API paths answer JSON, unknown paths answer 404\nok 7 - served through the backend: pages answer HTML, API paths answer JSON, unknown paths answer 404\n  ---\n  duration_ms: 311.909\n  type: 'test'\n  ...\n# Subtest: the JavaScript bundle holds no localhost address\nok 8 - the JavaScript bundle holds no localhost address\n  ---\n  duration_ms: 1.4761\n  type: 'test'\n  ...\n1..8\n# tests 8\n# suites 0\n# pass 8\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 619.7852",
+  "history": [
+    {
+      "exit": 0,
+      "at": "2026-12-03T16:42:23.708Z",
+      "head": "e7065d80ff5c2591ba6789ecdbeba8f93a2f800a",
+      "fingerprint": "f9cba9b9944c4293345773b0b89c8cac408bc10726c55f2d8366b908eca02004"
+    }
+  ]
+}

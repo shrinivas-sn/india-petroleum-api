@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "size": null,
-  "size_reason": null,
+  "size": "small",
+  "size_reason": "escalated from tiny: 7 files (max 3)",
   "profiles": [
     "base"
   ],
@@ -38,7 +38,10 @@
       "build": null
     },
     "done": null,
-    "escalated": null
+    "escalated": {
+      "at": "2026-12-03T03:58:17.049Z",
+      "why": "7 files (max 3)"
+    }
   },
   "tiny_commands": {
     "test": "npm run test:frontend",

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "size": null,
+  "size_reason": null,
+  "profiles": [
+    "base"
+  ],
+  "skips": {},
+  "na": {},
+  "locks": {},
+  "approvals": {
+    "plan": null,
+    "design": null,
+    "result": null
+  },
+  "job": {
+    "kind": "fix",
+    "reason": "check all my api project health and ci if anything broken fix them properly not temperuary fix i need proper fix",
+    "start": "e10dcdc2924c2c5704bf6f5393d7a34b82ae6907",
+    "at": "2026-12-03T03:57:40.686Z",
+    "plan_at_start": "59bcdbefd6e5adad82a27ad8a5df03809c40af2429b98485dacfe1162797d276"
+  },
+  "tiny": {
+    "at": "2026-12-03T03:57:35.695Z",
+    "start": "e10dcdc2924c2c5704bf6f5393d7a34b82ae6907",
+    "kind": "fix",
+    "commands": {
+      "test": "npm run test:frontend",
+      "build": null
+    },
+    "baseline": {
+      "test": {
+        "exit": 1,
+        "fail": [
+          "not ok 33 - renders /about page with creator identity, scope bounds, contact selector and footer nav"
+        ]
+      },
+      "build": null
+    },
+    "done": null,
+    "escalated": null
+  },
+  "tiny_commands": {
+    "test": "npm run test:frontend",
+    "build": null
+  }
+}

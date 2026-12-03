@@ -18,7 +18,7 @@ Developers and analysts working with Indian energy data currently face two disco
 - Depends on: none
 - Empty, error and edge cases: Missing `from` or `to` returns 400 `MISSING_PARAM`; invalid date returns 400 `INVALID_DATE`; unknown city or fuel returns 404 with valid values; unknown `/v1/*` route returns 404 JSON; rate limit exceeded returns 429 `RATE_LIMITED` (observed)
 - Features: none — serves bundled or GitHub-mirrored PPAC JSON with no caller key
-- Not needed: outside-fails — J1 reads stored JSON only; twice-or-together — read-only GET endpoints; data-life — read-only queries
+- Not needed: before-after — existing Module A journey untouched by this change; outside-fails — J1 reads stored JSON only; twice-or-together — read-only GET endpoints; hostile-input — existing Module A validation already covered in J1-1; who-may — public keyless read-only API; data-life — read-only queries; user-told — existing JSON envelope untouched by this change; owner-sees — existing logging untouched by this change
 
 ### J2 — Browse daily metro fuel prices, playground, docs, guides, status, and about in a browser
 - Who: a developer or visitor in a browser
@@ -27,7 +27,7 @@ Developers and analysts working with Indian energy data currently face two disco
 - Depends on: none
 - Empty, error and edge cases: Unreachable API retains build snapshot figures and shows an offline banner; data older than 2 days shows a stale banner; unknown paths render a 404 page (observed)
 - Features: none — static React+Vite portal calling the project API
-- Not needed: outside-fails — covered by offline fallback to build snapshot; twice-or-together — read-only browsing; data-life — no user-saved data
+- Not needed: before-after — existing Module A browsing untouched by this change; outside-fails — covered by offline fallback to build snapshot; twice-or-together — read-only browsing; hostile-input — existing routes and 404 handling covered in J2-1/J2-2; who-may — public read-only portal; data-life — no user-saved data; user-told — existing banners untouched by this change; owner-sees — existing status page untouched by this change
 
 ### J3 — Ingest and validate PPAC daily metro fuel price PDF on schedule
 - Who: the scheduled ingestion job (`fuel-ingest.yml`)
@@ -36,16 +36,16 @@ Developers and analysts working with Indian energy data currently face two disco
 - Depends on: PPAC daily metro PDF
 - Empty, error and edge cases: Older PPAC file exits as a no-op; missing days, unapproved restatements, or implausible price spikes fail closed without committing; backend remote refresh falls back to last good data on fetch or validation error (observed)
 - Features: none — fetches public keyless PPAC web page and PDF without credentials
-- Not needed: hostile-input — no caller input enters the scheduled ingest job; who-may — triggered only by GitHub Actions schedule/dispatch
+- Not needed: before-after — existing daily PDF pipeline untouched by this change; outside-fails — existing fail-closed behaviour untouched and covered by J3-F1; twice-or-together — existing daily cron untouched; hostile-input — no caller input enters the scheduled ingest job; who-may — triggered only by GitHub Actions schedule/dispatch; data-life — existing `data/fuel/` lifecycle untouched; user-told — existing job logs untouched; owner-sees — existing ingest-failed issue workflow untouched
 
 ### J4 — Query monthly India petroleum consumption, production, and trade statistics over HTTP
 - Who: an API caller
-- Steps: Calls `GET /v1/consumption`, `GET /v1/production`, `GET /v1/trade`, `GET /v1/products`, or `GET /v1/stats/latest` (and `/v1/meta` / `/health`) with optional `product`, `year`, `month`, or `trade` filters; receives JSON `{ success: true, data, meta }` with canonical product names, normalized units (`'000 MT`, `Rs crore`, `US$ million`), `provisional` status, dataset `vintage`, and PPAC attribution without any caller API key.
+- Steps: Calls `GET /v1/consumption`, `GET /v1/production`, `GET /v1/trade`, `GET /v1/products`, or `GET /v1/stats/latest` (and `/v1/meta` / `/health`) with optional `product`, `year`, `month`, `from`, `to`, or `trade` filters; receives JSON `{ success: true, data, meta }` with canonical product names, normalized units (`'000 MT`, `Rs crore`, `US$ million`), `provisional` status, dataset `vintage`, and PPAC attribution without any caller API key.
 - Release: v1
 - Depends on: none
 - Empty, error and edge cases: Unknown `product`, unknown `trade` (`import`/`export`), non-numeric/out-of-bounds `year`, or invalid `month` (1–12) returns 400/404 JSON error listing valid values; a valid filter combination with no rows returns `200` with `data: []` and `meta.count: 0`; existing `/v1/prices*`, `/v1/cities`, and `/v1/meta` responses stay backward-compatible.
 - Features: none — reads stored JSON from `data/stats/` (or GitHub raw mirror) without calling `data.gov.in` at request time
-- Not needed: outside-fails — J4 reads stored JSON only; twice-or-together — read-only GET endpoints; data-life — read-only queries
+- Not needed: outside-fails — J4 reads stored JSON only; twice-or-together — read-only GET endpoints; who-may — public keyless read-only HTTP API; data-life — read-only queries over committed JSON
 
 ### J5 — Browse monthly petroleum statistics, playground, docs, and status in the portal
 - Who: a developer or analyst in a browser
@@ -54,7 +54,7 @@ Developers and analysts working with Indian energy data currently face two disco
 - Depends on: none
 - Empty, error and edge cases: If the live API fails, `/statistics` retains build-time snapshot figures with a visible notice; empty filter combination shows a clear empty-state message; at mobile (`390px`) tables scroll horizontally within their container with zero page overflow; unknown paths still return 404.
 - Features: none — static React+Vite portal calling the same-origin API
-- Not needed: outside-fails — falls back to build-time snapshot; twice-or-together — read-only browsing; data-life — no user-saved data
+- Not needed: twice-or-together — read-only browsing; hostile-input — client filters map to fixed API query params and unknown paths render 404; who-may — public read-only portal; data-life — no user-saved data
 
 ### J6 — Ingest, clean, and validate PPAC monthly petroleum statistics from data.gov.in
 - Who: the scheduled ingestion job (`stats-ingest.yml`) or maintainer running ingest locally

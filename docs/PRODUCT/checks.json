@@ -110,6 +110,497 @@
         "backend/src/data-store.js"
       ],
       "release": "v1"
+    },
+    {
+      "id": "J3-L1",
+      "kind": "release",
+      "journey": "J3",
+      "depends": "PPAC daily metro PDF",
+      "says": "WHEN the daily fuel fetch pipeline runs against the PPAC daily metro PDF fixture sandbox THEN it discovers the latest dated PDF link and verifies complete download without mutating data/fuel/",
+      "run": "node --test ingest/fetch-daily.test.js",
+      "files": [
+        "ingest/fetch-daily.test.js"
+      ],
+      "covers": [
+        "ingest/fetch-daily.js"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "J4-1",
+      "kind": "journey",
+      "journey": "J4",
+      "angles": [
+        "before-after",
+        "hostile-input",
+        "user-told",
+        "owner-sees"
+      ],
+      "says": "WHEN an API caller queries /v1/consumption, /v1/production, /v1/trade, /v1/products, /v1/stats/latest, /v1/meta, or /health without an API key THEN valid filters return JSON with canonical products, normalized units, provisional flags, dataset vintage, PPAC attribution, and owner refresh status, empty valid filters return 200 with count 0, invalid parameters or unknown values return 400 or 404 JSON error envelopes, and existing /v1/prices endpoints stay unchanged",
+      "run": "node --test backend/test/stats-api.test.js backend/test/stats-dataset.test.js",
+      "files": [
+        "backend/test/stats-api.test.js",
+        "backend/test/stats-dataset.test.js"
+      ],
+      "covers": [
+        "backend/src/",
+        "data/stats/"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "J5-1",
+      "kind": "journey",
+      "journey": "J5",
+      "angles": [
+        "before-after",
+        "outside-fails",
+        "user-told",
+        "owner-sees"
+      ],
+      "says": "WHEN a developer or analyst opens /statistics, /playground, /docs, or /status in the portal THEN prerendered HTML shows snapshot petroleum statistics before API fetch, interactive filters, units, provisional badges, empty-state messages, and dual-feed freshness status work, an unreachable API keeps snapshot figures with a visible notice, and all existing routes remain intact",
+      "run": "npm --prefix frontend run build && node --prefix frontend --test scripts/docs-parity.test.mjs scripts/snapshot.test.mjs scripts/ssr.test.mjs src/lib/api.test.mjs src/lib/stats.test.mjs scripts/after-build/dist.test.mjs scripts/after-build/verify-build.test.mjs scripts/after-build/stats-ui.test.mjs",
+      "files": [
+        "frontend/src/lib/stats.test.mjs",
+        "frontend/scripts/after-build/stats-ui.test.mjs",
+        "frontend/scripts/docs-parity.test.mjs",
+        "frontend/scripts/snapshot.test.mjs",
+        "frontend/scripts/ssr.test.mjs",
+        "frontend/src/lib/api.test.mjs",
+        "frontend/scripts/after-build/dist.test.mjs",
+        "frontend/scripts/after-build/verify-build.test.mjs"
+      ],
+      "covers": [
+        "frontend/src/",
+        "frontend/scripts/",
+        "vercel.json"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "J6-1",
+      "kind": "journey",
+      "journey": "J6",
+      "angles": [
+        "before-after",
+        "twice-or-together",
+        "data-life"
+      ],
+      "says": "WHEN the scheduled statistics ingestion job paginates the three PPAC data-gov-in resources with a valid key THEN it strips headers and footnotes, maps aliases to canonical slugs preserving source labels and notes, tracks vintage and provisional status, writes data/stats JSON atomically without duplicates on re-run, and backend DataStore refreshes it cleanly",
+      "run": "node --test ingest/run-stats.test.js ingest/stats-normalize.test.js backend/test/stats-store.test.js",
+      "files": [
+        "ingest/run-stats.test.js",
+        "ingest/stats-normalize.test.js",
+        "backend/test/stats-store.test.js"
+      ],
+      "covers": [
+        "ingest/",
+        "backend/src/data-store.js",
+        ".github/workflows/"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "J6-F1",
+      "kind": "failure",
+      "journey": "J6",
+      "depends": "data.gov.in OGD API",
+      "angles": [
+        "outside-fails",
+        "user-told",
+        "owner-sees"
+      ],
+      "says": "WHEN data-gov-in OGD API fails with 429 or 5xx, times out, rejects DATA_GOV_API_KEY, or returns changed or malformed schema, or when GitHub raw refresh fails THEN ingest fails closed with a clear diagnostic without modifying data/stats or leaking the key and backend keeps last good data reporting refresh_error",
+      "run": "node --test ingest/stats-client.test.js ingest/stats-validate.test.js backend/test/stats-store.test.js",
+      "files": [
+        "ingest/stats-client.test.js",
+        "ingest/stats-validate.test.js",
+        "backend/test/stats-store.test.js"
+      ],
+      "covers": [
+        "ingest/",
+        "backend/src/data-store.js"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "J6-L1",
+      "kind": "release",
+      "journey": "J6",
+      "depends": "data.gov.in OGD API",
+      "says": "WHEN the statistics client runs a limit=1 test-mode query against each PPAC resource on data-gov-in OGD API using DATA_GOV_API_KEY THEN each resource returns non-empty valid records without modifying data/stats/",
+      "run": "node --test ingest/stats-live-smoke.test.js",
+      "files": [
+        "ingest/stats-live-smoke.test.js"
+      ],
+      "covers": [
+        "ingest/stats-client.js"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "J6/outside-data-api/retry-backoff",
+      "kind": "failure",
+      "journey": "J6",
+      "depends": "data.gov.in OGD API",
+      "angles": [
+        "outside-fails"
+      ],
+      "says": "WHEN data-gov-in throttles with 429 or fails with 5xx THEN the statistics client retries with growing jittered waits up to the configured attempt limit and stops with a plain message keeping existing data/stats files untouched",
+      "run": "node --test ingest/stats-retry.test.js",
+      "files": [
+        "ingest/stats-retry.test.js"
+      ],
+      "covers": [
+        "ingest/stats-client.js",
+        "ingest/run-stats.js"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "J6/outside-data-api/timeout",
+      "kind": "failure",
+      "journey": "J6",
+      "depends": "data.gov.in OGD API",
+      "angles": [
+        "outside-fails"
+      ],
+      "says": "WHEN data-gov-in does not answer within the configured request timeout THEN the request is aborted via AbortController and retried or failed closed like a temporary error",
+      "run": "node --test ingest/stats-timeout.test.js",
+      "files": [
+        "ingest/stats-timeout.test.js"
+      ],
+      "covers": [
+        "ingest/stats-client.js"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "J6/outside-data-api/credential-refused",
+      "kind": "failure",
+      "journey": "J6",
+      "depends": "data.gov.in OGD API",
+      "says": "WHEN DATA_GOV_API_KEY is missing or refused with 401 or 403 THEN ingest stops before downloading with exit code 2, names DATA_GOV_API_KEY, and never prints its value",
+      "run": "node --test ingest/stats-auth.test.js",
+      "files": [
+        "ingest/stats-auth.test.js"
+      ],
+      "covers": [
+        "ingest/stats-client.js",
+        "ingest/run-stats.js"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "J6/outside-data-api/no-secret-leak",
+      "kind": "quality",
+      "journey": "J6",
+      "angles": [
+        "owner-sees"
+      ],
+      "says": "WHEN any statistics ingest run succeeds or fails THEN no DATA_GOV_API_KEY or api-key query parameter appears in stdout, stderr, logs, or written JSON files",
+      "run": "node --test ingest/stats-no-secret-leak.test.js",
+      "files": [
+        "ingest/stats-no-secret-leak.test.js"
+      ],
+      "covers": [
+        "ingest/stats-client.js",
+        "ingest/run-stats.js"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "base/skeleton",
+      "kind": "quality",
+      "says": "WHEN someone starts from a clean checkout following the README THEN the server starts and /health, /v1/prices/latest, /v1/stats/latest, and /statistics work end to end",
+      "run": "node --test backend/test/skeleton.test.js",
+      "files": [
+        "backend/test/skeleton.test.js"
+      ],
+      "covers": [
+        "README.md",
+        "backend/src/",
+        "api/index.js"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "base/secrets",
+      "kind": "quality",
+      "says": "WHEN the repository working tree and git history are scanned THEN no DATA_GOV_API_KEY, token, or password is found and every secret is read from process environment variables",
+      "run": "node --test ingest/secrets-scan.test.js",
+      "files": [
+        "ingest/secrets-scan.test.js"
+      ],
+      "covers": [
+        "ingest/",
+        "backend/src/",
+        "frontend/src/"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "base/dependencies",
+      "kind": "quality",
+      "says": "WHEN root and frontend dependencies are audited THEN no high or critical vulnerability is left without a recorded mitigation in DOCS/DECISIONS",
+      "run": "node --test backend/test/dependencies.test.js",
+      "files": [
+        "backend/test/dependencies.test.js"
+      ],
+      "covers": [
+        "package.json",
+        "frontend/package.json",
+        "DOCS/DECISIONS.md"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "base/errors-visible",
+      "kind": "quality",
+      "says": "WHEN statistics ingestion or backend remote refresh fails THEN the failure is recorded with actionable cause in workflow logs or /v1/meta refresh_error without leaking secrets",
+      "run": "node --test backend/test/errors-visible.test.js",
+      "files": [
+        "backend/test/errors-visible.test.js"
+      ],
+      "covers": [
+        "backend/src/data-store.js",
+        "backend/src/app.js",
+        "ingest/run-stats.js"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "base/config-checked",
+      "kind": "quality",
+      "says": "WHEN ingest or backend starts with a required or invalid configuration such as missing DATA_GOV_API_KEY or non-HTTPS DATA_BASE_URL THEN it stops or rejects with a message naming that setting",
+      "run": "node --test backend/test/config-checked.test.js",
+      "files": [
+        "backend/test/config-checked.test.js"
+      ],
+      "covers": [
+        "backend/src/data-store.js",
+        "ingest/run-stats.js"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "base/data-restore",
+      "kind": "quality",
+      "says": "WHEN stored data/fuel and data/stats JSON files are copied into an empty store THEN the backend starts and returns identical fuel and petroleum statistics responses",
+      "run": "node --test backend/test/data-restore.test.js",
+      "files": [
+        "backend/test/data-restore.test.js"
+      ],
+      "covers": [
+        "backend/src/",
+        "data/"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "base/rollback",
+      "kind": "release",
+      "says": "WHEN the backend runs against current data/fuel and data/stats or falls back to fuel-only data after a release THEN it starts cleanly and serves valid responses",
+      "run": "node --test backend/test/rollback.test.js",
+      "files": [
+        "backend/test/rollback.test.js"
+      ],
+      "covers": [
+        "backend/src/"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "http-api/contract",
+      "kind": "quality",
+      "says": "WHEN the documented API reference and OpenAPI manifest are compared with the running Express service THEN every route, parameter, error code, and response shape matches",
+      "run": "node --test backend/test/contract.test.js frontend/scripts/docs-parity.test.mjs",
+      "files": [
+        "backend/test/contract.test.js",
+        "frontend/scripts/docs-parity.test.mjs"
+      ],
+      "covers": [
+        "backend/src/app.js",
+        "frontend/src/content/apiReference.js",
+        "api.json"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "http-api/input-validation",
+      "kind": "quality",
+      "says": "WHEN a caller sends unknown product, trade, or series values, invalid year, month, or period ranges, or oversized query strings THEN the API responds with 400 or 404 JSON error envelopes and changes nothing",
+      "run": "node --test backend/test/stats-validation.test.js",
+      "files": [
+        "backend/test/stats-validation.test.js"
+      ],
+      "covers": [
+        "backend/src/app.js",
+        "backend/src/stats-service.js"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "http-api/health",
+      "kind": "quality",
+      "says": "WHEN GET /health is called THEN it responds within one second with status 200 and reports coverage and health for both daily fuel prices and monthly petroleum statistics",
+      "run": "node --test backend/test/health.test.js",
+      "files": [
+        "backend/test/health.test.js"
+      ],
+      "covers": [
+        "backend/src/app.js"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "web-ui/mobile",
+      "kind": "quality",
+      "says": "WHEN every portal route including /statistics is rendered at mobile and desktop viewports THEN tables scroll inside their containers with zero page overflow, zero layout collisions, and valid tap targets",
+      "run": "node --test frontend/scripts/after-build/mobile.test.mjs",
+      "files": [
+        "frontend/scripts/after-build/mobile.test.mjs"
+      ],
+      "covers": [
+        "frontend/src/"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "web-ui/screen-states",
+      "kind": "quality",
+      "says": "WHEN /statistics, /playground, and /status are tested across loading, populated, empty-filter, and offline API-error states THEN each state tells the visitor what is happening and preserves snapshot figures on failure",
+      "run": "node --prefix frontend --test src/lib/stats-states.test.mjs scripts/after-build/stats-ui.test.mjs",
+      "files": [
+        "frontend/src/lib/stats-states.test.mjs",
+        "frontend/scripts/after-build/stats-ui.test.mjs"
+      ],
+      "covers": [
+        "frontend/src/"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "web-ui/speed-budget",
+      "kind": "quality",
+      "says": "WHEN the built portal pages including /statistics are measured for bundle weight and load and layout timing THEN main JS and CSS stay lean and prerendered pages avoid layout shift within budget",
+      "run": "node --test frontend/scripts/after-build/speed-budget.test.mjs",
+      "files": [
+        "frontend/scripts/after-build/speed-budget.test.mjs"
+      ],
+      "covers": [
+        "frontend/src/",
+        "frontend/vite.config.js"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "web-ui/slop",
+      "kind": "quality",
+      "says": "WHEN the portal source and built pages including /statistics are scanned against AI-slop signatures, palette tokens, and spacing scale rules THEN zero slop findings remain open",
+      "run": "node --test frontend/scripts/palette.test.mjs frontend/scripts/after-build/slop.test.mjs",
+      "files": [
+        "frontend/scripts/palette.test.mjs",
+        "frontend/scripts/after-build/slop.test.mjs"
+      ],
+      "covers": [
+        "frontend/src/"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "web-ui/copy",
+      "kind": "quality",
+      "says": "WHEN all user-facing copy across /statistics, /docs, /playground, /status, and / is checked THEN wording is plain, specific, free of AI cliches, and matches PPAC attribution and units",
+      "run": "node --test frontend/scripts/copy.test.mjs",
+      "files": [
+        "frontend/scripts/copy.test.mjs"
+      ],
+      "covers": [
+        "frontend/src/"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "data-pipeline/rerun-safe",
+      "kind": "quality",
+      "says": "WHEN the statistics ingest pipeline runs twice on identical upstream pages THEN the second run writes zero duplicates and produces identical dataset records",
+      "run": "node --test ingest/stats-rerun.test.js",
+      "files": [
+        "ingest/stats-rerun.test.js"
+      ],
+      "covers": [
+        "ingest/run-stats.js"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "data-pipeline/crash-resume",
+      "kind": "quality",
+      "says": "WHEN a statistics ingest run aborts mid-pagination THEN existing data/stats files remain untouched without partial writes and a subsequent run finishes with complete valid output",
+      "run": "node --test ingest/stats-crash-resume.test.js",
+      "files": [
+        "ingest/stats-crash-resume.test.js"
+      ],
+      "covers": [
+        "ingest/run-stats.js"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "data-pipeline/upstream-change",
+      "kind": "quality",
+      "says": "WHEN upstream data-gov-in records arrive with renamed fields, missing columns, or non-numeric quantities THEN ingest fails closed with a clear diagnostic instead of writing corrupt data",
+      "run": "node --test ingest/stats-validate.test.js",
+      "files": [
+        "ingest/stats-validate.test.js"
+      ],
+      "covers": [
+        "ingest/stats-validate.js",
+        "ingest/stats-normalize.js"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "data-pipeline/backfill",
+      "kind": "quality",
+      "says": "WHEN statistics ingest re-processes multi-year historical pages THEN all past periods from 2022 onward are rebuilt deterministically to match expected historical records",
+      "run": "node --test ingest/stats-backfill.test.js",
+      "files": [
+        "ingest/stats-backfill.test.js"
+      ],
+      "covers": [
+        "ingest/run-stats.js",
+        "ingest/stats-normalize.js"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "data-pipeline/freshness-alert",
+      "kind": "quality",
+      "says": "WHEN stored statistics data is older than 45 days THEN the freshness check flags staleness with a non-zero exit and /v1/meta plus /status surface the stale notice",
+      "run": "node --test ingest/stats-freshness.test.js",
+      "files": [
+        "ingest/stats-freshness.test.js"
+      ],
+      "covers": [
+        "ingest/stats-freshness.js",
+        "backend/src/stats-service.js"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "data-pipeline/copy-run",
+      "kind": "release",
+      "says": "WHEN a full statistics ingest run executes into a temporary output directory on real-shaped fixture data THEN it completes cleanly and all generated files pass schema and completeness validation",
+      "run": "node --test ingest/stats-copy-run.test.js",
+      "files": [
+        "ingest/stats-copy-run.test.js"
+      ],
+      "covers": [
+        "ingest/run-stats.js"
+      ],
+      "release": "v1"
     }
   ]
 }

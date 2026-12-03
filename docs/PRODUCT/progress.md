@@ -44,6 +44,7 @@
 - 2026-12-03 lock J1-1, J2-1, J2-2, J3-1, J3-F1: Survey step 11: lock existing tests mapped to observed journeys J1, J2, J3
 - 2026-12-03 survey: QA mapped & locked J1-1, J2-1, J2-2, J3-1, J3-F1; `wf check` exit 0 across all 5 baseline checks (`usage-report.js` had no separate helper line for the Antigravity subagent). Next: shape.
 - 2026-12-03 shape: drafted Module B journeys `J4`, `J5`, `J6` (`outside-data-api` pack), `## Similar products`, `## Risks`, `## Changes`, and `## Owner said` in `product.md`. Next: specify.
+- 2026-12-03 specify: tech-lead filled `design.md`; QA added all Module B journey/failure/release/profile/pack checks to `checks.json` and marked `http-api/repeat-safe` `na`; `wf lint` clean (`findings: []`). Next: plan-review (`security`, `owner`).
 
 ## Problems
 
@@ -55,3 +56,4 @@
 | Date | Stage | Role | Effort | How started | Tokens | Minutes |
 |---|---|---|---|---|---|---|
 | 2026-12-03 | survey | qa | standard | subagent (`qa-write`) | not reported | 3.5 |
+| 2026-12-03 | specify | qa | standard | subagent (`qa-write`) | not reported | 2.8 |

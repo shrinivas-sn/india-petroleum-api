@@ -1,7 +1,7 @@
 {
   "version": 1,
   "size": "small",
-  "size_reason": "a change to an existing product (adding Module B PPAC monthly statistics to india-petroleum-api); no money, no user PII",
+  "size_reason": "go ahead with your best choice without breaking whatever is good do that",
   "profiles": [
     "base",
     "http-api",
@@ -9,7 +9,9 @@
     "data-pipeline"
   ],
   "skips": {},
-  "na": {},
+  "na": {
+    "http-api/repeat-safe": "all HTTP endpoints are read-only GET requests with no state-changing endpoint"
+  },
   "locks": {
     "J1-1": {
       "sha256": "2e21e37d211561dc68e0d87a318e812523bc4d8b194c55a99b7fada45f1f28ac",
@@ -57,5 +59,12 @@
   "tiny_commands": {
     "test": "npm run test:frontend",
     "build": null
+  },
+  "size_kept": {
+    "packs": [
+      "outside-data-api"
+    ],
+    "reason": "go ahead with your best choice without breaking whatever is good do that",
+    "at": "2026-12-03T16:46:20.097Z"
   }
 }

@@ -1,4 +1,115 @@
 {
   "version": 1,
-  "checks": []
+  "checks": [
+    {
+      "id": "J1-1",
+      "kind": "journey",
+      "journey": "J1",
+      "says": "WHEN an API caller queries /health, /v1/prices/latest, /v1/prices, /v1/prices/changes, /v1/cities, or /v1/meta THEN the API returns JSON with PPAC attribution, valid error envelopes on bad parameters or unknown routes, and rate-limit responses",
+      "run": "npm run test:backend",
+      "files": [
+        "backend/test/data-store.test.js",
+        "backend/test/dataset.test.js",
+        "backend/test/manifest.test.js",
+        "backend/test/prices.test.js"
+      ],
+      "covers": [
+        "backend/src/",
+        "api/index.js"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "J2-1",
+      "kind": "journey",
+      "journey": "J2",
+      "says": "WHEN a developer or visitor opens the frontend portal pages THEN snapshot figures, API client state, offline/stale fallback banners, chart scaling, guides, and metadata match the backend and stored dataset",
+      "run": "npm run test:frontend",
+      "files": [
+        "frontend/scripts/docs-parity.test.mjs",
+        "frontend/scripts/example-paths.test.mjs",
+        "frontend/scripts/geo.test.mjs",
+        "frontend/scripts/identity.test.mjs",
+        "frontend/scripts/palette.test.mjs",
+        "frontend/scripts/site-url.test.mjs",
+        "frontend/scripts/snapshot.test.mjs",
+        "frontend/scripts/ssr.test.mjs",
+        "frontend/src/content/guides.test.mjs",
+        "frontend/src/content/pageMeta.test.mjs",
+        "frontend/src/lib/api.test.mjs",
+        "frontend/src/lib/canonical.test.mjs",
+        "frontend/src/lib/chart.test.mjs",
+        "frontend/src/lib/history.test.mjs",
+        "frontend/src/lib/live-state.test.mjs",
+        "frontend/src/lib/range.test.mjs",
+        "frontend/src/lib/recent.test.mjs"
+      ],
+      "covers": [
+        "frontend/src/",
+        "frontend/scripts/"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "J2-2",
+      "kind": "journey",
+      "journey": "J2",
+      "says": "WHEN the built static site is prerendered and served through the backend THEN every route renders HTML with PPAC attribution, 404 handles missing pages, and API routes still return JSON",
+      "run": "npm --prefix frontend run test:build",
+      "files": [
+        "frontend/scripts/after-build/dist.test.mjs",
+        "frontend/scripts/after-build/verify-build.test.mjs"
+      ],
+      "covers": [
+        "frontend/src/",
+        "frontend/scripts/",
+        "backend/src/"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "J3-1",
+      "kind": "journey",
+      "journey": "J3",
+      "says": "WHEN the scheduled ingestion job parses a valid PPAC daily metro PDF and builds data/fuel/*.json THEN continuity, plausibility, freshness, and workflow guards pass and updated JSON files are produced",
+      "run": "node --test \"ingest/**/*.test.js\"",
+      "files": [
+        "ingest/build-fuel-data.test.js",
+        "ingest/check-continuity.test.js",
+        "ingest/days.test.js",
+        "ingest/diff-history.test.js",
+        "ingest/fetch-daily.test.js",
+        "ingest/freshness.test.js",
+        "ingest/log.test.js",
+        "ingest/parse-metro.test.js",
+        "ingest/run-fuel.test.js",
+        "ingest/summarize-proof.test.js",
+        "ingest/workflows.test.js"
+      ],
+      "covers": [
+        "ingest/",
+        ".github/workflows/"
+      ],
+      "release": "v1"
+    },
+    {
+      "id": "J3-F1",
+      "kind": "failure",
+      "journey": "J3",
+      "depends": "PPAC daily metro PDF",
+      "says": "WHEN the PPAC daily metro PDF is unreachable, incomplete, garbled, older than stored data, or fails continuity/restatement/plausibility validation THEN ingestion fails closed without overwriting data and the backend retains last good data",
+      "run": "node --test ingest/fetch-daily.test.js ingest/parse-metro.test.js ingest/run-fuel.test.js backend/test/data-store.test.js",
+      "files": [
+        "ingest/fetch-daily.test.js",
+        "ingest/parse-metro.test.js",
+        "ingest/run-fuel.test.js",
+        "backend/test/data-store.test.js"
+      ],
+      "covers": [
+        "ingest/",
+        "backend/src/data-store.js"
+      ],
+      "release": "v1"
+    }
+  ]
 }

@@ -3,11 +3,47 @@
 ## Survey
 <!-- What exists, what runs, what is proven: the commands run and their output. -->
 
+### Owner's notes (2026-12-03)
+- "ok what new apis we have scouted and they are ready to build with go "pass""
+- "why its under india petroleum api tell me what is difference between both combined?"
+- "ok but how will we display that into one frontend app with same backend or what? tell me in simples way"
+- "ok do you hve everything what you need to integrate whatever you are telling if so then go ahead /goal set a goal complete it make sure you don't create pr bcs i think its already built and merged into public-apis right? so goa ehad and report me back when you re done/goal"
+- Clarifications (2026-12-03): "ok sorry i thought it is merged so go ahead with your best choice without breaking whatever is good do that" and "Reuse mandi-api's DATA_GOV_API_KEY now (and I will verify the licence later)"
+
+### Inventory
+- **Backend (`backend/src/`)**: `app.js`, `index.js`, `fuel-service.js`, `data-store.js`, `dataset.js`, `api/index.js` (Express 5 + CORS + `express-rate-limit`).
+- **Ingest (`ingest/`)**: `run-fuel.js`, `fetch-daily.js`, `parse-metro.js`, `build-fuel-data.js`, `check-continuity.js`, `diff-history.js`, `days.js`, `freshness.js`, `log.js`, `summarize-proof.js`, `approved-moves.json`, `approved-restatements.json`, `known-gaps.json`, `fixtures/`.
+- **Frontend (`frontend/`)**: React + Vite portal (`App.jsx`, `pages/`: `HomePage`, `DocsPage`, `PlaygroundPage`, `GuidesPage`, `StatusPage`, `AboutPage`, `NotFoundPage`), `scripts/build-snapshot.mjs`, `scripts/prerender.mjs`, `scripts/geo.mjs`, `scripts/verify-seo.mjs`.
+- **Data (`data/fuel/`)**: `daily.json`, `changes.json`, `meta.json` (`2017-06-16` to `2026-12-02`).
+- **Tests**: `ingest/**/*.test.js`, `backend/test/**/*.test.js`, `frontend/**/*.test.mjs`, `frontend/scripts/after-build/*.test.mjs`.
+- **Docs & Config**: `api.json`, `vercel.json`, `package.json`, `README.md`, `LICENSE`, `MOBILE.md`, `DOCS/{DATA-NOTES,DECISIONS,GO-LIVE,RESEARCH}.md`, `.github/workflows/{ci,fuel-ingest,fetch-proof}.yml`.
+
+### Commands & output
+- `$env:SITE_URL='https://ci.example'; npm run verify` → exit 0:
+  - `npm test`: `# tests 167`, `# pass 167`, `# fail 0`
+  - `npm run test:frontend`: `# tests 108`, `# pass 108`, `# fail 0`
+  - `npm run build`: `[prerender] Rendered 9 pages, 404.html, llms.txt, llms-full.txt and openapi.json.`
+  - `npm --prefix frontend run test:build`: `# tests 8`, `# pass 8`, `# fail 0`
+  - `npm --prefix frontend run verify:seo`: `verify-seo: build dist, 9 pages from the sitemap` / `0 errors, 0 warnings.`
+- `$env:DATA_REMOTE='off'; $env:PORT='3456'; node backend/src/index.js` + `GET http://127.0.0.1:3456/health` → exit 0: `{"success":true,"data":{"name":"India Petroleum API (PPAC fuel prices)","coverage":{"first_date":"2017-06-16","last_date":"2026-12-02"},"data_source":"bundled","status":"operational"},...}`.
+- `node api.data.gov.in probe` (using `mandi-api`'s `DATA_GOV_API_KEY`) → HTTP 200 on all 3 PPAC resources: `7b624b4a...` (consumption, 660 rows, updated `2026-12-02T22:15:22Z`), `8b75d7c2...` (production, 825 rows, updated `2026-11-26T03:01:35Z`), `518e560e...` (trade, 3,882 rows, updated `2026-11-13T04:00:48Z`).
+- `wf check J1-1 J2-1 J2-2 J3-1 J3-F1` (QA helper on baseline) → exit 0 (`J1-1` 6319ms, `J2-1` 2846ms, `J2-2` 1286ms, `J3-1` 711ms, `J3-F1` 5696ms).
+
+### Works / Claimed / Missing
+- **Works**: Module A backend (`/health`, `/v1/prices*`, `/v1/cities`, `/v1/meta`), `DataStore` remote refresh/validation, `ingest/` PPAC metro PDF parser & continuity checks, React+Vite portal & SSG prerender/SEO/GEO build (`npm run verify` passes 167+108+8 tests with `SITE_URL` set).
+- **Claimed**: Live Vercel deployment (`https://india-petroleum-api.vercel.app`) & `fuel-ingest.yml` 3-hourly GitHub Actions cron (not re-run locally); `dist.test.mjs` requires `SITE_URL` or `VERCEL_PROJECT_PRODUCTION_URL` at build time (fails if built without `SITE_URL`).
+- **Missing**: Module B (`India Petroleum Statistics API (PPAC)`): `data/stats/` files, `data.gov.in` ingest + validation + workflow, backend `/v1/consumption`, `/v1/production`, `/v1/trade`, `/v1/products` routes, frontend `/statistics` route + docs/playground/status updates, and `DATA_GOV_API_KEY` secret on `shrinivas-sn/india-petroleum-api` GitHub repo (per owner, browser licence verification deferred to owner).
+
 ## Log
 <!-- Newest last: date, stage, done, verified, next. -->
 - 2026-12-03 job fix: check all my api project health and ci if anything broken fix them properly not temperuary fix i need proper fix
 - 2026-12-03 tiny fix: check all my api project health and ci if anything broken fix them properly not temperuary fix i need proper fix (baseline: test exit 1, 1 failing lines; build none)
 - 2026-12-03 tiny escalated: 7 files (max 3); the job continues at size small
+- 2026-12-03 survey: started change job on `feat/petroleum-statistics`, added profiles (`http-api`, `web-ui`, `data-pipeline`), set size `small`, inventoried codebase, verified `npm run verify` (`167+108+8` pass, SEO `0/0`) with `SITE_URL`, verified `data.gov.in` PPAC resources; awaiting QA baseline checks.
+- 2026-12-03 job change: integrate Module B: India Petroleum Statistics API (PPAC) into india-petroleum-api; cleared tiny
+- 2026-12-03 lock J1-1, J2-1, J2-2, J3-1, J3-F1: Survey step 11: lock existing tests mapped to observed journeys J1, J2, J3
+- 2026-12-03 survey: QA mapped & locked J1-1, J2-1, J2-2, J3-1, J3-F1; `wf check` exit 0 across all 5 baseline checks (`usage-report.js` had no separate helper line for the Antigravity subagent). Next: shape.
+- 2026-12-03 shape: drafted Module B journeys `J4`, `J5`, `J6` (`outside-data-api` pack), `## Similar products`, `## Risks`, `## Changes`, and `## Owner said` in `product.md`. Next: specify.
 
 ## Problems
 
@@ -18,3 +54,4 @@
 
 | Date | Stage | Role | Effort | How started | Tokens | Minutes |
 |---|---|---|---|---|---|---|
+| 2026-12-03 | survey | qa | standard | subagent (`qa-write`) | not reported | 3.5 |

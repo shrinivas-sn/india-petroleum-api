@@ -45,7 +45,12 @@
     }
   },
   "approvals": {
-    "plan": null,
+    "plan": {
+      "hash": "d4281363f4b191ad7664d583731e75a84ac6d6d9dc9747ae5a79314bfd45fb78",
+      "at": "2026-12-03T17:20:15.286Z",
+      "by": "owner",
+      "words": "go ahead"
+    },
     "design": null,
     "result": null
   },
@@ -66,5 +71,13 @@
     ],
     "reason": "go ahead with your best choice without breaking whatever is good do that",
     "at": "2026-12-03T16:46:20.097Z"
+  },
+  "journeys": {
+    "J1": "Query daily metro retail fuel prices over HTTP",
+    "J2": "Browse daily metro fuel prices, playground, docs, guides, status, and about in a browser",
+    "J3": "Ingest and validate PPAC daily metro fuel price PDF on schedule",
+    "J4": "Query monthly India petroleum consumption, production, and trade statistics over HTTP",
+    "J5": "Browse monthly petroleum statistics, playground, docs, and status in the portal",
+    "J6": "Ingest, clean, and validate PPAC monthly petroleum statistics from data.gov.in"
   }
 }

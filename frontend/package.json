@@ -10,7 +10,7 @@
     "build": "node scripts/build-snapshot.mjs && vite build && node scripts/prerender.mjs",
     "preview": "vite preview",
     "verify:seo": "node scripts/verify-seo.mjs --dist dist",
-    "test": "node --test scripts/*.test.mjs src/lib/*.test.mjs src/content/*.test.mjs",
+    "test": "node scripts/build-snapshot.mjs && node --test scripts/*.test.mjs src/lib/*.test.mjs src/content/*.test.mjs",
     "test:build": "node --test scripts/after-build/*.test.mjs"
   },
   "dependencies": {

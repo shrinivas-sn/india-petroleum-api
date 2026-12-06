@@ -26,7 +26,7 @@ test('StatisticsPage and built /statistics exist and follow circular palette and
   assert.ok(fs.existsSync(statsDistPath), 'frontend/dist/statistics/index.html missing');
 
   const css = fs.readFileSync(path.join(srcDir, 'index.css'), 'utf8');
-  assert.doesNotMatch(css, /Inter|Space Grotesk|Plus Jakarta Sans|Poppins/i);
+  assert.doesNotMatch(css, /\b(?:Inter|Space Grotesk|Plus Jakarta Sans|Poppins)\b/i);
   assert.doesNotMatch(css, /linear-gradient|radial-gradient|#6366f1|#8b5cf6|backdrop-filter:\s*blur|animate-pulse|@keyframes\s+pulse/i);
 
   // Every spacing px literal on padding/margin/gap in CSS must be in the PICKS.md circular scale (or hairline 1-2px)

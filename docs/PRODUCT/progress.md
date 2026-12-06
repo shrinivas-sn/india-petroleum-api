@@ -51,11 +51,15 @@
 - 2026-12-06 lock J3-L1, J4-1, J5-1, J6-1, J6-F1, J6-L1, J6/outside-data-api/retry-backoff, J6/outside-data-api/timeout, J6/outside-data-api/credential-refused, J6/outside-data-api/no-secret-leak, base/skeleton, base/secrets, base/dependencies, base/errors-visible, base/config-checked, base/data-restore, base/rollback, http-api/contract, http-api/input-validation, http-api/health, web-ui/mobile, web-ui/screen-states, web-ui/speed-budget, web-ui/slop, web-ui/copy, data-pipeline/rerun-safe, data-pipeline/crash-resume, data-pipeline/upstream-change, data-pipeline/backfill, data-pipeline/freshness-alert, data-pipeline/copy-run: Module B and quality checks written
 - 2026-12-06 foundation: added `react-router` mitigation note (`DOCS/DECISIONS.md`), built Module B ingest (`ingest/stats-*.js`, `ingest/run-stats.js`, `.github/workflows/stats-ingest.yml`), fetched live PPAC `data/stats/` (`2022-04..2026-10`; verified ingest + smoke + leak + retry + workflow checks). Next: inspect OGD consumption duplicate keys (`660 -> 515`), then build Module B Backend & Frontend to clear remaining `foundation` (`base/skeleton`) and `build` checks.
 - 2026-12-06 lock J6-1: Fix alphabetical sort expectation (production.json before products.json) in ingest/run-stats.test.js
+- 2026-12-06 lock J6-1, J6-F1, web-ui/slop, J2-2, J5-1: Fix test bugs in stats-store, slop regex word boundary, and verify-build /statistics route
 
 ## Problems
 
 | # | Stage found | What | Impact | Sent to stage | Status |
 |---|---|---|---|---|---|
+| 1 | foundation | `backend/test/stats-store.test.js:229` sets `hugeRemote.fail = null` on `meta.json` before `consumption.json` is fetched, throwing `hugeRemote.fail is not a function` | `J6-1` and `J6-F1` cannot pass for any `StatsStore` fetching `meta.json` first | foundation (qa) | open |
+| 2 | foundation | `frontend/scripts/after-build/slop.test.mjs:29` checks `/Inter\|Space Grotesk\|Plus Jakarta Sans\|Poppins/i` without word boundaries, matching `pointer` / `pointer-events` in `index.css` | `web-ui/slop` false-positives on standard CSS `pointer` rules | foundation (qa) | open |
+| 3 | foundation | `frontend/scripts/after-build/verify-build.test.mjs:13` omits `/statistics` from `ROUTES`, failing `sitemap.xml` count (`10 !== 9`) after Module B adds `/statistics` | `J2-2` and `J5-1` fail whenever `/statistics` is prerendered | foundation (qa) | open |
 
 ## Usage
 

@@ -65,7 +65,7 @@ export default function DocsPage() {
       </section>
 
       {ENDPOINTS.map((endpoint) => {
-        const example = endpoint.example ? examples[endpoint.example] : null;
+        const example = endpoint.exampleKey ? examples[endpoint.exampleKey] : null;
         return (
           <section key={endpoint.id} id={endpoint.id} className="endpoint">
             <h2>{endpoint.title}</h2>
@@ -140,13 +140,18 @@ export default function DocsPage() {
       </section>
 
       <section id="dates">
-        <h2>Dates and prices</h2>
+        <h2>Dates, prices and units</h2>
         <ul className="plain">
           <li>
             <code>date</code> is PPAC&rsquo;s Date of Revision, copied as printed. A note under PPAC&rsquo;s table says a
             daily price change applies from 6:00 AM; the API does not claim what a pump charged at a given hour.
           </li>
           <li>Prices are rupees per litre with two decimals. A footnote on the table says they are Indian Oil Corporation&rsquo;s retail selling prices.</li>
+          <li>
+            Monthly statistics cover consumption and production in <code>&apos;000 MT</code> (thousand metric tonnes) and trade in{' '}
+            <code>&apos;000 MT</code>, <code>Rs crore</code>, and <code>US$ million</code>, keyed by <code>YYYY-MM</code> period.
+            Recent provisional rows carry <code>provisional: true</code>.
+          </li>
           <li>
             There is a row for every day from 16 June 2017, whether or not a price moved. Use{' '}
             <code>/v1/prices/changes</code> to list only the days that did.

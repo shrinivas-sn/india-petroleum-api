@@ -278,7 +278,7 @@ code {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 2.75rem;
+  min-height: 44px;
   padding: 0 var(--space-5);
   border: 0;
   border-radius: 4px;

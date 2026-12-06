@@ -5,7 +5,7 @@ import JsonViewer from '../components/JsonViewer';
 import PriceBoard from '../components/PriceBoard';
 import { PPAC_TABLE_URL } from '../content/site';
 import snapshot from '../generated/snapshot.json';
-import { formatChange, formatCount, formatDate, formatDateTime } from '../lib/format';
+import { formatChange, formatCount, formatDate, formatDateTime, formatMonthYear } from '../lib/format';
 import { changesOver } from '../lib/recent';
 import { useLiveData } from '../lib/live';
 import { cityName, fuelName } from '../lib/series';
@@ -118,22 +118,46 @@ export default function HomePage() {
                 A row for each of {formatCount(meta.day_count)} days, {formatDate(meta.first_date)} to{' '}
                 {formatDate(meta.last_date)}
               </li>
-              <li>Every price change, with the price before and after</li>
+              <li>
+                Monthly PPAC consumption, production, and trade statistics (
+                <Link to="/statistics">
+                  {snapshot.statistics?.meta?.first_period ? formatMonthYear(snapshot.statistics.meta.first_period) : 'Apr 2022'} to{' '}
+                  {snapshot.statistics?.meta?.last_period ? formatMonthYear(snapshot.statistics.meta.last_period) : 'latest'}
+                </Link>
+                )
+              </li>
               <li>The PPAC attribution and posting date on every response</li>
             </ul>
           </div>
           <div>
             <h3>Not covered</h3>
             <ul className="plain">
-              <li>Other cities, which PPAC&rsquo;s table does not list</li>
-              <li>LPG, CNG and other fuels</li>
+              <li>Other cities for daily retail pump prices, which PPAC&rsquo;s metro table does not list</li>
+              <li>Daily retail prices for LPG, CNG and other fuels</li>
               <li>Tax, dealer commission or state-wise breakdowns</li>
-              <li>Dates before 16 June 2017, when daily pricing began</li>
-              <li>Petroleum consumption, production and trade statistics</li>
+              <li>Dates before 16 June 2017 for daily pricing, or before April 2022 for monthly statistics</li>
             </ul>
           </div>
         </div>
       </section>
+
+      {snapshot.statistics?.meta && (
+        <section className="wrap section">
+          <h2>Monthly petroleum statistics</h2>
+          <p className="measure">
+            Explore monthly India consumption, refinery production, and crude or product trade in{' '}
+            <code>&apos;000 MT</code>, <code>Rs crore</code>, and <code>US$ million</code> from{' '}
+            {formatMonthYear(snapshot.statistics.meta.first_period)} to{' '}
+            {formatMonthYear(snapshot.statistics.meta.last_period)} ({formatCount(snapshot.statistics.meta.counts.products)}{' '}
+            normalized products).
+          </p>
+          <p>
+            <Link className="button" to="/statistics">
+              Explore monthly statistics
+            </Link>
+          </p>
+        </section>
+      )}
 
       <section className="wrap section">
         <h2>Where the numbers come from</h2>

@@ -6,7 +6,7 @@
   "regions": ["bom1"],
   "functions": {
     "api/index.js": {
-      "includeFiles": "data/fuel/**",
+      "includeFiles": "{data/fuel/**,data/stats/**}",
       "maxDuration": 15
     }
   },
@@ -14,6 +14,7 @@
     { "source": "/health", "destination": "/api/index.js" },
     { "source": "/v1", "destination": "/api/index.js" },
     { "source": "/v1/(.*)", "destination": "/api/index.js" },
+    { "source": "/statistics", "destination": "/statistics/index.html" },
     { "source": "/docs", "destination": "/docs/index.html" },
     { "source": "/playground", "destination": "/playground/index.html" },
     { "source": "/status", "destination": "/status/index.html" },
@@ -36,6 +37,26 @@
     },
     {
       "source": "/v1/meta",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=300" }]
+    },
+    {
+      "source": "/v1/consumption(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=300" }]
+    },
+    {
+      "source": "/v1/production(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=300" }]
+    },
+    {
+      "source": "/v1/trade(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=300" }]
+    },
+    {
+      "source": "/v1/products(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=300" }]
+    },
+    {
+      "source": "/v1/stats/latest",
       "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=300" }]
     },
     {

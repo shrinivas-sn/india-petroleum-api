@@ -26,10 +26,10 @@
       "count": 1
     },
     "J2-2": {
-      "sha256": "f9cba9b9944c4293345773b0b89c8cac408bc10726c55f2d8366b908eca02004",
-      "at": "2026-12-03T16:42:06.485Z",
-      "reason": "Survey step 11: lock existing tests mapped to observed journeys J1, J2, J3",
-      "count": 1
+      "sha256": "47b4eb63c98d5f8e46c5a43258b797ffc16944ecb321bb384be2e87abbd184b1",
+      "at": "2026-12-06T04:53:34.565Z",
+      "reason": "Fix test bugs in stats-store, slop regex word boundary, and verify-build /statistics route",
+      "count": 2
     },
     "J3-1": {
       "sha256": "1684c9d2ca7819a49469061f14191dab1e02c0887aa48f9f99d2286cf2961fd2",
@@ -56,22 +56,22 @@
       "count": 1
     },
     "J5-1": {
-      "sha256": "df23e5dff6386d9420c408f8e902018f8ad49323bdf4be1a45f1f45d62c0679c",
-      "at": "2026-12-06T04:31:34.194Z",
-      "reason": "Module B and quality checks written",
-      "count": 1
-    },
-    "J6-1": {
-      "sha256": "90dc824a5de7675f739b573a98440f0015f80bdf1e11b9878ef6344e39115d21",
-      "at": "2026-12-06T04:38:27.651Z",
-      "reason": "Fix alphabetical sort expectation (production.json before products.json) in ingest/run-stats.test.js",
+      "sha256": "ff816bc5bf601478dc963ba383bffbb3c4b884f9c8f9961b04b10781688c6129",
+      "at": "2026-12-06T04:53:34.565Z",
+      "reason": "Fix test bugs in stats-store, slop regex word boundary, and verify-build /statistics route",
       "count": 2
     },
+    "J6-1": {
+      "sha256": "c89da56078cf4543285afe4c4f467491183cb1eaa39780a5e425f65d480d7b69",
+      "at": "2026-12-06T04:53:34.565Z",
+      "reason": "Fix test bugs in stats-store, slop regex word boundary, and verify-build /statistics route",
+      "count": 3
+    },
     "J6-F1": {
-      "sha256": "f7632d5a48d207b672d97db5b860cb659a9f0c09635d942f902bbc8da71e631e",
-      "at": "2026-12-06T04:31:34.194Z",
-      "reason": "Module B and quality checks written",
-      "count": 1
+      "sha256": "065b011be4742c7d922f99461f1163c80e8f13fbed028c670702243f197e4c6d",
+      "at": "2026-12-06T04:53:34.565Z",
+      "reason": "Fix test bugs in stats-store, slop regex word boundary, and verify-build /statistics route",
+      "count": 2
     },
     "J6-L1": {
       "sha256": "b2debdfd3508c3913d4baea4982809d066a11512e7ec2f454519fddb47cda14b",
@@ -182,10 +182,10 @@
       "count": 1
     },
     "web-ui/slop": {
-      "sha256": "25dbd5c8efa57ec63b5862ad55d6f5f41dd3ce93f9e2fc14a2b6916e8c364a10",
-      "at": "2026-12-06T04:31:34.194Z",
-      "reason": "Module B and quality checks written",
-      "count": 1
+      "sha256": "3fb2ffc87bb49639e009c81254692623b3751068e59b9c4047c29faa5b51a8bd",
+      "at": "2026-12-06T04:53:34.565Z",
+      "reason": "Fix test bugs in stats-store, slop regex word boundary, and verify-build /statistics route",
+      "count": 2
     },
     "web-ui/copy": {
       "sha256": "291cf2b9adab4bf7dad7826d7ac425184c410e8f44886ac33c03cfa728cadebf",

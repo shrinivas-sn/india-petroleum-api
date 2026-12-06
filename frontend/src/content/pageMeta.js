@@ -12,6 +12,11 @@ export const PAGE_META = {
     description:
       'Free, keyless REST API for daily petrol and diesel prices in Delhi, Mumbai, Chennai and Kolkata since June 2017, from the PPAC price table.',
   },
+  '/statistics': {
+    title: 'Monthly petroleum statistics | India Petroleum API',
+    description:
+      'Monthly Indian petroleum consumption, production, and crude or product imports and exports from PPAC since April 2022, in thousand metric tonnes.',
+  },
   '/docs': {
     title: 'API reference | India Petroleum API',
     description:

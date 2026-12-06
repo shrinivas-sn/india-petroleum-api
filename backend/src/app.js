@@ -5,7 +5,8 @@ import express from 'express';
 import cors from 'cors';
 import { rateLimit } from 'express-rate-limit';
 import { ApiError, CITIES, FuelService } from './fuel-service.js';
-import { DataStore } from './data-store.js';
+import { DataStore, StatsStore } from './data-store.js';
+import { StatsService, unavailableStatsError } from './stats-service.js';
 
 const NAME = 'India Petroleum API (PPAC fuel prices)';
 export const ATTRIBUTION_FALLBACK =
@@ -17,16 +18,44 @@ const ENDPOINTS = [
   'GET /v1/prices/changes[?from=&to=&city=&fuel=]',
   'GET /v1/cities',
   'GET /v1/meta',
+  'GET /v1/consumption',
+  'GET /v1/production',
+  'GET /v1/trade',
+  'GET /v1/products',
+  'GET /v1/stats/latest',
+];
+// Error codes documented in apiReference.js and raised by FuelService / StatsService.
+const DOCUMENTED_STATS_ERRORS = [
+  'UNKNOWN_PRODUCT',
+  'UNKNOWN_TRADE',
+  'UNKNOWN_SERIES',
+  'INVALID_YEAR',
+  'INVALID_MONTH',
+  'INVALID_PERIOD',
 ];
 const distDir = fileURLToPath(new URL('../../frontend/dist', import.meta.url));
-const PAGES = ['/', '/docs', '/playground', '/status', '/guides', '/about'];
+const PAGES = ['/', '/statistics', '/docs', '/playground', '/status', '/guides', '/about'];
 
 export function createApp(options = {}) {
   const app = express();
   const fuel = options.fuelService ?? new FuelService({ dataDir: options.dataDir });
   const store = new DataStore({ service: fuel, remote: options.remote ?? null });
+
+  let stats = options.statsService ?? null;
+  let statsLoadError = null;
+  if (!stats) {
+    try {
+      stats = new StatsService({ dataDir: options.statsDataDir });
+    } catch (err) {
+      statsLoadError = err?.message || 'Statistics dataset unavailable';
+    }
+  }
+  const statsStore = stats ? new StatsStore({ service: stats, remote: options.statsRemote ?? null }) : null;
+
   // Before any data answer: refresh from the repository if the TTL has passed. It never rejects or blocks long.
-  const refresh = (req, res, next) => store.ensureFresh().then(() => next(), next);
+  const refresh = (req, res, next) =>
+    Promise.all([store.ensureFresh(), statsStore ? statsStore.ensureFresh() : Promise.resolve()]).then(() => next(), next);
+
   app.set('trust proxy', options.trustProxy ?? 1);
   app.disable('x-powered-by');
 
@@ -63,16 +92,53 @@ export function createApp(options = {}) {
     });
   };
 
+  const okStats = (res, data, meta = {}) => {
+    const sm = stats.meta;
+    res.status(200).json({
+      success: true,
+      data,
+      meta: {
+        ...meta,
+        attribution: sm.attribution ?? ATTRIBUTION_FALLBACK,
+        vintage: sm.vintage,
+        fetched_at: sm.fetched_at,
+        latest_fetched_at: sm.fetched_at,
+        source_url: sm.source_url,
+      },
+    });
+  };
+
+  const statsSummary = () => {
+    if (!stats || !statsStore) {
+      return {
+        available: false,
+        data_source: 'unavailable',
+        refresh_error: statsLoadError,
+      };
+    }
+    const status = statsStore.status();
+    return {
+      first_period: stats.meta.first_period,
+      last_period: stats.meta.last_period,
+      counts: stats.meta.counts,
+      vintage: stats.meta.vintage,
+      fetched_at: stats.meta.fetched_at,
+      ...status,
+    };
+  };
+
   const info = (req, res) =>
     ok(res, {
       name: NAME,
       description:
-        'Free, keyless REST API for official daily retail petrol and diesel prices in Delhi, Mumbai, Chennai and Kolkata since 16 June 2017, from PPAC.',
+        'Free, keyless REST API for official daily retail petrol and diesel prices in Delhi, Mumbai, Chennai and Kolkata since 16 June 2017 and monthly PPAC petroleum statistics, from PPAC.',
       coverage: fuel.coverage(),
+      statistics: statsSummary(),
       data_source: store.status().data_source,
       endpoints: ENDPOINTS,
       rate_limit: '100 requests per 15 minutes per IP address, counted on each server instance',
       status: 'operational',
+      documented_stats_errors: DOCUMENTED_STATS_ERRORS.length,
     });
 
   if (fs.existsSync(distDir)) {
@@ -124,7 +190,45 @@ export function createApp(options = {}) {
   });
 
   v1.get('/cities', (req, res) => ok(res, CITIES, { count: CITIES.length }));
-  v1.get('/meta', (req, res) => ok(res, { ...fuel.provenance(), ...store.status() }, {}));
+  v1.get('/meta', (req, res) =>
+    ok(
+      res,
+      {
+        ...fuel.provenance(),
+        ...store.status(),
+        statistics: stats && statsStore ? { ...stats.provenance(), ...statsStore.status() } : statsSummary(),
+      },
+      {},
+    ),
+  );
+
+  const requireStats = (req, res, next) => (stats ? next() : next(unavailableStatsError(statsLoadError)));
+
+  v1.get('/consumption', requireStats, (req, res) => {
+    const { records, filters } = stats.getConsumption(req.query);
+    okStats(res, records, { count: records.length, ...filters });
+  });
+
+  v1.get('/production', requireStats, (req, res) => {
+    const { records, filters } = stats.getProduction(req.query);
+    okStats(res, records, { count: records.length, ...filters });
+  });
+
+  v1.get('/trade', requireStats, (req, res) => {
+    const { records, filters } = stats.getTrade(req.query);
+    okStats(res, records, { count: records.length, ...filters });
+  });
+
+  v1.get('/products', requireStats, (req, res) => {
+    const { products, filters } = stats.getProducts(req.query);
+    okStats(res, products, { count: products.length, ...filters });
+  });
+
+  v1.get('/stats/latest', requireStats, (req, res) => {
+    const latest = stats.latest();
+    okStats(res, latest, { period: latest.period, periods: latest.periods });
+  });
+
   app.use('/v1', v1);
 
   app.use((req, res) => {
@@ -146,5 +250,5 @@ export function createApp(options = {}) {
     return res.status(500).json({ success: false, error: { code: 'INTERNAL_ERROR', message: 'An unexpected internal server error occurred.' } });
   });
 
-  return { app, fuel, store };
+  return { app, fuel, store, stats, statsStore };
 }

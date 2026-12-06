@@ -2,6 +2,7 @@ import { Link, NavLink } from 'react-router-dom';
 import { SITE_NAME } from '../content/site';
 
 const LINKS = [
+  ['/statistics', 'Statistics'],
   ['/docs', 'Docs'],
   ['/playground', 'Playground'],
   ['/guides', 'Guides'],

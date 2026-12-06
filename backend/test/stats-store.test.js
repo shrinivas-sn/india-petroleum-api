@@ -211,22 +211,19 @@ test('refuses redirect, timeout, 8MB cap, and partial 5-file mismatch without mu
   // 8 MB MAX_BYTES stream cap
   const hugeRemote = fakeRemote(makeStatsDataset('2025-03'));
   let pulled = 0;
-  hugeRemote.fail = (name) => {
-    if (name !== 'consumption.json') return null;
-    const huge = new ReadableStream({
-      pull(controller) {
-        pulled += 1;
-        controller.enqueue(new Uint8Array(64 * 1024));
-        if (pulled > 200) controller.close();
-      },
-    });
-    return { status: 200, ok: true, headers: { get: () => null }, body: huge };
-  };
   const origHuge = hugeRemote.fetchFn;
   hugeRemote.fetchFn = async (url, opts) => {
     const name = url.split('/').pop();
-    if (name === 'consumption.json') return hugeRemote.fail(name);
-    hugeRemote.fail = null;
+    if (name === 'consumption.json') {
+      const huge = new ReadableStream({
+        pull(controller) {
+          pulled += 1;
+          controller.enqueue(new Uint8Array(64 * 1024));
+          if (pulled > 200) controller.close();
+        },
+      });
+      return { status: 200, ok: true, headers: { get: () => null }, body: huge };
+    }
     return origHuge(url, opts);
   };
   const c = storeWith(hugeRemote);

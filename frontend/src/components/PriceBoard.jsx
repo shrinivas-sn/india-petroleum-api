@@ -22,7 +22,8 @@ export default function PriceBoard({ latest, changes, lastChange }) {
   else if (anyHeld) note = '. Under each price: how long it has stayed the same.';
   else if (anyChange) note = '. Under each price: the change over the last 1, 7 and 30 days.';
   return (
-    <table className="board">
+    <div className="table-scroll" role="region" aria-label="Latest metro retail prices" tabIndex={0}>
+      <table className="board">
       <caption>
         Retail price in rupees per litre on {formatDate(latest.date)}
         {note}
@@ -72,5 +73,6 @@ export default function PriceBoard({ latest, changes, lastChange }) {
         ))}
       </tbody>
     </table>
+    </div>
   );
 }

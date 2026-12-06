@@ -7,6 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createApp } from '../../backend/src/app.js';
 import { DEFAULT_DATA_DIR } from '../../backend/src/fuel-service.js';
+import { StatsService } from '../../backend/src/stats-service.js';
 import { examplePaths } from './example-paths.mjs';
 import { buildSnapshot } from './snapshot.mjs';
 
@@ -36,7 +37,13 @@ export async function writeSnapshot() {
   const days = readJson('daily.json').days;
   const moves = readJson('changes.json').changes;
   const meta = readJson('meta.json');
-  const snapshot = buildSnapshot({ days, moves, meta, examples: await collectExamples(meta) });
+  const statsService = new StatsService();
+  const statistics = {
+    meta: statsService.meta,
+    latest: statsService.latest(),
+    products: statsService.products,
+  };
+  const snapshot = buildSnapshot({ days, moves, meta, examples: await collectExamples(meta), statistics });
   fs.mkdirSync(path.dirname(outFile), { recursive: true });
   fs.writeFileSync(outFile, `${JSON.stringify(snapshot)}\n`);
   return snapshot;

@@ -3,14 +3,16 @@ import StatusBadge from '../components/StatusBadge';
 import { PPAC_TABLE_URL } from '../content/site';
 import snapshot from '../generated/snapshot.json';
 import { apiGet } from '../lib/api';
-import { formatCount, formatDate, formatDateTime } from '../lib/format';
+import { formatCount, formatDate, formatDateTime, formatMonthYear } from '../lib/format';
 import { STALE_AFTER_DAYS, checkMeta } from '../lib/live-state';
+
+const STATS_STALE_DAYS = 45;
 
 const STEPS = [
   'A GitHub Actions job downloads PPAC’s metro price file (a PDF) and reads its text.',
   'It checks that every day from 16 June 2017 is present once and that no earlier price changed. If a check fails, the job stops and nothing is published.',
-  'Otherwise it commits the new rows to the data files in the repository. The job runs every three hours, so a new day is picked up the same day it appears on PPAC’s site.',
-  'The API fetches those files from the repository about every ten minutes and uses them only if they pass the same checks, so no redeploy is needed. It never contacts PPAC when you ask.',
+  'A separate monthly workflow fetches PPAC consumption, production, and trade datasets from data.gov.in, strips footnote marks, and validates the schema.',
+  'The API fetches those files from the repository about every ten minutes and uses them only if they pass validation, so no redeploy is needed. It never contacts PPAC or data.gov.in when you ask.',
 ];
 
 export default function StatusPage() {
@@ -24,7 +26,12 @@ export default function StatusPage() {
           apiGet('/health', { signal: controller.signal }),
           apiGet('/v1/meta', { signal: controller.signal }),
         ]);
-        setLive({ state: 'up', healthMs: health.ms, meta: checkMeta(meta.body) });
+        setLive({
+          state: 'up',
+          healthMs: health.ms,
+          meta: checkMeta(meta.body),
+          statsMeta: meta.body?.data?.statistics || null,
+        });
       } catch (error) {
         if (error.name !== 'AbortError') setLive({ state: 'down', message: error.message });
       }
@@ -33,8 +40,11 @@ export default function StatusPage() {
   }, []);
 
   const meta = live.state === 'up' ? live.meta : snapshot.meta;
+  const statsMeta = (live.state === 'up' && live.statsMeta) ? live.statsMeta : snapshot.statistics?.meta;
   const behind = live.state === 'up' ? live.meta.days_behind : null;
   const stale = behind !== null && behind > STALE_AFTER_DAYS;
+  const statsBehind = live.state === 'up' && typeof statsMeta?.days_behind === 'number' ? statsMeta.days_behind : null;
+  const statsStale = live.state === 'up' ? Boolean(statsMeta?.stale) : false;
 
   const badge =
     live.state === 'up' ? (
@@ -51,9 +61,10 @@ export default function StatusPage() {
       <p className="measure">
         The service check runs in your browser against this site&rsquo;s own API.{' '}
         {live.state === 'up' ? 'The figures below are live.' : 'Until it answers, the figures are those from the last build.'}{' '}
-        Last updated: 01 Dec 2026.
+        Last updated: 06 Dec 2026.
       </p>
 
+      <h2>Daily retail fuel prices (Module A)</h2>
       <dl className="facts">
         <div>
           <dt>Service</dt>
@@ -104,9 +115,61 @@ export default function StatusPage() {
         </div>
       </dl>
 
+      {statsMeta && (
+        <>
+          <h2>Monthly petroleum statistics (Module B)</h2>
+          <dl className="facts">
+            <div>
+              <dt>Coverage</dt>
+              <dd>
+                {formatMonthYear(statsMeta.first_period)} to {formatMonthYear(statsMeta.last_period)}
+              </dd>
+            </div>
+            <div>
+              <dt>Statistics freshness</dt>
+              <dd>
+                {statsBehind === null ? (
+                  <span className="muted">Known once the service answers</span>
+                ) : (
+                  <>
+                    <span className="fact-count">{statsBehind}d</span>{' '}
+                    <StatusBadge tone={statsStale ? 'warn' : 'ok'}>{statsStale ? 'Stale' : 'Current'}</StatusBadge>
+                    <span className="muted"> (limit {STATS_STALE_DAYS} days)</span>
+                  </>
+                )}
+              </dd>
+            </div>
+            <div>
+              <dt>Dataset vintage</dt>
+              <dd>{statsMeta.vintage || '—'}</dd>
+            </div>
+            <div>
+              <dt>Downloaded by this service</dt>
+              <dd>{statsMeta.fetched_at ? formatDateTime(statsMeta.fetched_at) : '—'}</dd>
+            </div>
+            <div>
+              <dt>Records stored</dt>
+              <dd>
+                {formatCount(statsMeta.counts?.consumption ?? 0)} consumption ·{' '}
+                {formatCount(statsMeta.counts?.production ?? 0)} production ·{' '}
+                {formatCount(statsMeta.counts?.trade ?? 0)} trade ({formatCount(statsMeta.counts?.products ?? 0)} products)
+              </dd>
+            </div>
+            <div>
+              <dt>Feed source &amp; refresh</dt>
+              <dd>
+                {statsMeta.data_source || 'bundled'}
+                {statsMeta.refresh_error && <span className="muted"> · {statsMeta.refresh_error}</span>}
+              </dd>
+            </div>
+          </dl>
+        </>
+      )}
+
       <p className="measure">
         Days behind counts calendar days in India between today and the newest price date. Up to {STALE_AFTER_DAYS} is
-        normal around weekends and holidays; more means the daily job has stalled.
+        normal around weekends and holidays; more means the daily job has stalled. Monthly statistics alert after{' '}
+        {STATS_STALE_DAYS} days without a refresh.
       </p>
 
       <h2>How the data gets here</h2>
@@ -116,7 +179,7 @@ export default function StatusPage() {
         ))}
       </ol>
       <p className="measure">
-        The original table is on{' '}
+        The original retail table is on{' '}
         <a href={PPAC_TABLE_URL} rel="noopener noreferrer">
           PPAC&rsquo;s site
         </a>

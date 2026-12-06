@@ -59,7 +59,7 @@ export function revisionDaysByYear(moves) {
 
 // No price history is stored here: the home chart reads its rows from the API. `examples.recent` (the
 // last three months for Delhi, the API's own answer) is only the first paint and the fallback.
-export function buildSnapshot({ days, moves, meta, examples = {} }) {
+export function buildSnapshot({ days, moves, meta, examples = {}, statistics = null }) {
   return {
     meta: {
       first_date: meta.first_date,
@@ -76,6 +76,7 @@ export function buildSnapshot({ days, moves, meta, examples = {} }) {
     highlights: highlights(moves),
     longest_flat: longestFlat(days, 'delhi'),
     revision_days_by_year: revisionDaysByYear(moves),
+    ...(statistics ? { statistics } : {}),
     examples,
   };
 }

@@ -88,6 +88,7 @@ export function buildLlmsTxt({ manifest, guides = [], portalUrl, identity }) {
     '',
     '## Docs',
     '',
+    `- [Monthly Petroleum Statistics](${portal}/statistics): Interactive monthly consumption, production, and trade explorer`,
     `- [API Documentation](${portal}/docs): Endpoints, query parameters, response schemas, and examples`,
     ...guides.map((g) => `- [${g.title}](${portal}/guides/${g.id}): ${g.summary}`),
     `- [OpenAPI 3.1 Specification](${portal}/openapi.json): Machine-readable API specification`,

@@ -12,8 +12,13 @@ Source: Petroleum Planning & Analysis Cell (PPAC), Ministry of Petroleum and Nat
 | `GET /v1/prices?from=&to=[&city=][&fuel=]` | One row per day in the range (at most 3,660 days) |
 | `GET /v1/prices/changes[?from=&to=&city=&fuel=]` | Only the days a price moved, with the price before and after |
 | `GET /v1/cities` | The four city slugs |
-| `GET /v1/meta` | Source file URL and SHA-256, download time, first and last date, `days_behind` |
-| `GET /health` | API name, coverage and endpoint list |
+| `GET /v1/consumption[?product=&year=&month=&from=&to=]` | Monthly petroleum consumption in `'000 MT` |
+| `GET /v1/production[?product=&year=&month=&from=&to=]` | Monthly petroleum production in `'000 MT` |
+| `GET /v1/trade[?trade=import\|export&product=&year=&month=&from=&to=]` | Monthly crude and product imports/exports (`'000 MT`, Rs crore, US$ million) |
+| `GET /v1/products[?series=consumption\|production\|trade]` | Canonical product slugs and source aliases |
+| `GET /v1/stats/latest` | Latest monthly consumption, production and trade snapshot |
+| `GET /v1/meta` | Fuel and statistics provenance, fetch timestamps and freshness |
+| `GET /health` | API name, coverage, statistics summary and endpoint list |
 
 Dates are `YYYY-MM-DD`. Errors use `{ "success": false, "error": { "code", "message" } }`. The rate limit is 100 requests per 15 minutes per IP address, counted separately on each server instance. The portal's Docs page lists every parameter and error code with real responses.
 
@@ -33,8 +38,10 @@ All optional; set them as environment variables on the server.
 | Variable | Default | Effect |
 |---|---|---|
 | `DATA_REMOTE` | on | `off` serves only the data bundled with the deploy (local runs and tests) |
-| `DATA_BASE_URL` | this repository's `main` branch, `data/fuel` on raw.githubusercontent.com | Where the newest data files are fetched from; must be https |
+| `DATA_BASE_URL` | this repository's `main` branch, `data/fuel` on raw.githubusercontent.com | Where the newest fuel price files are fetched from; must be https |
+| `STATS_DATA_BASE_URL` | this repository's `main` branch, `data/stats` on raw.githubusercontent.com | Where the newest monthly statistics files are fetched from; must be https |
 | `DATA_TTL_SECONDS` | `600` | Least time between checks for newer data on one server instance (values under 30 are ignored) |
+| `DATA_GOV_API_KEY` | unset (ingest only) | Key for `ingest/run-stats.js` to fetch PPAC resources from `api.data.gov.in`; never needed by the HTTP API |
 | `PORT` | `3000` | Port for `npm start` |
 | `SITE_URL` | Vercel's production host | Canonical origin for the sitemap and canonical tags; without one the build emits none |
 
@@ -56,7 +63,7 @@ cd frontend && npm install && npm run build   # portal into frontend/dist, serve
 
 ## Status
 
-The fuel module is live at https://india-petroleum-api.vercel.app (deployed from the local source with the Vercel CLI). New data reaches it without a deploy, because the API reads the repository. The Vercel project is not yet linked to this GitHub repository, so a code change needs `vercel deploy --prod`; what is left, and who does it, is in `docs/GO-LIVE.md`. Monthly petroleum statistics (consumption, production and trade from data.gov.in) are not built. `docs/DECISIONS.md` records why the code looks the way it does, and `docs/DATA-NOTES.md` records how PPAC's file is read and checked.
+The fuel module is live at https://india-petroleum-api.vercel.app (deployed from the local source with the Vercel CLI). New data reaches it without a deploy, because the API reads the repository. The Vercel project is not yet linked to this GitHub repository, so a code change needs `vercel deploy --prod`; what is left, and who does it, is in `docs/GO-LIVE.md`. Monthly petroleum statistics (consumption, production and trade from data.gov.in) are available under `/v1/consumption`, `/v1/production`, `/v1/trade`, `/v1/products`, `/v1/stats/latest`, and the `/statistics` portal page. `docs/DECISIONS.md` records why the code looks the way it does, and `docs/DATA-NOTES.md` records how PPAC's files are read and checked.
 
 ## Licence
 

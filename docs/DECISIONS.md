@@ -136,3 +136,8 @@ Each finding was re-read against the code before acting.
 
 - **Why.** `npm --prefix frontend audit --omit=dev` reports a high advisory in `react-router` (via `react-router-dom` 6.x) relating to server-side `createBrowserRouter` hydration and open-redirect / XSS patterns in dynamic router data loaders.
 - **Risk assessment & mitigation.** This portal uses only static client-side `<Routes>` declarations in `frontend/src/App.jsx` with fixed string `path` routes and static SSG prerendering (`frontend/scripts/prerender.mjs`); it does not use `createBrowserRouter`, server-side loader hydration, or user-controlled redirect targets. Root production dependencies report `0` vulnerabilities. Tracked for a major-version upgrade to `react-router-dom` v7 in a dedicated maintenance pass so Module B does not introduce breaking router changes alongside API integration.
+
+## 2026-12-06 — PPAC consumption duplicate rows verification (Module B)
+
+- **Finding.** Direct inspection of `data.gov.in` PPAC consumption resource (`7b624b4a-1456-4945-80d0-dfb5e40ddcff`) returned `660` raw rows (`0` non-data rows, `0` null quantities) collapsing to `515` unique `(period, product_slug)` keys (`145` duplicates, e.g. `January|2026|others`, `February|2026|ldo`, `February|2026|bitumen`). All `145` duplicate pairs have identical `quantity_000_metric_tonnes_` (`0` differing-quantity duplicates).
+- **Decision.** Keep deterministic `byKey.set(\`${period}|${slug}\`, ...)` deduplication in `ingest/stats-normalize.js` without summing or disambiguating, as the upstream resource repeats identical rows rather than splitting sub-categories.

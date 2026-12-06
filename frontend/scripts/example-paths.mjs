@@ -9,11 +9,17 @@ export function examplePaths({ first_date: first, last_date: last }) {
   const fiveDays = exampleWindow(last, 5);
   const board = exampleWindow(last, 31);
   const quarter = windowFor('3m', first, last);
+  const statsYear = last.slice(0, 4);
   return {
     latest: '/v1/prices/latest',
     range: `/v1/prices?city=delhi&from=${week.from}&to=${week.to}`,
     changes: `/v1/prices/changes?city=delhi&fuel=petrol&from=${year.from}&to=${year.to}`,
     cities: '/v1/cities',
+    consumption: `/v1/consumption?product=hsd&year=${statsYear}`,
+    production: `/v1/production?product=hsd&year=${statsYear}`,
+    trade: `/v1/trade?trade=import&product=crude-oil&year=${statsYear}`,
+    products: '/v1/products',
+    statsLatest: '/v1/stats/latest',
     meta: '/v1/meta',
     health: '/health',
     missingParam: '/v1/prices?city=delhi',

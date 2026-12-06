@@ -14,6 +14,36 @@ const FUEL_PARAM = {
   required: false,
   description: 'Limit the answer to one fuel. Left out, both fuels are returned. Any other value is a 404 UNKNOWN_FUEL that lists the valid ones.',
 };
+const PRODUCT_PARAM = {
+  name: 'product',
+  type: 'product slug (see /v1/products)',
+  required: false,
+  description: 'Filter by canonical product slug such as hsd, ms, lpg, atf, or crude-oil. Unknown slugs return 404 UNKNOWN_PRODUCT.',
+};
+const YEAR_PARAM = {
+  name: 'year',
+  type: 'YYYY',
+  required: false,
+  description: 'Filter to a single calendar year (e.g. 2025). Invalid values return 400 INVALID_YEAR.',
+};
+const MONTH_PARAM = {
+  name: 'month',
+  type: '1..12',
+  required: false,
+  description: 'Filter to a single calendar month (1 to 12). Invalid values return 400 INVALID_MONTH.',
+};
+const PERIOD_FROM_PARAM = {
+  name: 'from',
+  type: 'YYYY-MM',
+  required: false,
+  description: 'Start month inclusive in YYYY-MM form (e.g. 2024-01). Invalid values return 400 INVALID_PERIOD.',
+};
+const PERIOD_TO_PARAM = {
+  name: 'to',
+  type: 'YYYY-MM',
+  required: false,
+  description: 'End month inclusive in YYYY-MM form (e.g. 2025-12). Invalid values or from > to return 400 INVALID_PERIOD.',
+};
 
 export const ENDPOINTS = [
   {
@@ -22,7 +52,7 @@ export const ENDPOINTS = [
     title: 'Newest prices',
     summary: 'The newest day in the stored data: all four cities, petrol and diesel.',
     params: [],
-    example: 'latest',
+    exampleKey: 'latest',
   },
   {
     id: 'prices',
@@ -35,7 +65,8 @@ export const ENDPOINTS = [
       CITY_PARAM,
       FUEL_PARAM,
     ],
-    example: 'range',
+    example: '/v1/prices?from=2017-06-16&to=2017-06-22',
+    exampleKey: 'range',
   },
   {
     id: 'changes',
@@ -48,7 +79,7 @@ export const ENDPOINTS = [
       CITY_PARAM,
       FUEL_PARAM,
     ],
-    example: 'changes',
+    exampleKey: 'changes',
   },
   {
     id: 'cities',
@@ -56,23 +87,82 @@ export const ENDPOINTS = [
     title: 'Cities',
     summary: 'The four cities the table covers, with the slug to use in the city parameter.',
     params: [],
-    example: 'cities',
+    exampleKey: 'cities',
+  },
+  {
+    id: 'consumption',
+    path: '/v1/consumption',
+    title: 'Monthly consumption',
+    summary: "Monthly petroleum product consumption in India in '000 MT, normalized from PPAC records since April 2022.",
+    params: [PRODUCT_PARAM, YEAR_PARAM, MONTH_PARAM, PERIOD_FROM_PARAM, PERIOD_TO_PARAM],
+    exampleKey: 'consumption',
+  },
+  {
+    id: 'production',
+    path: '/v1/production',
+    title: 'Monthly production',
+    summary: "Monthly refinery and crude oil production in '000 MT, normalized from PPAC records since April 2022.",
+    params: [PRODUCT_PARAM, YEAR_PARAM, MONTH_PARAM, PERIOD_FROM_PARAM, PERIOD_TO_PARAM],
+    exampleKey: 'production',
+  },
+  {
+    id: 'trade',
+    path: '/v1/trade',
+    title: 'Monthly imports and exports',
+    summary: "Monthly crude oil and petroleum product imports and exports in '000 MT, Rs crore, and US$ million.",
+    params: [
+      {
+        name: 'trade',
+        type: 'import | export',
+        required: false,
+        description: 'Filter to import or export flows. Any other value returns 404 UNKNOWN_TRADE.',
+      },
+      PRODUCT_PARAM,
+      YEAR_PARAM,
+      MONTH_PARAM,
+      PERIOD_FROM_PARAM,
+      PERIOD_TO_PARAM,
+    ],
+    exampleKey: 'trade',
+  },
+  {
+    id: 'products',
+    path: '/v1/products',
+    title: 'Product catalogue',
+    summary: 'Canonical product slugs, display names, covered series, and PPAC source aliases.',
+    params: [
+      {
+        name: 'series',
+        type: 'consumption | production | trade',
+        required: false,
+        description: 'Limit to products present in a specific statistics series. Unknown values return 404 UNKNOWN_SERIES.',
+      },
+    ],
+    exampleKey: 'products',
+  },
+  {
+    id: 'stats-latest',
+    path: '/v1/stats/latest',
+    title: 'Latest monthly statistics',
+    summary: 'The most recent available month for consumption, production, and trade in one response.',
+    params: [],
+    exampleKey: 'statsLatest',
   },
   {
     id: 'meta',
     path: '/v1/meta',
     title: 'Data provenance and freshness',
-    summary: 'Where the stored data came from and how current it is: the PPAC file URL and its SHA-256, when it was downloaded, the first and last date, and days_behind.',
+    summary: 'Where the stored fuel and statistics datasets came from and how current each feed is.',
     params: [],
-    example: 'meta',
+    exampleKey: 'meta',
   },
   {
     id: 'health',
     path: '/health',
     title: 'Health',
-    summary: 'Returns 200 with the API name, coverage and the endpoint list while the service is up. Never cached.',
+    summary: 'Returns 200 with the API name, fuel coverage, statistics summary and endpoint list while the service is up. Never cached.',
     params: [],
-    example: 'health',
+    exampleKey: 'health',
   },
 ];
 
@@ -81,8 +171,14 @@ export const ERRORS = [
   ['400', 'INVALID_DATE', 'from or to is not a real calendar date in YYYY-MM-DD form.'],
   ['400', 'INVALID_RANGE', 'from is after to.'],
   ['400', 'RANGE_TOO_LARGE', 'The range spans more than 3,660 days. Ask for several ranges.'],
+  ['400', 'INVALID_YEAR', 'year is not a four-digit year between 1990 and 2100.'],
+  ['400', 'INVALID_MONTH', 'month is not a whole number between 1 and 12.'],
+  ['400', 'INVALID_PERIOD', 'from or to is not a valid YYYY-MM period, or from is after to.'],
   ['404', 'UNKNOWN_CITY', 'city is not one of the four slugs. valid_values lists them.'],
   ['404', 'UNKNOWN_FUEL', 'fuel is not petrol or diesel. valid_values lists them.'],
+  ['404', 'UNKNOWN_PRODUCT', 'product is not a known canonical product slug. valid_values lists them.'],
+  ['404', 'UNKNOWN_TRADE', 'trade is not import or export. valid_values lists them.'],
+  ['404', 'UNKNOWN_SERIES', 'series is not consumption, production, or trade. valid_values lists them.'],
   ['404', 'NOT_FOUND', 'No such route.'],
   ['429', 'RATE_LIMITED', 'More than 100 requests from one IP address in 15 minutes on one server instance.'],
   ['500', 'INTERNAL_ERROR', 'An unexpected failure on the server.'],

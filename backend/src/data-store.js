@@ -4,22 +4,56 @@
 // stays in memory and the reason is reported by status(), so a GitHub or network problem can never take
 // the API down or put half a dataset in front of a user. The API still never contacts PPAC.
 import { validateDataset } from './dataset.js';
+import { validateStatsDataset } from './stats-dataset.js';
 
 export const DEFAULT_BASE_URL = 'https://raw.githubusercontent.com/shrinivas-sn/india-petroleum-api/main/data/fuel';
+export const DEFAULT_STATS_BASE_URL = 'https://raw.githubusercontent.com/shrinivas-sn/india-petroleum-api/main/data/stats';
 const MAX_BYTES = 8 * 1024 * 1024;
 
-/** Remote settings from the environment, or null when the remote is off or its URL is unusable. */
+function validateHttpsUrl(rawUrl, envName) {
+  let parsed;
+  try {
+    parsed = new URL(rawUrl);
+  } catch {
+    throw new Error(`${envName} must be an https URL (got "${rawUrl}")`);
+  }
+  if (parsed.protocol !== 'https:' || !parsed.hostname) {
+    throw new Error(`${envName} must be an https URL (got "${rawUrl}")`);
+  }
+  return rawUrl.replace(/\/+$/, '');
+}
+
+/** Remote settings from the environment, or null when the remote is off. Throws if a non-HTTPS URL is configured. */
 export function remoteFromEnv(env = process.env) {
   if (env.DATA_REMOTE === 'off') return null;
-  const baseUrl = (env.DATA_BASE_URL || DEFAULT_BASE_URL).replace(/\/+$/, '');
-  try {
-    if (new URL(baseUrl).protocol !== 'https:') throw new Error('not https');
-  } catch {
-    console.error(`DATA_BASE_URL must be an https URL; the remote data refresh is off (got "${baseUrl}")`);
-    return null;
-  }
+  const baseUrl = validateHttpsUrl(env.DATA_BASE_URL || DEFAULT_BASE_URL, 'DATA_BASE_URL');
   const ttl = Number(env.DATA_TTL_SECONDS ?? 600);
   return { baseUrl, ttlMs: (Number.isFinite(ttl) && ttl >= 30 ? ttl : 600) * 1000 };
+}
+
+/** Remote settings for Module B statistics from the environment, or null when DATA_REMOTE=off. */
+export function statsRemoteFromEnv(env = process.env) {
+  if (env.DATA_REMOTE === 'off') return null;
+  const raw = env.STATS_DATA_BASE_URL || DEFAULT_STATS_BASE_URL;
+  const baseUrl = validateHttpsUrl(raw, 'STATS_DATA_BASE_URL');
+  const ttl = Number(env.DATA_TTL_SECONDS ?? 600);
+  return { baseUrl, ttlMs: (Number.isFinite(ttl) && ttl >= 30 ? ttl : 600) * 1000 };
+}
+
+export function sanitizeRefreshError(error) {
+  const raw = String(error?.message ?? error ?? 'Refresh failed');
+  const firstLine = raw.split(/\r?\n/)[0] || raw;
+  const cleaned = firstLine
+    .replace(/https?:\/\/[^\s'"`)]+/gi, '[url]')
+    .replace(/file:\/\/\/[^\s'"`)]+/gi, '[path]')
+    .replace(/[A-Za-z]:\\[^\s'"`)]+/g, '[path]')
+    .replace(/\/(?:Users|home|var|tmp|app|opt|srv|etc)\/[^\s'"`)]+/g, '[path]')
+    .replace(/api-key=[^&\s'"`)]+/gi, '[redacted]')
+    .replace(/\s+at\s+\S+.*$/g, '')
+    .replace(/[^\x20-\x7E]/g, '?')
+    .replace(/\s+/g, ' ')
+    .trim();
+  return cleaned.length > 300 ? `${cleaned.slice(0, 297)}...` : cleaned;
 }
 
 /**
@@ -172,6 +206,147 @@ export class DataStore {
     const [daily, changes] = await Promise.all([this.#get('daily.json'), this.#get('changes.json')]);
     const candidate = { days: daily.json?.days, moves: changes.json?.changes, meta };
     this.service.load(validateDataset(candidate, { current, now: this.remote.today() }));
+    this.etag = metaRes.etag;
+    this.source = 'remote';
+    this.#succeeded();
+  }
+}
+
+export class StatsStore {
+  constructor({ service, remote = null }) {
+    this.service = service;
+    if (remote) {
+      const baseUrl = validateHttpsUrl(remote.baseUrl, 'STATS_DATA_BASE_URL');
+      this.remote = {
+        fetchFn: globalThis.fetch,
+        now: Date.now,
+        ttlMs: 600_000,
+        timeoutMs: 4000,
+        deadlineMs: 1500,
+        retryMs: 60_000,
+        maxBytes: MAX_BYTES,
+        log: () => {},
+        today: () => new Date(),
+        ...remote,
+        baseUrl,
+      };
+    } else {
+      this.remote = null;
+    }
+    this.source = 'bundled';
+    this.checkedAt = null;
+    this.error = null;
+    this.failures = 0;
+    this.nextCheck = 0;
+    this.inflight = null;
+    this.etag = null;
+  }
+
+  status() {
+    return {
+      data_source: this.source,
+      checked_at: this.checkedAt === null ? null : new Date(this.checkedAt).toISOString(),
+      refresh_error: this.error,
+    };
+  }
+
+  async ensureFresh() {
+    const r = this.remote;
+    if (!r || r.now() < this.nextCheck || this.inflight) return;
+    this.inflight = withTimeout(this.#refresh(), r.timeoutMs * 3, 'stats refresh')
+      .catch((e) => this.#failed(e))
+      .finally(() => {
+        this.inflight = null;
+      });
+    await withTimeout(this.inflight, r.deadlineMs, 'stats deadline').catch(() => {});
+  }
+
+  #failed(error) {
+    const r = this.remote;
+    this.failures += 1;
+    this.error = sanitizeRefreshError(error);
+    r.log(`[stats-store] refresh failed (attempt ${this.failures}), keeping the data already loaded: ${this.error}`);
+    this.nextCheck = r.now() + Math.min(r.ttlMs, r.retryMs * 2 ** (this.failures - 1));
+  }
+
+  #succeeded() {
+    const r = this.remote;
+    this.failures = 0;
+    this.error = null;
+    this.checkedAt = r.now();
+    this.nextCheck = r.now() + r.ttlMs;
+  }
+
+  async #get(name, { etag = null } = {}) {
+    const r = this.remote;
+    const headers = { Accept: 'application/json' };
+    if (etag) headers['If-None-Match'] = etag;
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), r.timeoutMs);
+    let res;
+    try {
+      res = await withTimeout(
+        r.fetchFn(`${r.baseUrl}/${name}`, { headers, redirect: 'error', signal: controller.signal }),
+        r.timeoutMs,
+        name,
+      );
+    } catch (e) {
+      if (e?.name === 'AbortError' || /timed out|abort/i.test(String(e?.message))) {
+        throw new Error(`${name} timed out after ${r.timeoutMs} ms`);
+      }
+      throw new Error(`${name}: ${sanitizeRefreshError(e)}`);
+    } finally {
+      clearTimeout(timer);
+    }
+    if (res.status === 304) return { notModified: true };
+    if (!res.ok) throw new Error(`${name} answered ${res.status}`);
+    const length = Number(res.headers.get('content-length'));
+    if (length > r.maxBytes) throw new Error(`${name} is too large (${length} bytes, the limit is ${r.maxBytes})`);
+    const text = await withTimeout(readCapped(res, r.maxBytes, name), r.timeoutMs, `${name} body`);
+    try {
+      return { json: JSON.parse(text), etag: res.headers.get('etag') };
+    } catch {
+      throw new Error(`${name} is not valid JSON`);
+    }
+  }
+
+  async #refresh() {
+    const current = this.service.meta;
+    const metaRes = await this.#get('meta.json', { etag: this.etag });
+    if (metaRes.notModified) {
+      this.source = 'remote';
+      this.#succeeded();
+      return;
+    }
+    const meta = metaRes.json;
+    const unchanged =
+      meta &&
+      meta.vintage === current.vintage &&
+      meta.fetched_at === current.fetched_at &&
+      meta.last_period === current.last_period &&
+      meta.counts?.consumption === current.counts?.consumption &&
+      meta.counts?.production === current.counts?.production &&
+      meta.counts?.trade === current.counts?.trade;
+    if (unchanged) {
+      this.etag = metaRes.etag;
+      this.source = 'remote';
+      this.#succeeded();
+      return;
+    }
+    const [consumption, production, trade, products] = await Promise.all([
+      this.#get('consumption.json'),
+      this.#get('production.json'),
+      this.#get('trade.json'),
+      this.#get('products.json'),
+    ]);
+    const candidate = {
+      consumption: consumption.json,
+      production: production.json,
+      trade: trade.json,
+      products: products.json,
+      meta,
+    };
+    this.service.load(validateStatsDataset(candidate, { current, now: this.remote.today() }));
     this.etag = metaRes.etag;
     this.source = 'remote';
     this.#succeeded();

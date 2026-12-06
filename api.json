@@ -2,7 +2,7 @@
   "manifest_version": 1,
   "slug": "india-petroleum",
   "name": "India Petroleum API",
-  "one_liner": "Free, keyless REST API for official daily petrol and diesel retail prices in Delhi, Mumbai, Chennai and Kolkata since 16 June 2017, from the PPAC metro price table.",
+  "one_liner": "Free, keyless REST API for official daily petrol and diesel retail prices in Delhi, Mumbai, Chennai and Kolkata since 16 June 2017 and monthly PPAC petroleum consumption, production and trade statistics since April 2022.",
   "category": "Energy",
   "repo": "https://github.com/shrinivas-sn/india-petroleum-api",
   "source": {
@@ -15,7 +15,6 @@
     "fuels other than petrol and diesel (no LPG, CNG, ATF or kerosene)",
     "state-wise prices, taxes, VAT, excise or dealer commission breakdowns",
     "prices before 16 June 2017, when daily pricing started",
-    "monthly petroleum consumption, production and trade statistics (planned, not live)",
     "a guarantee of the pump price on a date (PPAC says a daily change applies from 6:00 AM)"
   ],
   "stack": {
@@ -41,6 +40,7 @@
   },
   "routes": [
     { "path": "/", "base": "portal", "kind": "page" },
+    { "path": "/statistics", "base": "portal", "kind": "page" },
     { "path": "/docs", "base": "portal", "kind": "page" },
     { "path": "/playground", "base": "portal", "kind": "page" },
     { "path": "/guides", "base": "portal", "kind": "page" },
@@ -50,6 +50,11 @@
     { "path": "/v1/prices/changes?city=delhi&fuel=petrol", "base": "api", "kind": "api" },
     { "path": "/v1/cities", "base": "api", "kind": "api" },
     { "path": "/v1/meta", "base": "api", "kind": "api" },
+    { "path": "/v1/consumption?product=hsd", "base": "api", "kind": "api" },
+    { "path": "/v1/production?product=hsd", "base": "api", "kind": "api" },
+    { "path": "/v1/trade?trade=import", "base": "api", "kind": "api" },
+    { "path": "/v1/products", "base": "api", "kind": "api" },
+    { "path": "/v1/stats/latest", "base": "api", "kind": "api" },
     { "path": "/health", "base": "api", "kind": "api" }
   ],
   "submission": {

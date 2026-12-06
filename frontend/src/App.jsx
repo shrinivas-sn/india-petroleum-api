@@ -11,6 +11,7 @@ import GuidesPage from './pages/GuidesPage';
 import HomePage from './pages/HomePage';
 import NotFoundPage from './pages/NotFoundPage';
 import PlaygroundPage from './pages/PlaygroundPage';
+import StatisticsPage from './pages/StatisticsPage';
 import StatusPage from './pages/StatusPage';
 import AboutPage from './pages/AboutPage';
 
@@ -37,6 +38,7 @@ export function AppContent() {
         <ErrorBoundary key={pathname}>
           <Routes>
             <Route path="/" element={<HomePage />} />
+            <Route path="/statistics" element={<StatisticsPage />} />
             <Route path="/docs" element={<DocsPage />} />
             <Route path="/playground" element={<PlaygroundPage />} />
             <Route path="/guides" element={<GuidesPage />} />

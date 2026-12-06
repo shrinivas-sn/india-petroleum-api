@@ -5,7 +5,7 @@ import express from 'express';
 import cors from 'cors';
 import { rateLimit } from 'express-rate-limit';
 import { ApiError, CITIES, FuelService } from './fuel-service.js';
-import { DataStore, StatsStore } from './data-store.js';
+import { DataStore, sanitizeRefreshError, StatsStore } from './data-store.js';
 import { StatsService, unavailableStatsError } from './stats-service.js';
 
 const NAME = 'India Petroleum API (PPAC fuel prices)';
@@ -24,15 +24,6 @@ const ENDPOINTS = [
   'GET /v1/products',
   'GET /v1/stats/latest',
 ];
-// Error codes documented in apiReference.js and raised by FuelService / StatsService.
-const DOCUMENTED_STATS_ERRORS = [
-  'UNKNOWN_PRODUCT',
-  'UNKNOWN_TRADE',
-  'UNKNOWN_SERIES',
-  'INVALID_YEAR',
-  'INVALID_MONTH',
-  'INVALID_PERIOD',
-];
 const distDir = fileURLToPath(new URL('../../frontend/dist', import.meta.url));
 const PAGES = ['/', '/statistics', '/docs', '/playground', '/status', '/guides', '/about'];
 
@@ -47,7 +38,7 @@ export function createApp(options = {}) {
     try {
       stats = new StatsService({ dataDir: options.statsDataDir });
     } catch (err) {
-      statsLoadError = err?.message || 'Statistics dataset unavailable';
+      statsLoadError = sanitizeRefreshError(err?.message || 'Statistics dataset unavailable');
     }
   }
   const statsStore = stats ? new StatsStore({ service: stats, remote: options.statsRemote ?? null }) : null;
@@ -138,7 +129,6 @@ export function createApp(options = {}) {
       endpoints: ENDPOINTS,
       rate_limit: '100 requests per 15 minutes per IP address, counted on each server instance',
       status: 'operational',
-      documented_stats_errors: DOCUMENTED_STATS_ERRORS.length,
     });
 
   if (fs.existsSync(distDir)) {

@@ -182,4 +182,5 @@ export const ERRORS = [
   ['404', 'NOT_FOUND', 'No such route.'],
   ['429', 'RATE_LIMITED', 'More than 100 requests from one IP address in 15 minutes on one server instance.'],
   ['500', 'INTERNAL_ERROR', 'An unexpected failure on the server.'],
+  ['503', 'STATS_UNAVAILABLE', 'Monthly statistics dataset is unavailable on disk.'],
 ];

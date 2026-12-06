@@ -1,12 +1,12 @@
 {
   "id": "data-pipeline/upstream-change",
   "exit": 0,
-  "at": "2026-12-06T04:57:46.237Z",
-  "ms": 289,
-  "head": "215b87d042954e3052a6547f03c2bb48181cf681",
-  "dirty": true,
+  "at": "2026-12-06T05:00:18.480Z",
+  "ms": 285,
+  "head": "62c207a7a085b5db3c95ed538b05b94e60280741",
+  "dirty": false,
   "fingerprint": "5dccade5727e4031afae96d871cd49918add1732bb428e9ef002e9f5fc03ab35",
-  "tail": "TAP version 13\n# Subtest: valid normalized output passes completeness and schema validation\nok 1 - valid normalized output passes completeness and schema validation\n  ---\n  duration_ms: 1.508\n  type: 'test'\n  ...\n# Subtest: upstream renamed columns, missing fields, or non-numeric quantities fail closed with clear diagnostic\nok 2 - upstream renamed columns, missing fields, or non-numeric quantities fail closed with clear diagnostic\n  ---\n  duration_ms: 1.0237\n  type: 'test'\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 2\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 108.8304",
+  "tail": "TAP version 13\n# Subtest: valid normalized output passes completeness and schema validation\nok 1 - valid normalized output passes completeness and schema validation\n  ---\n  duration_ms: 1.4737\n  type: 'test'\n  ...\n# Subtest: upstream renamed columns, missing fields, or non-numeric quantities fail closed with clear diagnostic\nok 2 - upstream renamed columns, missing fields, or non-numeric quantities fail closed with clear diagnostic\n  ---\n  duration_ms: 0.9747\n  type: 'test'\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 2\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 110.5253",
   "history": [
     {
       "exit": 0,
@@ -24,6 +24,12 @@
       "exit": 0,
       "at": "2026-12-06T04:57:46.237Z",
       "head": "215b87d042954e3052a6547f03c2bb48181cf681",
+      "fingerprint": "5dccade5727e4031afae96d871cd49918add1732bb428e9ef002e9f5fc03ab35"
+    },
+    {
+      "exit": 0,
+      "at": "2026-12-06T05:00:18.480Z",
+      "head": "62c207a7a085b5db3c95ed538b05b94e60280741",
       "fingerprint": "5dccade5727e4031afae96d871cd49918add1732bb428e9ef002e9f5fc03ab35"
     }
   ]

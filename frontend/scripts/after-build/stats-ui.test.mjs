@@ -86,3 +86,18 @@ test('backend serves prerendered /statistics HTML, existing routes, 404 for unkn
     await new Promise((resolve) => server.close(resolve));
   }
 });
+
+test('StatisticsPage avoids tone="ok" (--petrol) for Final status and uses .chart-controls / .segmented', () => {
+  const statsPageSource = fs.readFileSync(path.join(rootDir, 'frontend', 'src', 'pages', 'StatisticsPage.jsx'), 'utf8');
+  assert.doesNotMatch(statsPageSource, /tone=["']ok["']/, 'StatisticsPage must not use tone="ok" (--petrol) for Final status');
+  assert.doesNotMatch(statsPageSource, /<StatusBadge[^>]*>\s*Final\s*<\/StatusBadge>/i, 'Final status must not use StatusBadge');
+
+  const classTokens = [...statsPageSource.matchAll(/className=["']([^"']+)["']/g)].flatMap((m) => m[1].split(/\s+/));
+  assert.ok(classTokens.includes('chart-controls'), 'StatisticsPage must use .chart-controls');
+  assert.ok(classTokens.includes('segmented'), 'StatisticsPage must use .segmented');
+  assert.ok(!classTokens.includes('controls'), 'StatisticsPage must not use missing .controls class');
+  assert.ok(!classTokens.includes('seg'), 'StatisticsPage must not use missing .seg class');
+
+  const statsHtml = readDist('statistics/index.html');
+  assert.doesNotMatch(statsHtml, /class="badge badge--ok"[^>]*>[\s\S]*?Final<\/span>/i, 'prerendered /statistics must not render badge--ok on Final rows');
+});

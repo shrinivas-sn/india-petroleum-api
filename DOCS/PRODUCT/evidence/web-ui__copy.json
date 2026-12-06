@@ -1,12 +1,12 @@
 {
   "id": "web-ui/copy",
   "exit": 0,
-  "at": "2026-12-06T04:57:44.860Z",
-  "ms": 299,
-  "head": "215b87d042954e3052a6547f03c2bb48181cf681",
-  "dirty": true,
+  "at": "2026-12-06T05:00:17.112Z",
+  "ms": 282,
+  "head": "62c207a7a085b5db3c95ed538b05b94e60280741",
+  "dirty": false,
   "fingerprint": "291cf2b9adab4bf7dad7826d7ac425184c410e8f44886ac33c03cfa728cadebf",
-  "tail": "TAP version 13\n# Subtest: user-facing copy across /statistics, /docs, /playground, /status, and / is plain, accurate, and cliché-free\nok 1 - user-facing copy across /statistics, /docs, /playground, /status, and / is plain, accurate, and cliché-free\n  ---\n  duration_ms: 4.6016\n  type: 'test'\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 1\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 103.6114",
+  "tail": "TAP version 13\n# Subtest: user-facing copy across /statistics, /docs, /playground, /status, and / is plain, accurate, and cliché-free\nok 1 - user-facing copy across /statistics, /docs, /playground, /status, and / is plain, accurate, and cliché-free\n  ---\n  duration_ms: 4.8359\n  type: 'test'\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 1\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 105.3634",
   "history": [
     {
       "exit": 0,
@@ -18,6 +18,12 @@
       "exit": 0,
       "at": "2026-12-06T04:57:44.860Z",
       "head": "215b87d042954e3052a6547f03c2bb48181cf681",
+      "fingerprint": "291cf2b9adab4bf7dad7826d7ac425184c410e8f44886ac33c03cfa728cadebf"
+    },
+    {
+      "exit": 0,
+      "at": "2026-12-06T05:00:17.112Z",
+      "head": "62c207a7a085b5db3c95ed538b05b94e60280741",
       "fingerprint": "291cf2b9adab4bf7dad7826d7ac425184c410e8f44886ac33c03cfa728cadebf"
     }
   ]

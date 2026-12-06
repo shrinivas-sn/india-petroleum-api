@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-06T04:57:48.094Z",
-  "head": "215b87d042954e3052a6547f03c2bb48181cf681",
-  "dirty": true,
+  "at": "2026-12-06T05:01:40.317Z",
+  "head": "e731fb646806539f978f18579dec2cf0f00a8513",
+  "dirty": false,
   "results": [
     {
       "id": "J1-1",
@@ -149,6 +149,27 @@
     }
   ],
   "carried": [
-    "J1-1"
+    "J1-1",
+    "J2-1",
+    "J2-2",
+    "J3-L1",
+    "J4-1",
+    "J5-1",
+    "J6-L1",
+    "J6/outside-data-api/timeout",
+    "base/skeleton",
+    "base/dependencies",
+    "base/data-restore",
+    "base/rollback",
+    "http-api/contract",
+    "http-api/input-validation",
+    "http-api/health",
+    "web-ui/mobile",
+    "web-ui/screen-states",
+    "web-ui/speed-budget",
+    "web-ui/slop",
+    "web-ui/copy",
+    "data-pipeline/upstream-change",
+    "data-pipeline/freshness-alert"
   ]
 }

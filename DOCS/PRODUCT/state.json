@@ -20,10 +20,10 @@
       "count": 1
     },
     "J2-1": {
-      "sha256": "7e4cb29c6fe7db65e7af11e75c2cd0f249a2552c6aca4bb94544d177a00a9ecf",
-      "at": "2026-12-03T16:42:06.485Z",
-      "reason": "Survey step 11: lock existing tests mapped to observed journeys J1, J2, J3",
-      "count": 1
+      "sha256": "0bafb75fa64452800bb91f24e29d1696959a867a5da696262f3f55fab98a7671",
+      "at": "2026-12-06T05:12:12.375Z",
+      "reason": "Fix live-smoke glob isolation, docs-parity stats-service coverage, and StatisticsPage Final badge/control checks",
+      "count": 2
     },
     "J2-2": {
       "sha256": "47b4eb63c98d5f8e46c5a43258b797ffc16944ecb321bb384be2e87abbd184b1",
@@ -32,10 +32,10 @@
       "count": 2
     },
     "J3-1": {
-      "sha256": "1684c9d2ca7819a49469061f14191dab1e02c0887aa48f9f99d2286cf2961fd2",
-      "at": "2026-12-03T16:42:06.485Z",
-      "reason": "Survey step 11: lock existing tests mapped to observed journeys J1, J2, J3",
-      "count": 1
+      "sha256": "e5b0580915af5e3b2fd1fdaaa63b4143d7cc8d534e4d1df654f4b2722e8ab837",
+      "at": "2026-12-06T05:12:12.375Z",
+      "reason": "Fix live-smoke glob isolation, docs-parity stats-service coverage, and StatisticsPage Final badge/control checks",
+      "count": 2
     },
     "J3-F1": {
       "sha256": "7f0c4b8de02d769bb6554c6adb8f8c15a7cdfe87ad0e4371a800253b405dfa4f",
@@ -56,16 +56,16 @@
       "count": 1
     },
     "J5-1": {
-      "sha256": "ff816bc5bf601478dc963ba383bffbb3c4b884f9c8f9961b04b10781688c6129",
-      "at": "2026-12-06T04:53:34.565Z",
-      "reason": "Fix test bugs in stats-store, slop regex word boundary, and verify-build /statistics route",
-      "count": 2
+      "sha256": "a4fe2e39596e05f3fde72807362074be8bf783ceb5855c1fa14c5c01e114f571",
+      "at": "2026-12-06T05:12:12.375Z",
+      "reason": "Fix live-smoke glob isolation, docs-parity stats-service coverage, and StatisticsPage Final badge/control checks",
+      "count": 3
     },
     "J6-1": {
-      "sha256": "c89da56078cf4543285afe4c4f467491183cb1eaa39780a5e425f65d480d7b69",
-      "at": "2026-12-06T04:53:34.565Z",
-      "reason": "Fix test bugs in stats-store, slop regex word boundary, and verify-build /statistics route",
-      "count": 3
+      "sha256": "faf42d816a0d5ff2862471a72718381bb9d633e759c9ec35ecfead400f11328c",
+      "at": "2026-12-06T05:12:12.375Z",
+      "reason": "Fix live-smoke glob isolation, docs-parity stats-service coverage, and StatisticsPage Final badge/control checks",
+      "count": 4
     },
     "J6-F1": {
       "sha256": "065b011be4742c7d922f99461f1163c80e8f13fbed028c670702243f197e4c6d",
@@ -74,10 +74,10 @@
       "count": 2
     },
     "J6-L1": {
-      "sha256": "b2debdfd3508c3913d4baea4982809d066a11512e7ec2f454519fddb47cda14b",
-      "at": "2026-12-06T04:31:34.194Z",
-      "reason": "Module B and quality checks written",
-      "count": 1
+      "sha256": "ddb0a3e02ec2147034c3afaaf22dbcd682d658a6ec20c9245c138dc2b07c7f78",
+      "at": "2026-12-06T05:12:12.375Z",
+      "reason": "Fix live-smoke glob isolation, docs-parity stats-service coverage, and StatisticsPage Final badge/control checks",
+      "count": 2
     },
     "J6/outside-data-api/retry-backoff": {
       "sha256": "464c01c248152721fa80d220977814ad8d9cc56449c9bc5131e7df9fb936a774",
@@ -146,10 +146,10 @@
       "count": 1
     },
     "http-api/contract": {
-      "sha256": "0aec7ce1b611bd3017bfbd9986696251698b2132c19ab14f5a20cf87ba696607",
-      "at": "2026-12-06T04:31:34.194Z",
-      "reason": "Module B and quality checks written",
-      "count": 1
+      "sha256": "777bde00a45a6d4c7585355147d0cc8bbdf4dce518803a7365b1112c4c573875",
+      "at": "2026-12-06T05:12:12.375Z",
+      "reason": "Fix live-smoke glob isolation, docs-parity stats-service coverage, and StatisticsPage Final badge/control checks",
+      "count": 2
     },
     "http-api/input-validation": {
       "sha256": "ad699859be3032515bec5993ee51e5a4bf6d86761a1393c8db53c22fec57e40e",
@@ -170,10 +170,10 @@
       "count": 1
     },
     "web-ui/screen-states": {
-      "sha256": "0b7856487468093721571cc2b0072dbc7dfac927014e8c69c88990f0c339ceae",
-      "at": "2026-12-06T04:31:34.194Z",
-      "reason": "Module B and quality checks written",
-      "count": 1
+      "sha256": "4d8d4d5b35cda2659cffceaf9bec7749da6388c09a7878325a761ff34551d4ac",
+      "at": "2026-12-06T05:12:12.375Z",
+      "reason": "Fix live-smoke glob isolation, docs-parity stats-service coverage, and StatisticsPage Final badge/control checks",
+      "count": 2
     },
     "web-ui/speed-budget": {
       "sha256": "9d5b7ef29514555d0f0f65f59f2051fc23400e5dfcc6b96a950cd98b1df60a56",

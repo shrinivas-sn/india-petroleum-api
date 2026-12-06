@@ -3,7 +3,9 @@
 // per job (a later job does not inherit an earlier job's install) and sees `run: |` blocks too.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 const dir = new URL('../.github/workflows/', import.meta.url);
 const workflows = readdirSync(dir).filter((f) => f.endsWith('.yml'));
@@ -107,4 +109,24 @@ test('a failed or stale run opens one rolling issue and a good run closes it', (
   assert.match(yml, /gh issue close/);
   assert.match(yml, /gh issue edit/);
   assert.match(yml, /needs: \[ingest, freshness\]/);
+});
+
+test('npm test (ingest/**/*.test.js) does not include stats-live-smoke.test.js', () => {
+  const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
+  assert.match(pkg.scripts.test, /ingest\/\*\*\/\*\.test\.js/);
+  assert.doesNotMatch(pkg.scripts.test, /ingest-live/);
+
+  const ingestRoot = fileURLToPath(new URL('.', import.meta.url));
+  const foundTests = [];
+  const walk = (d) => {
+    for (const entry of readdirSync(d)) {
+      const full = join(d, entry);
+      if (statSync(full).isDirectory()) walk(full);
+      else if (entry.endsWith('.test.js')) foundTests.push(full);
+    }
+  };
+  walk(ingestRoot);
+  assert.ok(foundTests.length > 0);
+  assert.ok(!foundTests.some((f) => f.endsWith('stats-live-smoke.test.js')), 'stats-live-smoke.test.js must stay outside ingest/**/*.test.js');
+  assert.ok(existsSync(new URL('../ingest-live/stats-live-smoke.test.js', import.meta.url)), 'ingest-live/stats-live-smoke.test.js must exist');
 });

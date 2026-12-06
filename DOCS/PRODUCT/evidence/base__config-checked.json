@@ -1,12 +1,12 @@
 {
   "id": "base/config-checked",
   "exit": 0,
-  "at": "2026-12-06T04:57:37.802Z",
-  "ms": 600,
-  "head": "215b87d042954e3052a6547f03c2bb48181cf681",
-  "dirty": true,
+  "at": "2026-12-06T05:01:38.799Z",
+  "ms": 530,
+  "head": "e731fb646806539f978f18579dec2cf0f00a8513",
+  "dirty": false,
   "fingerprint": "ce6c02173bd37f2499a2aa3cc2065080a85f060c8cfb4ba6974f361109e32e40",
-  "tail": "TAP version 13\n# Subtest: backend rejects non-HTTPS DATA_BASE_URL naming DATA_BASE_URL\nok 1 - backend rejects non-HTTPS DATA_BASE_URL naming DATA_BASE_URL\n  ---\n  duration_ms: 278.676\n  type: 'test'\n  ...\n# Subtest: ingest stops immediately with exit code 2 when DATA_GOV_API_KEY is missing and names DATA_GOV_API_KEY\nok 2 - ingest stops immediately with exit code 2 when DATA_GOV_API_KEY is missing and names DATA_GOV_API_KEY\n  ---\n  duration_ms: 62.1567\n  type: 'test'\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 2\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 436.7956",
+  "tail": "TAP version 13\n# Subtest: backend rejects non-HTTPS DATA_BASE_URL naming DATA_BASE_URL\nok 1 - backend rejects non-HTTPS DATA_BASE_URL naming DATA_BASE_URL\n  ---\n  duration_ms: 238.0254\n  type: 'test'\n  ...\n# Subtest: ingest stops immediately with exit code 2 when DATA_GOV_API_KEY is missing and names DATA_GOV_API_KEY\nok 2 - ingest stops immediately with exit code 2 when DATA_GOV_API_KEY is missing and names DATA_GOV_API_KEY\n  ---\n  duration_ms: 60.8269\n  type: 'test'\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 2\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 384.0971",
   "history": [
     {
       "exit": 0,
@@ -18,6 +18,18 @@
       "exit": 0,
       "at": "2026-12-06T04:57:37.802Z",
       "head": "215b87d042954e3052a6547f03c2bb48181cf681",
+      "fingerprint": "ce6c02173bd37f2499a2aa3cc2065080a85f060c8cfb4ba6974f361109e32e40"
+    },
+    {
+      "exit": 0,
+      "at": "2026-12-06T05:00:10.138Z",
+      "head": "62c207a7a085b5db3c95ed538b05b94e60280741",
+      "fingerprint": "ce6c02173bd37f2499a2aa3cc2065080a85f060c8cfb4ba6974f361109e32e40"
+    },
+    {
+      "exit": 0,
+      "at": "2026-12-06T05:01:38.799Z",
+      "head": "e731fb646806539f978f18579dec2cf0f00a8513",
       "fingerprint": "ce6c02173bd37f2499a2aa3cc2065080a85f060c8cfb4ba6974f361109e32e40"
     }
   ]

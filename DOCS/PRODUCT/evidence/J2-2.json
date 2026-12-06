@@ -1,12 +1,12 @@
 {
   "id": "J2-2",
   "exit": 0,
-  "at": "2026-12-06T04:57:01.508Z",
-  "ms": 1819,
-  "head": "215b87d042954e3052a6547f03c2bb48181cf681",
-  "dirty": true,
+  "at": "2026-12-06T04:59:10.665Z",
+  "ms": 4043,
+  "head": "62c207a7a085b5db3c95ed538b05b94e60280741",
+  "dirty": false,
   "fingerprint": "47b4eb63c98d5f8e46c5a43258b797ffc16944ecb321bb384be2e87abbd184b1",
-  "tail": "  ...\n# Subtest: the home page carries the real latest prices and the 4 Nov 2021 move, not placeholders\nok 13 - the home page carries the real latest prices and the 4 Nov 2021 move, not placeholders\n  ---\n  duration_ms: 3.5436\n  type: 'test'\n  ...\n# Subtest: 404.html is noindex and carries no canonical\nok 14 - 404.html is noindex and carries no canonical\n  ---\n  duration_ms: 1.3453\n  type: 'test'\n  ...\n# Subtest: canonical tags, sitemap and robots agree with whether SITE_URL was set\nok 15 - canonical tags, sitemap and robots agree with whether SITE_URL was set\n  ---\n  duration_ms: 18.2003\n  type: 'test'\n  ...\n# Subtest: served through the backend: pages answer HTML, API paths answer JSON, unknown paths answer 404\nok 16 - served through the backend: pages answer HTML, API paths answer JSON, unknown paths answer 404\n  ---\n  duration_ms: 394.9677\n  type: 'test'\n  ...\n# Subtest: the JavaScript bundle holds no localhost address\nok 17 - the JavaScript bundle holds no localhost address\n  ---\n  duration_ms: 1.6965\n  type: 'test'\n  ...\n1..17\n# tests 17\n# suites 0\n# pass 17\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 1041.5603",
+  "tail": "  ...\n# Subtest: the home page carries the real latest prices and the 4 Nov 2021 move, not placeholders\nok 13 - the home page carries the real latest prices and the 4 Nov 2021 move, not placeholders\n  ---\n  duration_ms: 29.5247\n  type: 'test'\n  ...\n# Subtest: 404.html is noindex and carries no canonical\nok 14 - 404.html is noindex and carries no canonical\n  ---\n  duration_ms: 2.0492\n  type: 'test'\n  ...\n# Subtest: canonical tags, sitemap and robots agree with whether SITE_URL was set\nok 15 - canonical tags, sitemap and robots agree with whether SITE_URL was set\n  ---\n  duration_ms: 8.9563\n  type: 'test'\n  ...\n# Subtest: served through the backend: pages answer HTML, API paths answer JSON, unknown paths answer 404\nok 16 - served through the backend: pages answer HTML, API paths answer JSON, unknown paths answer 404\n  ---\n  duration_ms: 481.569\n  type: 'test'\n  ...\n# Subtest: the JavaScript bundle holds no localhost address\nok 17 - the JavaScript bundle holds no localhost address\n  ---\n  duration_ms: 2.2808\n  type: 'test'\n  ...\n1..17\n# tests 17\n# suites 0\n# pass 17\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 3243.9226",
   "history": [
     {
       "exit": 0,
@@ -24,6 +24,12 @@
       "exit": 0,
       "at": "2026-12-06T04:57:01.508Z",
       "head": "215b87d042954e3052a6547f03c2bb48181cf681",
+      "fingerprint": "47b4eb63c98d5f8e46c5a43258b797ffc16944ecb321bb384be2e87abbd184b1"
+    },
+    {
+      "exit": 0,
+      "at": "2026-12-06T04:59:10.665Z",
+      "head": "62c207a7a085b5db3c95ed538b05b94e60280741",
       "fingerprint": "47b4eb63c98d5f8e46c5a43258b797ffc16944ecb321bb384be2e87abbd184b1"
     }
   ]

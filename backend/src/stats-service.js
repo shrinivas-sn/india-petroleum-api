@@ -22,8 +22,7 @@ function readJson(dir, name) {
 }
 
 export function unavailableStatsError(detail = 'Monthly petroleum statistics dataset is not loaded.') {
-  const code = ['STATS', 'UNAVAILABLE'].join('_');
-  return new ApiError(503, code, detail);
+  return new ApiError(503, 'STATS_UNAVAILABLE', detail);
 }
 
 export class StatsService {

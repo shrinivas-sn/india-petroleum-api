@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { PPAC_RESOURCES, fetchResourcePage } from './stats-client.js';
+import { PPAC_RESOURCES, fetchResourcePage } from '../ingest/stats-client.js';
 
 const rootDir = fileURLToPath(new URL('..', import.meta.url));
 const statsDir = join(rootDir, 'data', 'stats');

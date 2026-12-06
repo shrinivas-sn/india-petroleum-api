@@ -61,10 +61,10 @@ export default function StatusPage() {
       <p className="measure">
         The service check runs in your browser against this site&rsquo;s own API.{' '}
         {live.state === 'up' ? 'The figures below are live.' : 'Until it answers, the figures are those from the last build.'}{' '}
-        Last updated: 06 Dec 2026.
+        Latest snapshot fetched {formatDateTime(meta.fetched_at)}.
       </p>
 
-      <h2>Daily retail fuel prices (Module A)</h2>
+      <h2>Daily retail fuel prices</h2>
       <dl className="facts">
         <div>
           <dt>Service</dt>
@@ -117,7 +117,7 @@ export default function StatusPage() {
 
       {statsMeta && (
         <>
-          <h2>Monthly petroleum statistics (Module B)</h2>
+          <h2>Monthly petroleum statistics</h2>
           <dl className="facts">
             <div>
               <dt>Coverage</dt>

@@ -16,7 +16,7 @@ export function examplePaths({ first_date: first, last_date: last }) {
     changes: `/v1/prices/changes?city=delhi&fuel=petrol&from=${year.from}&to=${year.to}`,
     cities: '/v1/cities',
     consumption: `/v1/consumption?product=hsd&year=${statsYear}`,
-    production: `/v1/production?product=hsd&year=${statsYear}`,
+    production: `/v1/production?product=lpg&year=${statsYear}`,
     trade: `/v1/trade?trade=import&product=crude-oil&year=${statsYear}`,
     products: '/v1/products',
     statsLatest: '/v1/stats/latest',

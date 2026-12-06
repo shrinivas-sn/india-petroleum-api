@@ -232,9 +232,9 @@
       "journey": "J6",
       "depends": "data.gov.in OGD API",
       "says": "WHEN the statistics client runs a limit=1 test-mode query against each PPAC resource on data-gov-in OGD API using DATA_GOV_API_KEY THEN each resource returns non-empty valid records without modifying data/stats/",
-      "run": "node --test ingest/stats-live-smoke.test.js",
+      "run": "node --test ingest-live/stats-live-smoke.test.js",
       "files": [
-        "ingest/stats-live-smoke.test.js"
+        "ingest-live/stats-live-smoke.test.js"
       ],
       "covers": [
         "ingest/stats-client.js"

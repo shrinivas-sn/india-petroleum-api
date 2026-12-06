@@ -1,12 +1,12 @@
 {
   "id": "http-api/contract",
   "exit": 0,
-  "at": "2026-12-06T04:57:40.472Z",
-  "ms": 904,
-  "head": "215b87d042954e3052a6547f03c2bb48181cf681",
-  "dirty": true,
+  "at": "2026-12-06T05:00:12.790Z",
+  "ms": 913,
+  "head": "62c207a7a085b5db3c95ed538b05b94e60280741",
+  "dirty": false,
   "fingerprint": "0aec7ce1b611bd3017bfbd9986696251698b2132c19ab14f5a20cf87ba696607",
-  "tail": "  ...\n# Subtest: /health is documented and registered\nok 4 - /health is documented and registered\n  ---\n  duration_ms: 0.2181\n  type: 'test'\n  ...\n# Subtest: every error code in the table is raised by the backend\nok 5 - every error code in the table is raised by the backend\n  ---\n  duration_ms: 0.2309\n  type: 'test'\n  ...\n# Subtest: every error code the backend raises is in the table\nok 6 - every error code the backend raises is in the table\n  ---\n  duration_ms: 0.3841\n  type: 'test'\n  ...\n# Subtest: the rate limit is described the same way in the backend, its 429 answer and the docs\nok 7 - the rate limit is described the same way in the backend, its 429 answer and the docs\n  ---\n  duration_ms: 0.4856\n  type: 'test'\n  ...\n# Subtest: the documented limits match the backend\nok 8 - the documented limits match the backend\n  ---\n  duration_ms: 0.1488\n  type: 'test'\n  ...\n1..8\n# tests 8\n# suites 0\n# pass 8\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 740.5835",
+  "tail": "  ...\n# Subtest: /health is documented and registered\nok 4 - /health is documented and registered\n  ---\n  duration_ms: 0.353\n  type: 'test'\n  ...\n# Subtest: every error code in the table is raised by the backend\nok 5 - every error code in the table is raised by the backend\n  ---\n  duration_ms: 0.3601\n  type: 'test'\n  ...\n# Subtest: every error code the backend raises is in the table\nok 6 - every error code the backend raises is in the table\n  ---\n  duration_ms: 0.597\n  type: 'test'\n  ...\n# Subtest: the rate limit is described the same way in the backend, its 429 answer and the docs\nok 7 - the rate limit is described the same way in the backend, its 429 answer and the docs\n  ---\n  duration_ms: 0.6744\n  type: 'test'\n  ...\n# Subtest: the documented limits match the backend\nok 8 - the documented limits match the backend\n  ---\n  duration_ms: 0.2308\n  type: 'test'\n  ...\n1..8\n# tests 8\n# suites 0\n# pass 8\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 748.8249",
   "history": [
     {
       "exit": 0,
@@ -18,6 +18,12 @@
       "exit": 0,
       "at": "2026-12-06T04:57:40.472Z",
       "head": "215b87d042954e3052a6547f03c2bb48181cf681",
+      "fingerprint": "0aec7ce1b611bd3017bfbd9986696251698b2132c19ab14f5a20cf87ba696607"
+    },
+    {
+      "exit": 0,
+      "at": "2026-12-06T05:00:12.790Z",
+      "head": "62c207a7a085b5db3c95ed538b05b94e60280741",
       "fingerprint": "0aec7ce1b611bd3017bfbd9986696251698b2132c19ab14f5a20cf87ba696607"
     }
   ]

@@ -64,7 +64,7 @@ export default function PlaygroundPage() {
   const [result, setResult] = useState(FIRST_PAINT);
   const [statsFields, setStatsFields] = useState({
     endpoint: '/v1/consumption',
-    product: 'hsd',
+    product: 'lpg',
     trade: '',
     series: '',
     year: last.slice(0, 4),
@@ -127,7 +127,13 @@ export default function PlaygroundPage() {
     } catch (failure) {
       if (failure.name === 'AbortError') return;
       const apiError = failure instanceof ApiError ? failure : new ApiError(failure.message);
-      setError({ code: apiError.code, message: apiError.message });
+      setError({
+        code: apiError.code,
+        message:
+          apiError.retryAfterSeconds && apiError.status === 429
+            ? `${apiError.message} Try again in ${apiError.retryAfterSeconds} seconds.`
+            : apiError.message,
+      });
     } finally {
       setLoading(false);
     }
@@ -168,8 +174,8 @@ export default function PlaygroundPage() {
         </p>
       </div>
 
-      <div className="controls">
-        <div className="seg" role="group" aria-label="Dataset mode">
+      <div className="chart-controls">
+        <div className="segmented" role="group" aria-label="Dataset mode">
           <button
             type="button"
             aria-pressed={mode === 'prices'}
@@ -302,6 +308,17 @@ export default function PlaygroundPage() {
                 <label>
                   Year
                   <input type="text" value={statsFields.year} placeholder="2025" onChange={setStatField('year')} autoComplete="off" />
+                </label>
+                <label>
+                  Month
+                  <select value={statsFields.month} onChange={setStatField('month')} autoComplete="off">
+                    <option value="">All months</option>
+                    {Array.from({ length: 12 }, (_, i) => (
+                      <option key={i + 1} value={String(i + 1)}>
+                        {i + 1}
+                      </option>
+                    ))}
+                  </select>
                 </label>
                 <label>
                   From (YYYY-MM)

@@ -51,7 +51,7 @@
     { "path": "/v1/cities", "base": "api", "kind": "api" },
     { "path": "/v1/meta", "base": "api", "kind": "api" },
     { "path": "/v1/consumption?product=hsd", "base": "api", "kind": "api" },
-    { "path": "/v1/production?product=hsd", "base": "api", "kind": "api" },
+    { "path": "/v1/production?product=lpg", "base": "api", "kind": "api" },
     { "path": "/v1/trade?trade=import", "base": "api", "kind": "api" },
     { "path": "/v1/products", "base": "api", "kind": "api" },
     { "path": "/v1/stats/latest", "base": "api", "kind": "api" },

@@ -21,6 +21,7 @@ const SERIES_TABS = [
 ];
 
 const INITIAL_STATS = statsSnapshotState(snapshot.statistics);
+const MAX_DISPLAY_ROWS = 120;
 
 function formatNumber(val) {
   if (val === null || val === undefined) return '—';
@@ -32,13 +33,18 @@ export default function StatisticsPage() {
   const [product, setProduct] = useState('');
   const [year, setYear] = useState('');
   const [trade, setTrade] = useState('');
-  const [state, setState] = useState(INITIAL_STATS);
+  const [catalog, setCatalog] = useState({
+    meta: INITIAL_STATS.meta,
+    latest: INITIAL_STATS.latest,
+    products: INITIAL_STATS.products,
+  });
+  const [statusState, setStatusState] = useState(INITIAL_STATS);
   const [rows, setRows] = useState(() => INITIAL_STATS.latest.consumption || []);
   const controllerRef = useRef(null);
 
-  const products = state.products || [];
+  const products = catalog.products || [];
   const seriesProducts = products.filter((p) => p.series.includes(series));
-  const meta = state.meta;
+  const meta = catalog.meta;
 
   const years = [];
   if (meta?.first_period && meta?.last_period) {
@@ -59,18 +65,23 @@ export default function StatisticsPage() {
         const nextMeta = metaRes.body?.data?.statistics || INITIAL_STATS.meta;
         const nextLatest = latestRes.body?.data || INITIAL_STATS.latest;
         const nextProducts = prodRes.body?.data || INITIAL_STATS.products;
-        setState({
-          status: 'live',
-          meta: nextMeta,
-          latest: nextLatest,
-          products: nextProducts,
-          message: `Live from the API: latest monthly statistics through ${nextMeta.last_period}.`,
-          notice: null,
-          error: null,
-        });
+        setCatalog({ meta: nextMeta, latest: nextLatest, products: nextProducts });
+        setStatusState((prev) =>
+          prev.status === 'loading'
+            ? prev
+            : {
+                ...prev,
+                status: 'live',
+                meta: nextMeta,
+                latest: nextLatest,
+                products: nextProducts,
+                notice: null,
+                error: null,
+              },
+        );
       } catch (err) {
         if (err.name === 'AbortError') return;
-        setState((prev) => statsOfflineState(prev, err.message));
+        setStatusState((prev) => statsOfflineState(prev, err.message));
       }
     })();
     return () => ctrl.abort();
@@ -80,14 +91,13 @@ export default function StatisticsPage() {
     controllerRef.current?.abort();
     const hasFilter = Boolean(product || year || (series === 'trade' && trade));
     if (!hasFilter) {
-      const baseRows = state.latest?.[series] || [];
-      setRows(baseRows);
+      setRows(catalog.latest?.[series] || []);
       return;
     }
 
     const ctrl = new AbortController();
     controllerRef.current = ctrl;
-    setState((prev) => statsLoadingState(prev));
+    setStatusState((prev) => statsLoadingState(prev));
     const path = statsPath(`/v1/${series}`, {
       product,
       year,
@@ -98,7 +108,7 @@ export default function StatisticsPage() {
       try {
         const res = await apiGet(path, { signal: ctrl.signal });
         setRows(res.body?.data || []);
-        setState((prev) => ({
+        setStatusState((prev) => ({
           ...prev,
           status: 'live',
           notice: null,
@@ -107,21 +117,22 @@ export default function StatisticsPage() {
         }));
       } catch (err) {
         if (err.name === 'AbortError') return;
-        const fallback = filterStatsRows(state.latest?.[series] || [], {
+        const fallback = filterStatsRows(catalog.latest?.[series] || [], {
           product,
           year,
           trade: series === 'trade' ? trade : '',
         });
         setRows(fallback);
-        setState((prev) => statsOfflineState(prev, err.message));
+        setStatusState((prev) => statsOfflineState(prev, err.message));
       }
     })();
 
     return () => ctrl.abort();
-  }, [series, product, year, trade, state.latest]);
+  }, [series, product, year, trade, catalog.latest]);
 
   const emptyInfo = rows.length === 0 ? statsEmptyState({ series, product, year, trade }) : null;
-  const activePeriod = state.latest?.periods?.[series] || meta?.last_period;
+  const activePeriod = catalog.latest?.periods?.[series] || meta?.last_period;
+  const shownRows = rows.slice(0, MAX_DISPLAY_ROWS);
 
   return (
     <div className="wrap section">
@@ -133,38 +144,14 @@ export default function StatisticsPage() {
         <code>Rs crore</code> and <code>US$ million</code>.
       </p>
 
-      <dl className="facts">
-        <div>
-          <dt>Consumption rows</dt>
-          <dd>{formatCount(meta?.counts?.consumption ?? 0)}</dd>
-        </div>
-        <div>
-          <dt>Production rows</dt>
-          <dd>{formatCount(meta?.counts?.production ?? 0)}</dd>
-        </div>
-        <div>
-          <dt>Trade rows</dt>
-          <dd>{formatCount(meta?.counts?.trade ?? 0)}</dd>
-        </div>
-        <div>
-          <dt>Dataset vintage</dt>
-          <dd>
-            {meta?.vintage || '—'}
-            {meta?.fetched_at && (
-              <span className="muted"> · fetched {formatDateTime(meta.fetched_at)}</span>
-            )}
-          </dd>
-        </div>
-      </dl>
-
-      {state.notice && (
+      {statusState.notice && (
         <p className="notice notice--warn" role="status">
-          <strong>Snapshot fallback</strong> {state.notice} ({state.error})
+          <strong>Snapshot fallback</strong> {statusState.notice} ({statusState.error})
         </p>
       )}
 
-      <div className="controls">
-        <div className="seg" role="group" aria-label="Statistics series">
+      <div className="chart-controls">
+        <div className="segmented" role="group" aria-label="Statistics series">
           {SERIES_TABS.map(([id, label]) => (
             <button
               key={id}
@@ -238,7 +225,11 @@ export default function StatisticsPage() {
       </form>
 
       <p className="muted" role="status">
-        {state.status === 'loading' ? state.message : `${formatCount(rows.length)} records shown.`}
+        {statusState.status === 'loading'
+          ? statusState.message
+          : rows.length > MAX_DISPLAY_ROWS
+            ? `Showing ${formatCount(shownRows.length)} of ${formatCount(rows.length)} matching records — filter by product or year to narrow.`
+            : `${formatCount(rows.length)} records shown.`}
       </p>
 
       {emptyInfo ? (
@@ -264,7 +255,7 @@ export default function StatisticsPage() {
               </tr>
             </thead>
             <tbody>
-              {rows.slice(0, 120).map((row) => (
+              {shownRows.map((row) => (
                 <tr key={`${row.period}-${row.trade || series}-${row.product_slug}`}>
                   <td>{formatMonthYear(row.period)}</td>
                   {series === 'trade' && <td>{row.trade}</td>}
@@ -282,7 +273,7 @@ export default function StatisticsPage() {
                     {row.provisional ? (
                       <StatusBadge tone="warn">Provisional</StatusBadge>
                     ) : (
-                      <StatusBadge tone="ok">Final</StatusBadge>
+                      <span className="muted">Final</span>
                     )}
                   </td>
                 </tr>
@@ -291,6 +282,31 @@ export default function StatisticsPage() {
           </table>
         </div>
       )}
+
+      <h2>Dataset summary</h2>
+      <dl className="facts">
+        <div>
+          <dt>Consumption rows</dt>
+          <dd>{formatCount(meta?.counts?.consumption ?? 0)}</dd>
+        </div>
+        <div>
+          <dt>Production rows</dt>
+          <dd>{formatCount(meta?.counts?.production ?? 0)}</dd>
+        </div>
+        <div>
+          <dt>Trade rows</dt>
+          <dd>{formatCount(meta?.counts?.trade ?? 0)}</dd>
+        </div>
+        <div>
+          <dt>Dataset vintage</dt>
+          <dd>
+            {meta?.vintage || '—'}
+            {meta?.fetched_at && (
+              <span className="muted"> · fetched {formatDateTime(meta.fetched_at)}</span>
+            )}
+          </dd>
+        </div>
+      </dl>
 
       <p className="measure muted">
         {meta?.attribution}. Reused under PPAC{' '}

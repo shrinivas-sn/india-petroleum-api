@@ -609,6 +609,14 @@ code {
   font-family: var(--mono);
 }
 
+.notice--warn {
+  border-left-color: var(--warn);
+}
+
+.notice--warn strong {
+  color: var(--warn);
+}
+
 .request-line {
   overflow-wrap: anywhere;
 }

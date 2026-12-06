@@ -53,6 +53,9 @@
 - 2026-12-06 lock J6-1: Fix alphabetical sort expectation (production.json before products.json) in ingest/run-stats.test.js
 - 2026-12-06 lock J6-1, J6-F1, web-ui/slop, J2-2, J5-1: Fix test bugs in stats-store, slop regex word boundary, and verify-build /statistics route
 - 2026-12-06 build: confirmed PPAC consumption 145 duplicates carry identical values; built Module B backend (stats-dataset, stats-service, StatsStore, app routes), updated frontend (/statistics, Home, Playground, Docs, Status, Navbar, prerender, geo) + README/api.json/vercel.json; `wf check --needed` 36/36 exit 0 (`npm run verify` 227+114+17 + SEO 0/0 pass). Next: refresh checks on clean commit and run `wf next` into verify.
+- 2026-12-06 verify: ran fresh security (deep) and multi-lens (code/reliability/product/ai-look/owner) reviews at `e731fb6`; logged 4 blocker, 5 major, 4 minor findings in `reviews.md`. Next: resolve all findings in Build and hold 1 re-review round.
+- 2026-12-06 lock J6-L1, J3-1, J6-1, J2-1, J5-1, http-api/contract, web-ui/screen-states: Fix live-smoke glob isolation, docs-parity stats-service coverage, and StatisticsPage Final badge/control checks
+- 2026-12-06 build: resolved all 13 verify findings (`app.js` sanitized startup error & removed `/health` field, `stats-ingest.yml` `freshness` `contents: read`, `api.json`/`example-paths.mjs`/`PlaygroundPage` `lpg` production slug, `StatisticsPage` `.chart-controls`/`.segmented`, plain `Final` text, summary below table, race fix, slice count text, `StatusPage`/`DocsPage` copy, `503 STATS_UNAVAILABLE` parity) and QA isolated `ingest-live/`. Next: commit, `wf check --needed`, and re-review round 1.
 
 ## Problems
 
@@ -61,6 +64,9 @@
 | 1 | foundation | `backend/test/stats-store.test.js:229` sets `hugeRemote.fail = null` on `meta.json` before `consumption.json` is fetched, throwing `hugeRemote.fail is not a function` | `J6-1` and `J6-F1` cannot pass for any `StatsStore` fetching `meta.json` first | foundation (qa) | closed (`wf check J6-1 J6-F1` exit 0) |
 | 2 | foundation | `frontend/scripts/after-build/slop.test.mjs:29` checks `/Inter\|Space Grotesk\|Plus Jakarta Sans\|Poppins/i` without word boundaries, matching `pointer` / `pointer-events` in `index.css` | `web-ui/slop` false-positives on standard CSS `pointer` rules | foundation (qa) | closed (`wf check web-ui/slop` exit 0) |
 | 3 | foundation | `frontend/scripts/after-build/verify-build.test.mjs:13` omits `/statistics` from `ROUTES`, failing `sitemap.xml` count (`10 !== 9`) after Module B adds `/statistics` | `J2-2` and `J5-1` fail whenever `/statistics` is prerendered | foundation (qa) | closed (`wf check J2-2 J5-1` exit 0) |
+| 4 | verify | `ingest/stats-live-smoke.test.js` (`J6-L1` release check) sits under `ingest/**/*.test.js`, making `npm test` (`ci.yml`, `fuel-ingest.yml`, `stats-ingest.yml`, `J3-1`) fail without `DATA_GOV_API_KEY` | Blocks `code`, `reliability`, and `owner` lenses | build (qa) | closed (`ingest-live/`, `npm test` & `J3-1` exit 0) |
+| 5 | verify | `frontend/scripts/docs-parity.test.mjs` checks only `fuel-service.js` instead of both `fuel-service.js` and `stats-service.js` (missing `503 STATS_UNAVAILABLE` parity) | `code` major finding; `app.js` had to duplicate error codes | build (qa) | closed (`docs-parity.test.mjs` & `contract.test.js` exit 0) |
+| 6 | verify | No test asserts `StatisticsPage.jsx` avoids `StatusBadge tone="ok"` (`--petrol`) on `Final` rows | Needed to close `ai-look` blocker on `Final` badge colour | build (qa) | closed (`stats-ui.test.mjs` exit 0) |
 
 ## Usage
 
@@ -75,3 +81,6 @@
 | 2026-12-03 | specify | reviewer | deep | subagent (`plan-review` re-review: `security`) | not reported | 0.6 |
 | 2026-12-06 | foundation | qa | standard | subagent (`qa-write`, 34 test files + lock) | not reported | 4.0 |
 | 2026-12-06 | foundation | qa | standard | subagent (`wf-qa`, 3 test fixes + relock 5 checks) | not reported | 1.0 |
+| 2026-12-06 | verify | reviewer (`security`) | deep | subagent (`wf-reviewer`) | not reported | 6.8 |
+| 2026-12-06 | verify | reviewer (`code`, `reliability`, `product`, `ai-look`, `owner`) | standard | subagent (`wf-reviewer`) | not reported | 5.0 |
+| 2026-12-06 | build | qa | standard | subagent (`wf-qa`, verify blockers/majors + relock 7 checks) | not reported | 2.0 |

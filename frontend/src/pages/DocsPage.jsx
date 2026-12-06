@@ -13,8 +13,9 @@ export default function DocsPage() {
     <div className="wrap section docs">
       <h1>API reference</h1>
       <p className="measure">
-        A read-only JSON API for the daily petrol and diesel prices in PPAC&rsquo;s metro table. No key, no signup, CORS
-        open to every origin. Base URL: <code>{origin}</code>
+        A read-only JSON API for daily petrol and diesel prices in PPAC&rsquo;s metro table and monthly PPAC petroleum
+        consumption, production, and trade statistics. No key, no signup, CORS open to every origin. Base URL:{' '}
+        <code>{origin}</code>
       </p>
       <p className="measure muted">
         Machine-readable specs:{' '}
@@ -49,8 +50,8 @@ export default function DocsPage() {
         <ul className="plain">
           <li>
             Every success answer is <code>{'{ "success": true, "data": …, "meta": … }'}</code>. <code>meta</code> always
-            has <code>attribution</code>, <code>source_posted_date</code> (the date printed on PPAC&rsquo;s table) and{' '}
-            <code>latest_fetched_at</code> (when this service last downloaded it).
+            has <code>attribution</code> and <code>latest_fetched_at</code>, plus <code>source_posted_date</code> on
+            daily fuel prices or dataset <code>vintage</code> on monthly statistics.
           </li>
           <li>
             Every error answer is <code>{'{ "success": false, "error": { "code": …, "message": … } }'}</code>, with the

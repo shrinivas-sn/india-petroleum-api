@@ -1,12 +1,12 @@
 {
   "id": "J4-1",
   "exit": 0,
-  "at": "2026-12-06T04:57:14.188Z",
-  "ms": 999,
-  "head": "215b87d042954e3052a6547f03c2bb48181cf681",
-  "dirty": true,
+  "at": "2026-12-06T04:59:36.541Z",
+  "ms": 907,
+  "head": "62c207a7a085b5db3c95ed538b05b94e60280741",
+  "dirty": false,
   "fingerprint": "f80dca29c6ab2dc505385128e81f7d6a26760d1192122906d4e54aa112061f35",
-  "tail": "  ...\n# Subtest: bundled data/stats/*.json and valid sample dataset pass validation\nok 7 - bundled data/stats/*.json and valid sample dataset pass validation\n  ---\n  duration_ms: 17.55\n  type: 'test'\n  ...\n# Subtest: rejects invalid meta fields, unsafe source_url, and mismatched counts\nok 8 - rejects invalid meta fields, unsafe source_url, and mismatched counts\n  ---\n  duration_ms: 2.0307\n  type: 'test'\n  ...\n# Subtest: rejects bad period, month, non-numeric quantity, wrong unit, and invalid trade direction\nok 9 - rejects bad period, month, non-numeric quantity, wrong unit, and invalid trade direction\n  ---\n  duration_ms: 1.5343\n  type: 'test'\n  ...\n# Subtest: rejects future periods and regressions against current loaded meta\nok 10 - rejects future periods and regressions against current loaded meta\n  ---\n  duration_ms: 0.5959\n  type: 'test'\n  ...\n# Subtest: sanitizes error messages and strips unknown meta fields\nok 11 - sanitizes error messages and strips unknown meta fields\n  ---\n  duration_ms: 0.8467\n  type: 'test'\n  ...\n1..11\n# tests 11\n# suites 0\n# pass 11\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 825.9688",
+  "tail": "  ...\n# Subtest: bundled data/stats/*.json and valid sample dataset pass validation\nok 7 - bundled data/stats/*.json and valid sample dataset pass validation\n  ---\n  duration_ms: 16.7397\n  type: 'test'\n  ...\n# Subtest: rejects invalid meta fields, unsafe source_url, and mismatched counts\nok 8 - rejects invalid meta fields, unsafe source_url, and mismatched counts\n  ---\n  duration_ms: 1.6272\n  type: 'test'\n  ...\n# Subtest: rejects bad period, month, non-numeric quantity, wrong unit, and invalid trade direction\nok 9 - rejects bad period, month, non-numeric quantity, wrong unit, and invalid trade direction\n  ---\n  duration_ms: 0.8949\n  type: 'test'\n  ...\n# Subtest: rejects future periods and regressions against current loaded meta\nok 10 - rejects future periods and regressions against current loaded meta\n  ---\n  duration_ms: 0.328\n  type: 'test'\n  ...\n# Subtest: sanitizes error messages and strips unknown meta fields\nok 11 - sanitizes error messages and strips unknown meta fields\n  ---\n  duration_ms: 0.4567\n  type: 'test'\n  ...\n1..11\n# tests 11\n# suites 0\n# pass 11\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 758.0465",
   "history": [
     {
       "exit": 0,
@@ -18,6 +18,12 @@
       "exit": 0,
       "at": "2026-12-06T04:57:14.188Z",
       "head": "215b87d042954e3052a6547f03c2bb48181cf681",
+      "fingerprint": "f80dca29c6ab2dc505385128e81f7d6a26760d1192122906d4e54aa112061f35"
+    },
+    {
+      "exit": 0,
+      "at": "2026-12-06T04:59:36.541Z",
+      "head": "62c207a7a085b5db3c95ed538b05b94e60280741",
       "fingerprint": "f80dca29c6ab2dc505385128e81f7d6a26760d1192122906d4e54aa112061f35"
     }
   ]

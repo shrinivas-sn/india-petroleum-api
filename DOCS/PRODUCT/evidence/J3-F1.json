@@ -1,12 +1,12 @@
 {
   "id": "J3-F1",
   "exit": 0,
-  "at": "2026-12-06T04:57:12.534Z",
-  "ms": 5760,
-  "head": "215b87d042954e3052a6547f03c2bb48181cf681",
-  "dirty": true,
+  "at": "2026-12-06T05:01:34.502Z",
+  "ms": 5742,
+  "head": "e731fb646806539f978f18579dec2cf0f00a8513",
+  "dirty": false,
   "fingerprint": "7f0c4b8de02d769bb6554c6adb8f8c15a7cdfe87ad0e4371a800253b405dfa4f",
-  "tail": "  ...\n# Subtest: a hash that differs from the download record is refused before anything is built\nok 58 - a hash that differs from the download record is refused before anything is built\n  ---\n  duration_ms: 2.7093\n  type: 'test'\n  ...\n# Subtest: a run that adds one day carries a commit message with the new date and posted date\nok 59 - a run that adds one day carries a commit message with the new date and posted date\n  ---\n  duration_ms: 10.191\n  type: 'test'\n  ...\n# Subtest: a first run lists the whole range in the commit message\nok 60 - a first run lists the whole range in the commit message\n  ---\n  duration_ms: 4.0873\n  type: 'test'\n  ...\n# Subtest: a published shock exits 3 and lists its dates, and goes through once those dates are in approvedMoves\nok 61 - a published shock exits 3 and lists its dates, and goes through once those dates are in approvedMoves\n  ---\n  duration_ms: 9.2792\n  type: 'test'\n  ...\n# Subtest: a source older than the stored data exits 0 with a notice that names both dates and changes nothing\nok 62 - a source older than the stored data exits 0 with a notice that names both dates and changes nothing\n  ---\n  duration_ms: 10.0597\n  type: 'test'\n  ...\n1..62\n# tests 62\n# suites 0\n# pass 62\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 5568.7895",
+  "tail": "  ...\n# Subtest: a hash that differs from the download record is refused before anything is built\nok 58 - a hash that differs from the download record is refused before anything is built\n  ---\n  duration_ms: 2.7964\n  type: 'test'\n  ...\n# Subtest: a run that adds one day carries a commit message with the new date and posted date\nok 59 - a run that adds one day carries a commit message with the new date and posted date\n  ---\n  duration_ms: 18.2132\n  type: 'test'\n  ...\n# Subtest: a first run lists the whole range in the commit message\nok 60 - a first run lists the whole range in the commit message\n  ---\n  duration_ms: 5.3643\n  type: 'test'\n  ...\n# Subtest: a published shock exits 3 and lists its dates, and goes through once those dates are in approvedMoves\nok 61 - a published shock exits 3 and lists its dates, and goes through once those dates are in approvedMoves\n  ---\n  duration_ms: 9.4326\n  type: 'test'\n  ...\n# Subtest: a source older than the stored data exits 0 with a notice that names both dates and changes nothing\nok 62 - a source older than the stored data exits 0 with a notice that names both dates and changes nothing\n  ---\n  duration_ms: 15.6516\n  type: 'test'\n  ...\n1..62\n# tests 62\n# suites 0\n# pass 62\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 5569.7204",
   "history": [
     {
       "exit": 0,
@@ -24,6 +24,18 @@
       "exit": 0,
       "at": "2026-12-06T04:57:12.534Z",
       "head": "215b87d042954e3052a6547f03c2bb48181cf681",
+      "fingerprint": "7f0c4b8de02d769bb6554c6adb8f8c15a7cdfe87ad0e4371a800253b405dfa4f"
+    },
+    {
+      "exit": 0,
+      "at": "2026-12-06T04:59:35.063Z",
+      "head": "62c207a7a085b5db3c95ed538b05b94e60280741",
+      "fingerprint": "7f0c4b8de02d769bb6554c6adb8f8c15a7cdfe87ad0e4371a800253b405dfa4f"
+    },
+    {
+      "exit": 0,
+      "at": "2026-12-06T05:01:34.502Z",
+      "head": "e731fb646806539f978f18579dec2cf0f00a8513",
       "fingerprint": "7f0c4b8de02d769bb6554c6adb8f8c15a7cdfe87ad0e4371a800253b405dfa4f"
     }
   ]

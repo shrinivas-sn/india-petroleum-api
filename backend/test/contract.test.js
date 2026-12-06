@@ -1,7 +1,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import http from 'node:http';
-import { readFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createApp } from '../src/app.js';
 import { ENDPOINTS, ERRORS } from '../../frontend/src/content/apiReference.js';
@@ -80,7 +82,7 @@ test('every documented error code in apiReference ERRORS is reproducible with ma
   };
 
   for (const [, code] of ERRORS) {
-    if (code === 'RATE_LIMITED' || code === 'INTERNAL_ERROR') continue;
+    if (code === 'RATE_LIMITED' || code === 'INTERNAL_ERROR' || code === 'STATS_UNAVAILABLE') continue;
     assert.ok(probes[code], `contract test needs a probe for documented error ${code}`);
   }
 
@@ -88,7 +90,7 @@ test('every documented error code in apiReference ERRORS is reproducible with ma
   const { server, url } = await listen(app);
   try {
     for (const [expectedStatus, code] of ERRORS) {
-      if (code === 'RATE_LIMITED' || code === 'INTERNAL_ERROR') continue;
+      if (code === 'RATE_LIMITED' || code === 'INTERNAL_ERROR' || code === 'STATS_UNAVAILABLE') continue;
       const res = await fetch(`${url}${probes[code]}`);
       assert.equal(res.status, Number(expectedStatus), `${code} status mismatch`);
       const body = await res.json();
@@ -97,5 +99,23 @@ test('every documented error code in apiReference ERRORS is reproducible with ma
     }
   } finally {
     await new Promise((r) => server.close(r));
+  }
+
+  assert.ok(ERRORS.some(([status, code]) => status === '503' && code === 'STATS_UNAVAILABLE'));
+  const missingParent = mkdtempSync(join(tmpdir(), 'missing-stats-'));
+  const missingStatsDir = join(missingParent, 'nonexistent');
+  const { app: unavailableApp } = createApp({ rateLimit: false, quiet: true, statsDataDir: missingStatsDir });
+  const { server: unavailableServer, url: unavailableUrl } = await listen(unavailableApp);
+  try {
+    for (const path of ['/v1/consumption', '/v1/stats/latest']) {
+      const res = await fetch(`${unavailableUrl}${path}`);
+      assert.equal(res.status, 503, `${path} should return 503 when statsDataDir is missing`);
+      const body = await res.json();
+      assert.equal(body.success, false);
+      assert.equal(body.error.code, 'STATS_UNAVAILABLE');
+    }
+  } finally {
+    await new Promise((r) => unavailableServer.close(r));
+    rmSync(missingParent, { recursive: true, force: true });
   }
 });

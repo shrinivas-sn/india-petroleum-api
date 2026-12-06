@@ -17,14 +17,6 @@ export default function DocsPage() {
         consumption, production, and trade statistics. No key, no signup, CORS open to every origin. Base URL:{' '}
         <code>{origin}</code>
       </p>
-      <p className="measure muted">
-        Machine-readable specs:{' '}
-        <a href="/openapi.json">openapi.json</a>
-        {' · '}
-        <a href="/llms.txt">llms.txt</a>
-        {' · '}
-        <a href="/llms-full.txt">llms-full.txt</a>
-      </p>
 
       <nav aria-label="On this page" className="toc">
         <ul>

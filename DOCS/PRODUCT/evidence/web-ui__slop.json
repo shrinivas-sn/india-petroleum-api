@@ -1,12 +1,12 @@
 {
   "id": "web-ui/slop",
   "exit": 0,
-  "at": "2026-12-06T05:14:02.527Z",
-  "ms": 257,
-  "head": "9dcfe3afa22e0e3827ccc62b2ad5d3af3fd190fd",
+  "at": "2026-12-06T19:00:58.351Z",
+  "ms": 270,
+  "head": "ab6d6e8c13dc98f30835b689aa628b041f5211da",
   "dirty": false,
   "fingerprint": "3fb2ffc87bb49639e009c81254692623b3751068e59b9c4047c29faa5b51a8bd",
-  "tail": "TAP version 13\n# Subtest: StatisticsPage and built /statistics exist and follow circular palette and AI-slop rules\nok 1 - StatisticsPage and built /statistics exist and follow circular palette and AI-slop rules\n  ---\n  duration_ms: 10.3843\n  type: 'test'\n  ...\n# Subtest: text colours reach 4.5:1 on the surfaces they sit on\nok 2 - text colours reach 4.5:1 on the surfaces they sit on\n  ---\n  duration_ms: 2.1448\n  type: 'test'\n  ...\n# Subtest: petrol and diesel differ in lightness, not only in hue\nok 3 - petrol and diesel differ in lightness, not only in hue\n  ---\n  duration_ms: 0.1458\n  type: 'test'\n  ...\n# Subtest: control borders and the focus ring reach 3:1\nok 4 - control borders and the focus ring reach 3:1\n  ---\n  duration_ms: 0.211\n  type: 'test'\n  ...\n1..4\n# tests 4\n# suites 0\n# pass 4\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 100.4695",
+  "tail": "TAP version 13\n# Subtest: StatisticsPage and built /statistics exist and follow circular palette and AI-slop rules\nok 1 - StatisticsPage and built /statistics exist and follow circular palette and AI-slop rules\n  ---\n  duration_ms: 30.7194\n  type: 'test'\n  ...\n# Subtest: text colours reach 4.5:1 on the surfaces they sit on\nok 2 - text colours reach 4.5:1 on the surfaces they sit on\n  ---\n  duration_ms: 2.1802\n  type: 'test'\n  ...\n# Subtest: petrol and diesel differ in lightness, not only in hue\nok 3 - petrol and diesel differ in lightness, not only in hue\n  ---\n  duration_ms: 0.1966\n  type: 'test'\n  ...\n# Subtest: control borders and the focus ring reach 3:1\nok 4 - control borders and the focus ring reach 3:1\n  ---\n  duration_ms: 0.1495\n  type: 'test'\n  ...\n1..4\n# tests 4\n# suites 0\n# pass 4\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 117.7496",
   "history": [
     {
       "exit": 0,
@@ -30,6 +30,12 @@
       "exit": 0,
       "at": "2026-12-06T05:14:02.527Z",
       "head": "9dcfe3afa22e0e3827ccc62b2ad5d3af3fd190fd",
+      "fingerprint": "3fb2ffc87bb49639e009c81254692623b3751068e59b9c4047c29faa5b51a8bd"
+    },
+    {
+      "exit": 0,
+      "at": "2026-12-06T19:00:58.351Z",
+      "head": "ab6d6e8c13dc98f30835b689aa628b041f5211da",
       "fingerprint": "3fb2ffc87bb49639e009c81254692623b3751068e59b9c4047c29faa5b51a8bd"
     }
   ]

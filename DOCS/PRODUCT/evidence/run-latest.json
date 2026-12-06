@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-06T05:14:03.567Z",
-  "head": "9dcfe3afa22e0e3827ccc62b2ad5d3af3fd190fd",
+  "at": "2026-12-06T19:00:58.695Z",
+  "head": "ab6d6e8c13dc98f30835b689aa628b041f5211da",
   "dirty": false,
   "results": [
     {
@@ -149,17 +149,31 @@
     }
   ],
   "carried": [
+    "J1-1",
+    "J3-1",
+    "J3-F1",
     "J3-L1",
+    "J4-1",
+    "J6-1",
+    "J6-F1",
+    "J6-L1",
     "J6/outside-data-api/retry-backoff",
     "J6/outside-data-api/timeout",
     "J6/outside-data-api/credential-refused",
     "J6/outside-data-api/no-secret-leak",
+    "base/skeleton",
     "base/dependencies",
+    "base/errors-visible",
     "base/config-checked",
+    "base/rollback",
+    "http-api/contract",
+    "http-api/input-validation",
+    "http-api/health",
     "data-pipeline/rerun-safe",
     "data-pipeline/crash-resume",
     "data-pipeline/upstream-change",
     "data-pipeline/backfill",
+    "data-pipeline/freshness-alert",
     "data-pipeline/copy-run"
   ]
 }

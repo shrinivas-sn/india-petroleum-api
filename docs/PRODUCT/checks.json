@@ -160,7 +160,7 @@
         "owner-sees"
       ],
       "says": "WHEN a developer or analyst opens /statistics, /playground, /docs, or /status in the portal THEN prerendered HTML shows snapshot petroleum statistics before API fetch with less-than characters escaped as \\u003c in inline JSON-LD and state for external source_product or notes strings, /playground builds query strings with URLSearchParams, interactive filters, units, provisional badges, empty-state messages, and dual-feed freshness status work, an unreachable API keeps snapshot figures with a visible notice, and all existing routes remain intact",
-      "run": "npm --prefix frontend run build && node --prefix frontend --test scripts/docs-parity.test.mjs scripts/snapshot.test.mjs scripts/ssr.test.mjs src/lib/api.test.mjs src/lib/stats.test.mjs scripts/after-build/dist.test.mjs scripts/after-build/verify-build.test.mjs scripts/after-build/stats-ui.test.mjs",
+      "run": "npm --prefix frontend run build && node --test frontend/scripts/docs-parity.test.mjs frontend/scripts/snapshot.test.mjs frontend/scripts/ssr.test.mjs frontend/src/lib/api.test.mjs frontend/src/lib/stats.test.mjs frontend/scripts/after-build/dist.test.mjs frontend/scripts/after-build/verify-build.test.mjs frontend/scripts/after-build/stats-ui.test.mjs",
       "files": [
         "frontend/src/lib/stats.test.mjs",
         "frontend/scripts/after-build/stats-ui.test.mjs",
@@ -473,7 +473,7 @@
       "id": "web-ui/screen-states",
       "kind": "quality",
       "says": "WHEN /statistics, /playground, and /status are tested across loading, populated, empty-filter, and offline API-error states THEN each state tells the visitor what is happening and preserves snapshot figures on failure",
-      "run": "node --prefix frontend --test src/lib/stats-states.test.mjs scripts/after-build/stats-ui.test.mjs",
+      "run": "node --test frontend/src/lib/stats-states.test.mjs frontend/scripts/after-build/stats-ui.test.mjs",
       "files": [
         "frontend/src/lib/stats-states.test.mjs",
         "frontend/scripts/after-build/stats-ui.test.mjs"

@@ -1,0 +1,110 @@
+# Monthly/daily PPAC petroleum statistics ingestion from data.gov.in.
+# Commits data/stats/ only when normalized figures change; opens one rolling issue on failure.
+name: stats-ingest
+
+on:
+  schedule:
+    - cron: '29 6 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stats-ingest
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Ingest PPAC statistics
+        id: ingest
+        continue-on-error: true
+        env:
+          DATA_GOV_API_KEY: ${{ secrets.DATA_GOV_API_KEY }}
+        run: node ingest/run-stats.js
+
+      - name: Tests
+        if: steps.ingest.outcome == 'success'
+        run: npm test
+
+      - name: Commit only if data actually changed
+        if: steps.ingest.outcome == 'success'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/stats
+          if git diff --cached --quiet; then
+            echo "No statistics change."
+            exit 0
+          fi
+          git commit -m "chore(data): update PPAC monthly petroleum statistics"
+          for attempt in 1 2 3; do
+            if git pull --rebase -q && git push; then break; fi
+            if [ "$attempt" = 3 ]; then echo "push failed after 3 attempts"; exit 1; fi
+            sleep $((attempt * 5))
+          done
+
+      - name: Fail the job when ingestion failed
+        if: steps.ingest.outcome == 'failure'
+        run: exit 1
+
+  freshness:
+    needs: ingest
+    if: always() && needs.ingest.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Stored statistics are not stale
+        run: node ingest/stats-freshness.js | tee -a "$GITHUB_STEP_SUMMARY"
+
+  notify:
+    needs: [ingest, freshness]
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+      contents: read
+    steps:
+      - name: Open, update or close the rolling failure issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          INGEST: ${{ needs.ingest.result }}
+          FRESHNESS: ${{ needs.freshness.result }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          number=$(gh issue list --state open --search "PPAC statistics ingestion is failing in:title" --json number,title --jq '[.[] | select(.title == "PPAC statistics ingestion is failing")][0].number // empty')
+          if [ "$INGEST" = "success" ] && [ "$FRESHNESS" != "failure" ]; then
+            if [ -n "$number" ]; then gh issue close "$number" --comment "Recovered in $RUN_URL"; fi
+            exit 0
+          fi
+          if [ "$INGEST" != "failure" ] && [ "$FRESHNESS" != "failure" ]; then exit 0; fi
+          body="The latest statistics run failed (ingest: $INGEST, freshness: $FRESHNESS). Run: $RUN_URL. Existing bundled data remains live."
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --body "$body"
+          else
+            gh issue create --title "PPAC statistics ingestion is failing" --body "$body"
+          fi

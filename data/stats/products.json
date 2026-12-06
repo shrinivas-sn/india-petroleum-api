@@ -1,0 +1,247 @@
+{
+  "products": [
+    {
+      "slug": "atf",
+      "name": "Aviation Turbine Fuel",
+      "series": [
+        "consumption",
+        "production",
+        "trade"
+      ],
+      "aliases": [
+        "ATF",
+        "ATF#"
+      ]
+    },
+    {
+      "slug": "bitumen",
+      "name": "Bitumen",
+      "series": [
+        "consumption",
+        "production",
+        "trade"
+      ],
+      "aliases": [
+        "BITUMEN",
+        "Bitumen"
+      ]
+    },
+    {
+      "slug": "crude-oil",
+      "name": "Crude Oil",
+      "series": [
+        "trade"
+      ],
+      "aliases": [
+        "CRUDE OIL"
+      ]
+    },
+    {
+      "slug": "fuel-oil",
+      "name": "Fuel Oil / LSHS",
+      "series": [
+        "consumption",
+        "production",
+        "trade"
+      ],
+      "aliases": [
+        "FO",
+        "FO & LSHS",
+        "Fuel Oil",
+        "LSHS"
+      ]
+    },
+    {
+      "slug": "hsd",
+      "name": "High Speed Diesel",
+      "series": [
+        "consumption",
+        "trade"
+      ],
+      "aliases": [
+        "HSD"
+      ]
+    },
+    {
+      "slug": "hsd-others",
+      "name": "HSD Others",
+      "series": [
+        "production"
+      ],
+      "aliases": [
+        "HSD Others"
+      ]
+    },
+    {
+      "slug": "hsd-vi",
+      "name": "HSD-VI",
+      "series": [
+        "production"
+      ],
+      "aliases": [
+        "HSD-VI"
+      ]
+    },
+    {
+      "slug": "ldo",
+      "name": "Light Diesel Oil",
+      "series": [
+        "consumption",
+        "production",
+        "trade"
+      ],
+      "aliases": [
+        "LDO"
+      ]
+    },
+    {
+      "slug": "lobs-lube-oil",
+      "name": "LOBS/ Lube Oil",
+      "series": [
+        "trade"
+      ],
+      "aliases": [
+        "LOBS/ Lube Oil",
+        "LOBS/ Lube oil"
+      ]
+    },
+    {
+      "slug": "lpg",
+      "name": "Liquefied Petroleum Gas",
+      "series": [
+        "consumption",
+        "production",
+        "trade"
+      ],
+      "aliases": [
+        "LPG"
+      ]
+    },
+    {
+      "slug": "lshs-hps",
+      "name": "LSHS/HPS",
+      "series": [
+        "production"
+      ],
+      "aliases": [
+        "LSHS/HPS"
+      ]
+    },
+    {
+      "slug": "lubricants",
+      "name": "Lubricants & Greases",
+      "series": [
+        "consumption",
+        "production"
+      ],
+      "aliases": [
+        "LUBES",
+        "Lubricants & Greases"
+      ]
+    },
+    {
+      "slug": "ms",
+      "name": "Motor Spirit",
+      "series": [
+        "consumption",
+        "trade"
+      ],
+      "aliases": [
+        "MS",
+        "MS!"
+      ]
+    },
+    {
+      "slug": "ms-others",
+      "name": "MS Others",
+      "series": [
+        "production"
+      ],
+      "aliases": [
+        "MS Others"
+      ]
+    },
+    {
+      "slug": "ms-vi",
+      "name": "MS-VI",
+      "series": [
+        "production"
+      ],
+      "aliases": [
+        "MS-VI"
+      ]
+    },
+    {
+      "slug": "naphtha",
+      "name": "Naphtha",
+      "series": [
+        "consumption",
+        "production",
+        "trade"
+      ],
+      "aliases": [
+        "NAPHTHA",
+        "Naphtha",
+        "Naphtha$"
+      ]
+    },
+    {
+      "slug": "others",
+      "name": "Others",
+      "series": [
+        "consumption",
+        "production",
+        "trade"
+      ],
+      "aliases": [
+        "Others",
+        "Others%",
+        "Others&"
+      ]
+    },
+    {
+      "slug": "petcoke",
+      "name": "Petroleum Coke",
+      "series": [
+        "consumption",
+        "trade"
+      ],
+      "aliases": [
+        "Petcoke",
+        "Petroleum coke"
+      ]
+    },
+    {
+      "slug": "petcoke-cbfs",
+      "name": "Petcoke / CBFS",
+      "series": [
+        "trade"
+      ],
+      "aliases": [
+        "Petcoke / CBFS"
+      ]
+    },
+    {
+      "slug": "rpc-petcoke",
+      "name": "RPC/Petcoke",
+      "series": [
+        "production"
+      ],
+      "aliases": [
+        "RPC/Petcoke"
+      ]
+    },
+    {
+      "slug": "sko",
+      "name": "Superior Kerosene Oil",
+      "series": [
+        "consumption",
+        "production",
+        "trade"
+      ],
+      "aliases": [
+        "SKO"
+      ]
+    }
+  ]
+}

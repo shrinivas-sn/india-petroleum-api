@@ -1,18 +1,30 @@
 {
   "id": "base/skeleton",
   "exit": 1,
-  "at": "2026-12-06T04:23:03.551Z",
-  "ms": 291,
-  "head": "be069b1fcafce67e7b22ecaf09f04569764ecd59",
+  "at": "2026-12-06T04:32:40.767Z",
+  "ms": 736,
+  "head": "e7e37aa85b292db0647fbac73eca024ef5fd3d5a",
   "dirty": true,
-  "fingerprint": "9246e536380c2bb88f704b25e04868458c5a1e9755783ba4fc5103a7de9f814b",
-  "tail": "Could not find 'backend/test/skeleton.test.js'",
+  "fingerprint": "b753dc0b91fa35baf26bf22fdf25a0ab32de9153a2d6a79974d2fafff152cb78",
+  "tail": "  operator: 'match'\n  stack: |-\n    TestContext.<anonymous> (file:///E:/OSC/api-projects/projects/india-petroleum-api/backend/test/skeleton.test.js:24:10)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n# Subtest: starting from README entrypoint serves /health, /v1/prices/latest, /v1/stats/latest, and /statistics end to end\nnot ok 2 - starting from README entrypoint serves /health, /v1/prices/latest, /v1/stats/latest, and /statistics end to end\n  ---\n  duration_ms: 424.8747\n  type: 'test'\n  location: 'E:\\\\OSC\\\\api-projects\\\\projects\\\\india-petroleum-api\\\\backend\\\\test\\\\skeleton.test.js:28:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly equal:\n    \n    404 !== 200\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: 200\n  actual: 404\n  operator: 'strictEqual'\n  stack: |-\n    TestContext.<anonymous> (file:///E:/OSC/api-projects/projects/india-petroleum-api/backend/test/skeleton.test.js:70:12)\n    process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    async Test.run (node:internal/test_runner/test:1054:7)\n    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 0\n# fail 2\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 576.1228",
   "history": [
     {
       "exit": 1,
       "at": "2026-12-06T04:23:03.551Z",
       "head": "be069b1fcafce67e7b22ecaf09f04569764ecd59",
       "fingerprint": "9246e536380c2bb88f704b25e04868458c5a1e9755783ba4fc5103a7de9f814b"
+    },
+    {
+      "exit": 1,
+      "at": "2026-12-06T04:31:53.970Z",
+      "head": "e7e37aa85b292db0647fbac73eca024ef5fd3d5a",
+      "fingerprint": "b753dc0b91fa35baf26bf22fdf25a0ab32de9153a2d6a79974d2fafff152cb78"
+    },
+    {
+      "exit": 1,
+      "at": "2026-12-06T04:32:40.767Z",
+      "head": "e7e37aa85b292db0647fbac73eca024ef5fd3d5a",
+      "fingerprint": "b753dc0b91fa35baf26bf22fdf25a0ab32de9153a2d6a79974d2fafff152cb78"
     }
   ]
 }

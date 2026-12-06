@@ -1,0 +1,18 @@
+{
+  "id": "J6-F1",
+  "exit": 1,
+  "at": "2026-12-06T04:39:53.171Z",
+  "ms": 340,
+  "head": "e7e37aa85b292db0647fbac73eca024ef5fd3d5a",
+  "dirty": true,
+  "fingerprint": "f7632d5a48d207b672d97db5b860cb659a9f0c09635d942f902bbc8da71e631e",
+  "tail": "  ...\n# Subtest: fetchResourcePage requires https, sets redirect error, and passes AbortSignal\nok 2 - fetchResourcePage requires https, sets redirect error, and passes AbortSignal\n  ---\n  duration_ms: 2.812\n  type: 'test'\n  ...\n# Subtest: fetchAllResourceRecords paginates offsets until total records are collected\nok 3 - fetchAllResourceRecords paginates offsets until total records are collected\n  ---\n  duration_ms: 1.974\n  type: 'test'\n  ...\n# Subtest: fetchResourcePage refuses missing key or 401/403 without retrying or leaking key\nok 4 - fetchResourcePage refuses missing key or 401/403 without retrying or leaking key\n  ---\n  duration_ms: 0.9286\n  type: 'test'\n  ...\n# Subtest: valid normalized output passes completeness and schema validation\nok 5 - valid normalized output passes completeness and schema validation\n  ---\n  duration_ms: 1.527\n  type: 'test'\n  ...\n# Subtest: upstream renamed columns, missing fields, or non-numeric quantities fail closed with clear diagnostic\nok 6 - upstream renamed columns, missing fields, or non-numeric quantities fail closed with clear diagnostic\n  ---\n  duration_ms: 0.9041\n  type: 'test'\n  ...\n1..6\n# tests 6\n# suites 0\n# pass 5\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 165.5445",
+  "history": [
+    {
+      "exit": 1,
+      "at": "2026-12-06T04:39:53.171Z",
+      "head": "e7e37aa85b292db0647fbac73eca024ef5fd3d5a",
+      "fingerprint": "f7632d5a48d207b672d97db5b860cb659a9f0c09635d942f902bbc8da71e631e"
+    }
+  ]
+}

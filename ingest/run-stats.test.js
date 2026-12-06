@@ -70,7 +70,7 @@ test('runStats paginates all 3 PPAC resources, writes 5 JSON files atomically, a
     now: new Date('2025-03-10T06:00:00Z'),
   });
   assert.equal(first.code, 0);
-  assert.deepEqual(readdirSync(outDir).sort(), ['consumption.json', 'meta.json', 'products.json', 'production.json', 'trade.json']);
+  assert.deepEqual(readdirSync(outDir).sort(), ['consumption.json', 'meta.json', 'production.json', 'products.json', 'trade.json']);
 
   const cons1 = JSON.parse(readFileSync(join(outDir, 'consumption.json'), 'utf8'));
   assert.equal(cons1.records.length, 3);

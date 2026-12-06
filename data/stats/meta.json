@@ -1,0 +1,20 @@
+{
+  "source": "PPAC",
+  "attribution": "Petroleum Planning & Analysis Cell (PPAC), Ministry of Petroleum and Natural Gas, Government of India",
+  "source_url": "https://api.data.gov.in/",
+  "fetched_at": "2026-12-06T04:39:29.688Z",
+  "vintage": "2026-12-05",
+  "first_period": "2022-04",
+  "last_period": "2026-10",
+  "counts": {
+    "consumption": 515,
+    "production": 782,
+    "trade": 883,
+    "products": 21
+  },
+  "resources": {
+    "consumption": "7b624b4a-1456-4945-80d0-dfb5e40ddcff",
+    "production": "8b75d7c2-814b-4eb2-9698-c96d69e5f128",
+    "trade": "518e560e-7fa7-4f5b-8aed-3b90323ed965"
+  }
+}

@@ -131,3 +131,8 @@ Each finding was re-read against the code before acting.
 - **Not changed.** The hero text, the chart and the "Largest single-day moves" list. Leading the page with the history is an option the owner has not asked for.
 - **Tested.** `heldFor` and the 30-day threshold (`recent.test.mjs`); the dates from `last_change` for live, snapshot, `loadLive` and malformed input (`live-state.test.mjs`); the board in the prerendered, live and mixed states, including that no `0.00` appears under a held price (`ssr.test.mjs`). The first fixture for the mixed state gave six days the new price, so "1 day" correctly read 0.00; the fixture was wrong, not the code.
 - **Written from memory, not retrieved.** Two short text lines in an existing table cell; no registry (shadcn, React Bits, Magic UI, Aceternity) ships that.
+
+## 2026-12-06 — Dependency audit mitigation for `react-router` / `react-router-dom` (Module B foundation)
+
+- **Why.** `npm --prefix frontend audit --omit=dev` reports a high advisory in `react-router` (via `react-router-dom` 6.x) relating to server-side `createBrowserRouter` hydration and open-redirect / XSS patterns in dynamic router data loaders.
+- **Risk assessment & mitigation.** This portal uses only static client-side `<Routes>` declarations in `frontend/src/App.jsx` with fixed string `path` routes and static SSG prerendering (`frontend/scripts/prerender.mjs`); it does not use `createBrowserRouter`, server-side loader hydration, or user-controlled redirect targets. Root production dependencies report `0` vulnerabilities. Tracked for a major-version upgrade to `react-router-dom` v7 in a dedicated maintenance pass so Module B does not introduce breaking router changes alongside API integration.

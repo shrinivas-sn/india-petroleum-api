@@ -1,0 +1,202 @@
+// Client for PPAC monthly petroleum statistics hosted on data.gov.in (OGD Platform India).
+// Enforces HTTPS, disables redirects so DATA_GOV_API_KEY is never forwarded, bounds every request
+// with AbortController timeouts, and redacts credentials from all errors.
+
+export const DEFAULT_BASE_URL = 'https://api.data.gov.in/resource';
+
+export const PPAC_RESOURCES = {
+  consumption: '7b624b4a-1456-4945-80d0-dfb5e40ddcff',
+  production: '8b75d7c2-814b-4eb2-9698-c96d69e5f128',
+  trade: '518e560e-7fa7-4f5b-8aed-3b90323ed965',
+};
+
+export class StatsAuthError extends Error {
+  constructor(message) {
+    super(message);
+    this.name = 'StatsAuthError';
+    this.code = 2;
+  }
+}
+
+export function sanitizeSecret(text, secret = '') {
+  let out = String(text ?? '');
+  if (secret && secret.length > 0) {
+    out = out.split(secret).join('[REDACTED]');
+    try {
+      const encoded = encodeURIComponent(secret);
+      if (encoded !== secret) out = out.split(encoded).join('[REDACTED]');
+    } catch {
+      // ignore malformed secret encoding
+    }
+  }
+  return out.replace(/([?&])api-key=[^&\s'"`)]+/gi, '$1[REDACTED]').replace(/api-key=[^&\s'"`)]+/gi, '[REDACTED]');
+}
+
+function assertSafeHttpsBaseUrl(baseUrl) {
+  let parsed;
+  try {
+    parsed = new URL(baseUrl);
+  } catch {
+    throw new Error('data.gov.in baseUrl must be a valid https URL');
+  }
+  if (parsed.protocol !== 'https:' || !parsed.hostname) {
+    throw new Error('data.gov.in baseUrl must use https');
+  }
+  return baseUrl.replace(/\/+$/, '');
+}
+
+export async function fetchResourcePage({
+  resourceId,
+  apiKey = process.env.DATA_GOV_API_KEY,
+  offset = 0,
+  limit = 100,
+  baseUrl = DEFAULT_BASE_URL,
+  timeoutMs = 15000,
+  fetchFn = globalThis.fetch,
+} = {}) {
+  const key = typeof apiKey === 'string' ? apiKey.trim() : '';
+  if (!key) {
+    throw new StatsAuthError('Missing DATA_GOV_API_KEY environment variable');
+  }
+  if (!resourceId || typeof resourceId !== 'string') {
+    throw new Error('PPAC resourceId is required');
+  }
+
+  const safeBase = assertSafeHttpsBaseUrl(baseUrl);
+  const url = `${safeBase}/${encodeURIComponent(resourceId)}?api-key=${encodeURIComponent(key)}&format=json&offset=${offset}&limit=${limit}`;
+
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+
+  let res;
+  try {
+    res = await fetchFn(url, {
+      redirect: 'error',
+      signal: controller.signal,
+      headers: { Accept: 'application/json' },
+    });
+  } catch (err) {
+    if (err?.name === 'AbortError' || /abort/i.test(String(err?.message))) {
+      const e = new Error(`data.gov.in request aborted after ${timeoutMs}ms timeout`);
+      e.retryable = true;
+      throw e;
+    }
+    const e = new Error(sanitizeSecret(err?.message || 'Upstream fetch failed', key));
+    e.retryable = true;
+    throw e;
+  } finally {
+    clearTimeout(timer);
+  }
+
+  if (res.status === 401 || res.status === 403) {
+    throw new StatsAuthError(`DATA_GOV_API_KEY rejected by data.gov.in (HTTP ${res.status})`);
+  }
+
+  if (!res.ok) {
+    const err = new Error(`data.gov.in HTTP ${res.status} for resource ${resourceId}`);
+    err.status = res.status;
+    err.retryable = res.status === 429 || res.status >= 500;
+    throw err;
+  }
+
+  let payload;
+  try {
+    if (typeof res.json === 'function') {
+      payload = await res.json();
+    } else {
+      payload = JSON.parse(await res.text());
+    }
+  } catch (err) {
+    throw new Error(`Invalid JSON from data.gov.in resource ${resourceId}: ${sanitizeSecret(err?.message, key)}`);
+  }
+
+  if (!payload || !Array.isArray(payload.records)) {
+    throw new Error(`Unexpected response structure from data.gov.in resource ${resourceId}: missing records array`);
+  }
+
+  const parsedTotal = Number(payload.total);
+  return {
+    records: payload.records,
+    total: Number.isFinite(parsedTotal) && parsedTotal >= 0 ? parsedTotal : payload.records.length,
+    updated_date: payload.updated_date || payload.date_updated || null,
+  };
+}
+
+export async function fetchAllResourceRecords({
+  resourceId,
+  apiKey = process.env.DATA_GOV_API_KEY,
+  limit = 500,
+  baseUrl = DEFAULT_BASE_URL,
+  timeoutMs = 15000,
+  maxAttempts = 4,
+  baseDelayMs = 250,
+  fetchFn = globalThis.fetch,
+  sleepFn = (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
+  randomFn = Math.random,
+} = {}) {
+  const key = typeof apiKey === 'string' ? apiKey.trim() : '';
+  if (!key) {
+    throw new StatsAuthError('Missing DATA_GOV_API_KEY environment variable');
+  }
+  assertSafeHttpsBaseUrl(baseUrl);
+
+  const records = [];
+  let offset = 0;
+  let total = null;
+  let updatedDate = null;
+
+  for (;;) {
+    let page = null;
+    let lastErr = null;
+
+    for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
+      try {
+        page = await fetchResourcePage({
+          resourceId,
+          apiKey: key,
+          offset,
+          limit,
+          baseUrl,
+          timeoutMs,
+          fetchFn,
+        });
+        break;
+      } catch (err) {
+        if (err instanceof StatsAuthError || /must use https/i.test(String(err?.message))) {
+          throw err;
+        }
+        lastErr = err;
+        const canRetry = err?.retryable !== false && attempt < maxAttempts;
+        if (!canRetry) {
+          throw new Error(sanitizeSecret(err?.message || `Failed after ${attempt} attempts`, key));
+        }
+        const jitter = 1 + Math.max(0, Math.min(0.25, randomFn() * 0.25));
+        const waitMs = Math.max(1, Math.round(baseDelayMs * (2 ** (attempt - 1)) * jitter));
+        await sleepFn(waitMs);
+      }
+    }
+
+    if (!page) {
+      throw new Error(sanitizeSecret(lastErr?.message || `Failed fetching resource ${resourceId}`, key));
+    }
+
+    if (page.updated_date && (!updatedDate || page.updated_date > updatedDate)) {
+      updatedDate = page.updated_date;
+    }
+    if (total === null) {
+      total = page.total;
+    }
+
+    records.push(...page.records);
+    if (page.records.length === 0 || records.length >= total || page.records.length < limit) {
+      break;
+    }
+    offset += page.records.length;
+  }
+
+  return {
+    records,
+    total: total ?? records.length,
+    updated_date: updatedDate,
+  };
+}

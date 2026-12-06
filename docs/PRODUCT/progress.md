@@ -48,6 +48,9 @@
 - 2026-12-03 specify: `owner` plan-review (`e11b2bcb9ef5`) found `none`; `security` plan-review (`e11b2bcb9ef5`) raised 3 major + 2 minor findings; updated `design.md`, `product.md`, and `checks.json` (`d4281363f4b1`). Next: re-review (`security`, `owner`) at `d4281363f4b1`.
 - 2026-12-03 specify: `owner` and `security` re-reviews at `d4281363f4b1` both returned `none found` (`closed`); all 5 prior `e11b2bcb9ef5` findings closed. Next: owner plan approval.
 - 2026-12-03 design: owner approved plan (`"go ahead"` at `d4281363f4b1`); wrote `PICKS.md` keeping existing PPAC circular system for `/statistics` & portal updates; paused at design approval (`owner_needed: true`) per owner request to resume from AGY terminal.
+- 2026-12-06 lock J3-L1, J4-1, J5-1, J6-1, J6-F1, J6-L1, J6/outside-data-api/retry-backoff, J6/outside-data-api/timeout, J6/outside-data-api/credential-refused, J6/outside-data-api/no-secret-leak, base/skeleton, base/secrets, base/dependencies, base/errors-visible, base/config-checked, base/data-restore, base/rollback, http-api/contract, http-api/input-validation, http-api/health, web-ui/mobile, web-ui/screen-states, web-ui/speed-budget, web-ui/slop, web-ui/copy, data-pipeline/rerun-safe, data-pipeline/crash-resume, data-pipeline/upstream-change, data-pipeline/backfill, data-pipeline/freshness-alert, data-pipeline/copy-run: Module B and quality checks written
+- 2026-12-06 foundation: added `react-router` mitigation note (`DOCS/DECISIONS.md`), built Module B ingest (`ingest/stats-*.js`, `ingest/run-stats.js`, `.github/workflows/stats-ingest.yml`), fetched live PPAC `data/stats/` (`2022-04..2026-10`; verified ingest + smoke + leak + retry + workflow checks). Next: inspect OGD consumption duplicate keys (`660 -> 515`), then build Module B Backend & Frontend to clear remaining `foundation` (`base/skeleton`) and `build` checks.
+- 2026-12-06 lock J6-1: Fix alphabetical sort expectation (production.json before products.json) in ingest/run-stats.test.js
 
 ## Problems
 
@@ -65,3 +68,4 @@
 | 2026-12-03 | specify | qa | standard | subagent (`qa-write` re-edit) | not reported | 0.7 |
 | 2026-12-03 | specify | reviewer | standard | subagent (`plan-review` re-review: `owner`) | not reported | 0.6 |
 | 2026-12-03 | specify | reviewer | deep | subagent (`plan-review` re-review: `security`) | not reported | 0.6 |
+| 2026-12-06 | foundation | qa | standard | subagent (`qa-write`, 34 test files + lock) | not reported | 4.0 |

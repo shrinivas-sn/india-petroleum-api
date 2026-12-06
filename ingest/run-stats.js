@@ -1,7 +1,7 @@
 // Entrypoint for PPAC monthly petroleum statistics ingestion.
 // Fetches all 3 resources from data.gov.in, normalizes and validates deterministically,
 // stages outputs in a temp folder, and atomically writes data/stats/*.json only on full success.
-import { mkdirSync, renameSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { fetchAllResourceRecords, PPAC_RESOURCES, sanitizeSecret, StatsAuthError } from './stats-client.js';
@@ -25,8 +25,7 @@ function minMaxPeriod(lists) {
 
 function writeAtomicBundle(outDir, files) {
   mkdirSync(outDir, { recursive: true });
-  const stageDir = join(dirname(outDir), `.stats-stage-${process.pid}-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`);
-  mkdirSync(stageDir, { recursive: true });
+  const stageDir = mkdtempSync(join(dirname(outDir), '.stats-stage-'));
   try {
     for (const [name, obj] of Object.entries(files)) {
       writeFileSync(join(stageDir, name), `${JSON.stringify(obj, null, 2)}\n`, 'utf8');

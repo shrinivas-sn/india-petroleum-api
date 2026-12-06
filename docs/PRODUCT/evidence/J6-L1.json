@@ -1,17 +1,23 @@
 {
   "id": "J6-L1",
   "exit": 0,
-  "at": "2026-12-06T04:40:05.886Z",
-  "ms": 12601,
-  "head": "e7e37aa85b292db0647fbac73eca024ef5fd3d5a",
+  "at": "2026-12-06T04:55:58.941Z",
+  "ms": 3009,
+  "head": "f691cc2ab356114575dca4f105ffac8fa7f540e8",
   "dirty": true,
   "fingerprint": "b2debdfd3508c3913d4baea4982809d066a11512e7ec2f454519fddb47cda14b",
-  "tail": "TAP version 13\n# Subtest: test-mode limit=1 live query against each PPAC resource returns valid records without modifying data/stats/\nok 1 - test-mode limit=1 live query against each PPAC resource returns valid records without modifying data/stats/\n  ---\n  duration_ms: 12313.2356\n  type: 'test'\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 1\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 12432.1042",
+  "tail": "TAP version 13\n# Subtest: test-mode limit=1 live query against each PPAC resource returns valid records without modifying data/stats/\nok 1 - test-mode limit=1 live query against each PPAC resource returns valid records without modifying data/stats/\n  ---\n  duration_ms: 2785.6531\n  type: 'test'\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 1\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 2866.2647",
   "history": [
     {
       "exit": 0,
       "at": "2026-12-06T04:40:05.886Z",
       "head": "e7e37aa85b292db0647fbac73eca024ef5fd3d5a",
+      "fingerprint": "b2debdfd3508c3913d4baea4982809d066a11512e7ec2f454519fddb47cda14b"
+    },
+    {
+      "exit": 0,
+      "at": "2026-12-06T04:55:58.941Z",
+      "head": "f691cc2ab356114575dca4f105ffac8fa7f540e8",
       "fingerprint": "b2debdfd3508c3913d4baea4982809d066a11512e7ec2f454519fddb47cda14b"
     }
   ]

@@ -1,0 +1,18 @@
+{
+  "id": "http-api/contract",
+  "exit": 0,
+  "at": "2026-12-06T04:56:09.864Z",
+  "ms": 854,
+  "head": "f691cc2ab356114575dca4f105ffac8fa7f540e8",
+  "dirty": true,
+  "fingerprint": "0aec7ce1b611bd3017bfbd9986696251698b2132c19ab14f5a20cf87ba696607",
+  "tail": "  ...\n# Subtest: /health is documented and registered\nok 4 - /health is documented and registered\n  ---\n  duration_ms: 0.2333\n  type: 'test'\n  ...\n# Subtest: every error code in the table is raised by the backend\nok 5 - every error code in the table is raised by the backend\n  ---\n  duration_ms: 0.2505\n  type: 'test'\n  ...\n# Subtest: every error code the backend raises is in the table\nok 6 - every error code the backend raises is in the table\n  ---\n  duration_ms: 0.3807\n  type: 'test'\n  ...\n# Subtest: the rate limit is described the same way in the backend, its 429 answer and the docs\nok 7 - the rate limit is described the same way in the backend, its 429 answer and the docs\n  ---\n  duration_ms: 0.6135\n  type: 'test'\n  ...\n# Subtest: the documented limits match the backend\nok 8 - the documented limits match the backend\n  ---\n  duration_ms: 0.1632\n  type: 'test'\n  ...\n1..8\n# tests 8\n# suites 0\n# pass 8\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 625.0175",
+  "history": [
+    {
+      "exit": 0,
+      "at": "2026-12-06T04:56:09.864Z",
+      "head": "f691cc2ab356114575dca4f105ffac8fa7f540e8",
+      "fingerprint": "0aec7ce1b611bd3017bfbd9986696251698b2132c19ab14f5a20cf87ba696607"
+    }
+  ]
+}

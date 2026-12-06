@@ -52,14 +52,15 @@
 - 2026-12-06 foundation: added `react-router` mitigation note (`DOCS/DECISIONS.md`), built Module B ingest (`ingest/stats-*.js`, `ingest/run-stats.js`, `.github/workflows/stats-ingest.yml`), fetched live PPAC `data/stats/` (`2022-04..2026-10`; verified ingest + smoke + leak + retry + workflow checks). Next: inspect OGD consumption duplicate keys (`660 -> 515`), then build Module B Backend & Frontend to clear remaining `foundation` (`base/skeleton`) and `build` checks.
 - 2026-12-06 lock J6-1: Fix alphabetical sort expectation (production.json before products.json) in ingest/run-stats.test.js
 - 2026-12-06 lock J6-1, J6-F1, web-ui/slop, J2-2, J5-1: Fix test bugs in stats-store, slop regex word boundary, and verify-build /statistics route
+- 2026-12-06 build: confirmed PPAC consumption 145 duplicates carry identical values; built Module B backend (stats-dataset, stats-service, StatsStore, app routes), updated frontend (/statistics, Home, Playground, Docs, Status, Navbar, prerender, geo) + README/api.json/vercel.json; `wf check --needed` 36/36 exit 0 (`npm run verify` 227+114+17 + SEO 0/0 pass). Next: refresh checks on clean commit and run `wf next` into verify.
 
 ## Problems
 
 | # | Stage found | What | Impact | Sent to stage | Status |
 |---|---|---|---|---|---|
-| 1 | foundation | `backend/test/stats-store.test.js:229` sets `hugeRemote.fail = null` on `meta.json` before `consumption.json` is fetched, throwing `hugeRemote.fail is not a function` | `J6-1` and `J6-F1` cannot pass for any `StatsStore` fetching `meta.json` first | foundation (qa) | open |
-| 2 | foundation | `frontend/scripts/after-build/slop.test.mjs:29` checks `/Inter\|Space Grotesk\|Plus Jakarta Sans\|Poppins/i` without word boundaries, matching `pointer` / `pointer-events` in `index.css` | `web-ui/slop` false-positives on standard CSS `pointer` rules | foundation (qa) | open |
-| 3 | foundation | `frontend/scripts/after-build/verify-build.test.mjs:13` omits `/statistics` from `ROUTES`, failing `sitemap.xml` count (`10 !== 9`) after Module B adds `/statistics` | `J2-2` and `J5-1` fail whenever `/statistics` is prerendered | foundation (qa) | open |
+| 1 | foundation | `backend/test/stats-store.test.js:229` sets `hugeRemote.fail = null` on `meta.json` before `consumption.json` is fetched, throwing `hugeRemote.fail is not a function` | `J6-1` and `J6-F1` cannot pass for any `StatsStore` fetching `meta.json` first | foundation (qa) | closed (`wf check J6-1 J6-F1` exit 0) |
+| 2 | foundation | `frontend/scripts/after-build/slop.test.mjs:29` checks `/Inter\|Space Grotesk\|Plus Jakarta Sans\|Poppins/i` without word boundaries, matching `pointer` / `pointer-events` in `index.css` | `web-ui/slop` false-positives on standard CSS `pointer` rules | foundation (qa) | closed (`wf check web-ui/slop` exit 0) |
+| 3 | foundation | `frontend/scripts/after-build/verify-build.test.mjs:13` omits `/statistics` from `ROUTES`, failing `sitemap.xml` count (`10 !== 9`) after Module B adds `/statistics` | `J2-2` and `J5-1` fail whenever `/statistics` is prerendered | foundation (qa) | closed (`wf check J2-2 J5-1` exit 0) |
 
 ## Usage
 
@@ -73,3 +74,4 @@
 | 2026-12-03 | specify | reviewer | standard | subagent (`plan-review` re-review: `owner`) | not reported | 0.6 |
 | 2026-12-03 | specify | reviewer | deep | subagent (`plan-review` re-review: `security`) | not reported | 0.6 |
 | 2026-12-06 | foundation | qa | standard | subagent (`qa-write`, 34 test files + lock) | not reported | 4.0 |
+| 2026-12-06 | foundation | qa | standard | subagent (`wf-qa`, 3 test fixes + relock 5 checks) | not reported | 1.0 |

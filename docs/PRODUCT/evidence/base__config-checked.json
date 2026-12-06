@@ -1,0 +1,18 @@
+{
+  "id": "base/config-checked",
+  "exit": 0,
+  "at": "2026-12-06T04:56:07.412Z",
+  "ms": 520,
+  "head": "f691cc2ab356114575dca4f105ffac8fa7f540e8",
+  "dirty": true,
+  "fingerprint": "ce6c02173bd37f2499a2aa3cc2065080a85f060c8cfb4ba6974f361109e32e40",
+  "tail": "TAP version 13\n# Subtest: backend rejects non-HTTPS DATA_BASE_URL naming DATA_BASE_URL\nok 1 - backend rejects non-HTTPS DATA_BASE_URL naming DATA_BASE_URL\n  ---\n  duration_ms: 238.2955\n  type: 'test'\n  ...\n# Subtest: ingest stops immediately with exit code 2 when DATA_GOV_API_KEY is missing and names DATA_GOV_API_KEY\nok 2 - ingest stops immediately with exit code 2 when DATA_GOV_API_KEY is missing and names DATA_GOV_API_KEY\n  ---\n  duration_ms: 57.0104\n  type: 'test'\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 2\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 383.2917",
+  "history": [
+    {
+      "exit": 0,
+      "at": "2026-12-06T04:56:07.412Z",
+      "head": "f691cc2ab356114575dca4f105ffac8fa7f540e8",
+      "fingerprint": "ce6c02173bd37f2499a2aa3cc2065080a85f060c8cfb4ba6974f361109e32e40"
+    }
+  ]
+}

@@ -1,17 +1,23 @@
 {
   "id": "base/rollback",
   "exit": 0,
-  "at": "2026-12-06T04:56:08.891Z",
-  "ms": 636,
-  "head": "f691cc2ab356114575dca4f105ffac8fa7f540e8",
+  "at": "2026-12-06T04:57:39.453Z",
+  "ms": 682,
+  "head": "215b87d042954e3052a6547f03c2bb48181cf681",
   "dirty": true,
   "fingerprint": "103ee63eeea4d36b82f488b4a76f7bea0824ad391929132178b541f1555f168d",
-  "tail": "TAP version 13\n# Subtest: backend serves both fuel and statistics against current data/\nok 1 - backend serves both fuel and statistics against current data/\n  ---\n  duration_ms: 106.0053\n  type: 'test'\n  ...\n# Subtest: backend falls back cleanly to fuel-only data when stats directory is absent (rollback safety)\nok 2 - backend falls back cleanly to fuel-only data when stats directory is absent (rollback safety)\n  ---\n  duration_ms: 59.0158\n  type: 'test'\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 2\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 468.2028",
+  "tail": "TAP version 13\n# Subtest: backend serves both fuel and statistics against current data/\nok 1 - backend serves both fuel and statistics against current data/\n  ---\n  duration_ms: 105.9839\n  type: 'test'\n  ...\n# Subtest: backend falls back cleanly to fuel-only data when stats directory is absent (rollback safety)\nok 2 - backend falls back cleanly to fuel-only data when stats directory is absent (rollback safety)\n  ---\n  duration_ms: 54.356\n  type: 'test'\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 2\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 514.89",
   "history": [
     {
       "exit": 0,
       "at": "2026-12-06T04:56:08.891Z",
       "head": "f691cc2ab356114575dca4f105ffac8fa7f540e8",
+      "fingerprint": "103ee63eeea4d36b82f488b4a76f7bea0824ad391929132178b541f1555f168d"
+    },
+    {
+      "exit": 0,
+      "at": "2026-12-06T04:57:39.453Z",
+      "head": "215b87d042954e3052a6547f03c2bb48181cf681",
       "fingerprint": "103ee63eeea4d36b82f488b4a76f7bea0824ad391929132178b541f1555f168d"
     }
   ]

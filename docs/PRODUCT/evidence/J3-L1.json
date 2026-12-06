@@ -1,17 +1,23 @@
 {
   "id": "J3-L1",
   "exit": 0,
-  "at": "2026-12-06T04:55:46.170Z",
-  "ms": 338,
-  "head": "f691cc2ab356114575dca4f105ffac8fa7f540e8",
+  "at": "2026-12-06T04:57:13.073Z",
+  "ms": 418,
+  "head": "215b87d042954e3052a6547f03c2bb48181cf681",
   "dirty": true,
   "fingerprint": "3f8e2ec5a3ba7d587e5ed21de507fa403683b345ddcf5dfce1bd74b12e3f1344",
-  "tail": "  ...\n# Subtest: discoverLatest retries a page after a network error and then finds the link\nok 16 - discoverLatest retries a page after a network error and then finds the link\n  ---\n  duration_ms: 1.5048\n  type: 'test'\n  ...\n# Subtest: discoverLatest treats a 503 and a 429 as retryable, with the configured waits\nok 17 - discoverLatest treats a 503 and a 429 as retryable, with the configured waits\n  ---\n  duration_ms: 0.3896\n  type: 'test'\n  ...\n# Subtest: discoverLatest gives up on a page after three attempts and moves to the fallback page\nok 18 - discoverLatest gives up on a page after three attempts and moves to the fallback page\n  ---\n  duration_ms: 0.3667\n  type: 'test'\n  ...\n# Subtest: discoverLatest does not retry a page that answered 404 or answered without a link\nok 19 - discoverLatest does not retry a page that answered 404 or answered without a link\n  ---\n  duration_ms: 0.2386\n  type: 'test'\n  ...\n# Subtest: discoverLatest does not retry a TLS failure\nok 20 - discoverLatest does not retry a TLS failure\n  ---\n  duration_ms: 0.1808\n  type: 'test'\n  ...\n1..20\n# tests 20\n# suites 0\n# pass 20\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 192.3722",
+  "tail": "  ...\n# Subtest: discoverLatest retries a page after a network error and then finds the link\nok 16 - discoverLatest retries a page after a network error and then finds the link\n  ---\n  duration_ms: 1.4315\n  type: 'test'\n  ...\n# Subtest: discoverLatest treats a 503 and a 429 as retryable, with the configured waits\nok 17 - discoverLatest treats a 503 and a 429 as retryable, with the configured waits\n  ---\n  duration_ms: 0.4467\n  type: 'test'\n  ...\n# Subtest: discoverLatest gives up on a page after three attempts and moves to the fallback page\nok 18 - discoverLatest gives up on a page after three attempts and moves to the fallback page\n  ---\n  duration_ms: 0.3081\n  type: 'test'\n  ...\n# Subtest: discoverLatest does not retry a page that answered 404 or answered without a link\nok 19 - discoverLatest does not retry a page that answered 404 or answered without a link\n  ---\n  duration_ms: 0.2552\n  type: 'test'\n  ...\n# Subtest: discoverLatest does not retry a TLS failure\nok 20 - discoverLatest does not retry a TLS failure\n  ---\n  duration_ms: 0.2544\n  type: 'test'\n  ...\n1..20\n# tests 20\n# suites 0\n# pass 20\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 229.6441",
   "history": [
     {
       "exit": 0,
       "at": "2026-12-06T04:55:46.170Z",
       "head": "f691cc2ab356114575dca4f105ffac8fa7f540e8",
+      "fingerprint": "3f8e2ec5a3ba7d587e5ed21de507fa403683b345ddcf5dfce1bd74b12e3f1344"
+    },
+    {
+      "exit": 0,
+      "at": "2026-12-06T04:57:13.073Z",
+      "head": "215b87d042954e3052a6547f03c2bb48181cf681",
       "fingerprint": "3f8e2ec5a3ba7d587e5ed21de507fa403683b345ddcf5dfce1bd74b12e3f1344"
     }
   ]

@@ -1,17 +1,23 @@
 {
   "id": "data-pipeline/freshness-alert",
   "exit": 0,
-  "at": "2026-12-06T04:56:16.552Z",
-  "ms": 694,
-  "head": "f691cc2ab356114575dca4f105ffac8fa7f540e8",
+  "at": "2026-12-06T04:57:47.630Z",
+  "ms": 780,
+  "head": "215b87d042954e3052a6547f03c2bb48181cf681",
   "dirty": true,
   "fingerprint": "17286d7e779c218e70ad8debf27698085f9d7d9acb5dc9f937e4e4c9e8738753",
-  "tail": "TAP version 13\n# Subtest: isStatsStale flags data older than 45 days and CLI exits non-zero when stale\nok 1 - isStatsStale flags data older than 45 days and CLI exits non-zero when stale\n  ---\n  duration_ms: 127.7118\n  type: 'test'\n  ...\n# Subtest: /v1/meta surfaces statistics staleness and /status renders stale notice when stats exceed 45 days\nok 2 - /v1/meta surfaces statistics staleness and /status renders stale notice when stats exceed 45 days\n  ---\n  duration_ms: 64.7463\n  type: 'test'\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 2\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 545.8651",
+  "tail": "TAP version 13\n# Subtest: isStatsStale flags data older than 45 days and CLI exits non-zero when stale\nok 1 - isStatsStale flags data older than 45 days and CLI exits non-zero when stale\n  ---\n  duration_ms: 148.6504\n  type: 'test'\n  ...\n# Subtest: /v1/meta surfaces statistics staleness and /status renders stale notice when stats exceed 45 days\nok 2 - /v1/meta surfaces statistics staleness and /status renders stale notice when stats exceed 45 days\n  ---\n  duration_ms: 73.8179\n  type: 'test'\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 2\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 588.1258",
   "history": [
     {
       "exit": 0,
       "at": "2026-12-06T04:56:16.552Z",
       "head": "f691cc2ab356114575dca4f105ffac8fa7f540e8",
+      "fingerprint": "17286d7e779c218e70ad8debf27698085f9d7d9acb5dc9f937e4e4c9e8738753"
+    },
+    {
+      "exit": 0,
+      "at": "2026-12-06T04:57:47.630Z",
+      "head": "215b87d042954e3052a6547f03c2bb48181cf681",
       "fingerprint": "17286d7e779c218e70ad8debf27698085f9d7d9acb5dc9f937e4e4c9e8738753"
     }
   ]

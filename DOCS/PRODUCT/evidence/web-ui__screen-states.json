@@ -1,12 +1,12 @@
 {
   "id": "web-ui/screen-states",
   "exit": 0,
-  "at": "2026-12-06T05:00:15.899Z",
-  "ms": 732,
-  "head": "62c207a7a085b5db3c95ed538b05b94e60280741",
+  "at": "2026-12-06T05:14:01.737Z",
+  "ms": 725,
+  "head": "9dcfe3afa22e0e3827ccc62b2ad5d3af3fd190fd",
   "dirty": false,
-  "fingerprint": "0b7856487468093721571cc2b0072dbc7dfac927014e8c69c88990f0c339ceae",
-  "tail": "TAP version 13\n# Subtest: dist/statistics/index.html is prerendered with snapshot statistics, PPAC attribution, units, and escaped script tags\nok 1 - dist/statistics/index.html is prerendered with snapshot statistics, PPAC attribution, units, and escaped script tags\n  ---\n  duration_ms: 2.564\n  type: 'test'\n  ...\n# Subtest: home, docs, playground, status, llms.txt, and openapi.json include Module B statistics routes and dual-feed status\nok 2 - home, docs, playground, status, llms.txt, and openapi.json include Module B statistics routes and dual-feed status\n  ---\n  duration_ms: 5.0028\n  type: 'test'\n  ...\n# Subtest: vercel.json has explicit /statistics rewrite, no wildcard page rewrite, data/stats/** includeFiles, and Cache-Control headers\nok 3 - vercel.json has explicit /statistics rewrite, no wildcard page rewrite, data/stats/** includeFiles, and Cache-Control headers\n  ---\n  duration_ms: 0.5992\n  type: 'test'\n  ...\n# Subtest: backend serves prerendered /statistics HTML, existing routes, 404 for unknown routes, and JSON for /v1/stats/latest\nok 4 - backend serves prerendered /statistics HTML, existing routes, 404 for unknown routes, and JSON for /v1/stats/latest\n  ---\n  duration_ms: 199.5475\n  type: 'test'\n  ...\n# Subtest: populated, loading, empty-filter, and offline API-error states preserve snapshot figures and tell the visitor what is happening\nok 5 - populated, loading, empty-filter, and offline API-error states preserve snapshot figures and tell the visitor what is happening\n  ---\n  duration_ms: 1.7576\n  type: 'test'\n  ...\n1..5\n# tests 5\n# suites 0\n# pass 5\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 563.2471",
+  "fingerprint": "4d8d4d5b35cda2659cffceaf9bec7749da6388c09a7878325a761ff34551d4ac",
+  "tail": "  ...\n# Subtest: home, docs, playground, status, llms.txt, and openapi.json include Module B statistics routes and dual-feed status\nok 2 - home, docs, playground, status, llms.txt, and openapi.json include Module B statistics routes and dual-feed status\n  ---\n  duration_ms: 4.5283\n  type: 'test'\n  ...\n# Subtest: vercel.json has explicit /statistics rewrite, no wildcard page rewrite, data/stats/** includeFiles, and Cache-Control headers\nok 3 - vercel.json has explicit /statistics rewrite, no wildcard page rewrite, data/stats/** includeFiles, and Cache-Control headers\n  ---\n  duration_ms: 0.5821\n  type: 'test'\n  ...\n# Subtest: backend serves prerendered /statistics HTML, existing routes, 404 for unknown routes, and JSON for /v1/stats/latest\nok 4 - backend serves prerendered /statistics HTML, existing routes, 404 for unknown routes, and JSON for /v1/stats/latest\n  ---\n  duration_ms: 225.8781\n  type: 'test'\n  ...\n# Subtest: StatisticsPage avoids tone=\"ok\" (--petrol) for Final status and uses .chart-controls / .segmented\nok 5 - StatisticsPage avoids tone=\"ok\" (--petrol) for Final status and uses .chart-controls / .segmented\n  ---\n  duration_ms: 1.7262\n  type: 'test'\n  ...\n# Subtest: populated, loading, empty-filter, and offline API-error states preserve snapshot figures and tell the visitor what is happening\nok 6 - populated, loading, empty-filter, and offline API-error states preserve snapshot figures and tell the visitor what is happening\n  ---\n  duration_ms: 1.9063\n  type: 'test'\n  ...\n1..6\n# tests 6\n# suites 0\n# pass 6\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 563.5332",
   "history": [
     {
       "exit": 0,
@@ -25,6 +25,12 @@
       "at": "2026-12-06T05:00:15.899Z",
       "head": "62c207a7a085b5db3c95ed538b05b94e60280741",
       "fingerprint": "0b7856487468093721571cc2b0072dbc7dfac927014e8c69c88990f0c339ceae"
+    },
+    {
+      "exit": 0,
+      "at": "2026-12-06T05:14:01.737Z",
+      "head": "9dcfe3afa22e0e3827ccc62b2ad5d3af3fd190fd",
+      "fingerprint": "4d8d4d5b35cda2659cffceaf9bec7749da6388c09a7878325a761ff34551d4ac"
     }
   ]
 }

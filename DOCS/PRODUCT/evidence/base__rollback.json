@@ -1,12 +1,12 @@
 {
   "id": "base/rollback",
   "exit": 0,
-  "at": "2026-12-06T05:00:11.762Z",
-  "ms": 665,
-  "head": "62c207a7a085b5db3c95ed538b05b94e60280741",
+  "at": "2026-12-06T05:13:57.946Z",
+  "ms": 549,
+  "head": "9dcfe3afa22e0e3827ccc62b2ad5d3af3fd190fd",
   "dirty": false,
   "fingerprint": "103ee63eeea4d36b82f488b4a76f7bea0824ad391929132178b541f1555f168d",
-  "tail": "TAP version 13\n# Subtest: backend serves both fuel and statistics against current data/\nok 1 - backend serves both fuel and statistics against current data/\n  ---\n  duration_ms: 83.7988\n  type: 'test'\n  ...\n# Subtest: backend falls back cleanly to fuel-only data when stats directory is absent (rollback safety)\nok 2 - backend falls back cleanly to fuel-only data when stats directory is absent (rollback safety)\n  ---\n  duration_ms: 50.1083\n  type: 'test'\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 2\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 500.1308",
+  "tail": "TAP version 13\n# Subtest: backend serves both fuel and statistics against current data/\nok 1 - backend serves both fuel and statistics against current data/\n  ---\n  duration_ms: 64.6239\n  type: 'test'\n  ...\n# Subtest: backend falls back cleanly to fuel-only data when stats directory is absent (rollback safety)\nok 2 - backend falls back cleanly to fuel-only data when stats directory is absent (rollback safety)\n  ---\n  duration_ms: 48.3922\n  type: 'test'\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 2\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 392.8939",
   "history": [
     {
       "exit": 0,
@@ -24,6 +24,12 @@
       "exit": 0,
       "at": "2026-12-06T05:00:11.762Z",
       "head": "62c207a7a085b5db3c95ed538b05b94e60280741",
+      "fingerprint": "103ee63eeea4d36b82f488b4a76f7bea0824ad391929132178b541f1555f168d"
+    },
+    {
+      "exit": 0,
+      "at": "2026-12-06T05:13:57.946Z",
+      "head": "9dcfe3afa22e0e3827ccc62b2ad5d3af3fd190fd",
       "fingerprint": "103ee63eeea4d36b82f488b4a76f7bea0824ad391929132178b541f1555f168d"
     }
   ]

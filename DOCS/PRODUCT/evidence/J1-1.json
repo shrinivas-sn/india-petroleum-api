@@ -1,12 +1,12 @@
 {
   "id": "J1-1",
   "exit": 0,
-  "at": "2026-12-06T04:55:29.937Z",
-  "ms": 6991,
-  "head": "f691cc2ab356114575dca4f105ffac8fa7f540e8",
+  "at": "2026-12-06T05:13:29.958Z",
+  "ms": 6796,
+  "head": "9dcfe3afa22e0e3827ccc62b2ad5d3af3fd190fd",
   "dirty": false,
   "fingerprint": "2e21e37d211561dc68e0d87a318e812523bc4d8b194c55a99b7fada45f1f28ac",
-  "tail": "  ...\n# Subtest: refuses redirect, timeout, 8MB cap, and partial 5-file mismatch without mutating in-memory data\nok 88 - refuses redirect, timeout, 8MB cap, and partial 5-file mismatch without mutating in-memory data\n  ---\n  duration_ms: 142.7368\n  type: 'test'\n  ...\n# Subtest: refresh_error in /v1/meta is sanitized: <= 300 chars, no paths, URLs, stack traces, or raw bodies\nok 89 - refresh_error in /v1/meta is sanitized: <= 300 chars, no paths, URLs, stack traces, or raw bodies\n  ---\n  duration_ms: 130.5892\n  type: 'test'\n  ...\n# Subtest: Express 5 repeated array and object query params return 400 or 404 JSON envelopes, never 500\nok 90 - Express 5 repeated array and object query params return 400 or 404 JSON envelopes, never 500\n  ---\n  duration_ms: 197.8176\n  type: 'test'\n  ...\n# Subtest: unknown product, trade, series and invalid year, month, period ranges return clean 400/404 envelopes\nok 91 - unknown product, trade, series and invalid year, month, period ranges return clean 400/404 envelopes\n  ---\n  duration_ms: 128.8522\n  type: 'test'\n  ...\n# Subtest: oversized query string returns 4xx JSON error and dataset remains unmodified\nok 92 - oversized query string returns 4xx JSON error and dataset remains unmodified\n  ---\n  duration_ms: 33.1207\n  type: 'test'\n  ...\n1..92\n# tests 92\n# suites 0\n# pass 92\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 6267.0997",
+  "tail": "  ...\n# Subtest: refuses redirect, timeout, 8MB cap, and partial 5-file mismatch without mutating in-memory data\nok 88 - refuses redirect, timeout, 8MB cap, and partial 5-file mismatch without mutating in-memory data\n  ---\n  duration_ms: 88.0746\n  type: 'test'\n  ...\n# Subtest: refresh_error in /v1/meta is sanitized: <= 300 chars, no paths, URLs, stack traces, or raw bodies\nok 89 - refresh_error in /v1/meta is sanitized: <= 300 chars, no paths, URLs, stack traces, or raw bodies\n  ---\n  duration_ms: 66.2202\n  type: 'test'\n  ...\n# Subtest: Express 5 repeated array and object query params return 400 or 404 JSON envelopes, never 500\nok 90 - Express 5 repeated array and object query params return 400 or 404 JSON envelopes, never 500\n  ---\n  duration_ms: 141.7278\n  type: 'test'\n  ...\n# Subtest: unknown product, trade, series and invalid year, month, period ranges return clean 400/404 envelopes\nok 91 - unknown product, trade, series and invalid year, month, period ranges return clean 400/404 envelopes\n  ---\n  duration_ms: 141.6915\n  type: 'test'\n  ...\n# Subtest: oversized query string returns 4xx JSON error and dataset remains unmodified\nok 92 - oversized query string returns 4xx JSON error and dataset remains unmodified\n  ---\n  duration_ms: 17.0015\n  type: 'test'\n  ...\n1..92\n# tests 92\n# suites 0\n# pass 92\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 5781.1151",
   "history": [
     {
       "exit": 0,
@@ -18,6 +18,12 @@
       "exit": 0,
       "at": "2026-12-06T04:55:29.937Z",
       "head": "f691cc2ab356114575dca4f105ffac8fa7f540e8",
+      "fingerprint": "2e21e37d211561dc68e0d87a318e812523bc4d8b194c55a99b7fada45f1f28ac"
+    },
+    {
+      "exit": 0,
+      "at": "2026-12-06T05:13:29.958Z",
+      "head": "9dcfe3afa22e0e3827ccc62b2ad5d3af3fd190fd",
       "fingerprint": "2e21e37d211561dc68e0d87a318e812523bc4d8b194c55a99b7fada45f1f28ac"
     }
   ]

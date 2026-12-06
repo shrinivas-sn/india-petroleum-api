@@ -1,12 +1,12 @@
 {
   "id": "http-api/health",
   "exit": 0,
-  "at": "2026-12-06T05:00:14.423Z",
-  "ms": 577,
-  "head": "62c207a7a085b5db3c95ed538b05b94e60280741",
+  "at": "2026-12-06T05:14:00.272Z",
+  "ms": 486,
+  "head": "9dcfe3afa22e0e3827ccc62b2ad5d3af3fd190fd",
   "dirty": false,
   "fingerprint": "051194cd267731c853ac805bbab91473a1dde5a62e76d94cffd6508ba15d73f3",
-  "tail": "TAP version 13\n# Subtest: GET /health responds within 1s with 200 and reports fuel and petroleum statistics coverage\nok 1 - GET /health responds within 1s with 200 and reports fuel and petroleum statistics coverage\n  ---\n  duration_ms: 73.6316\n  type: 'test'\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 1\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 414.9178",
+  "tail": "TAP version 13\n# Subtest: GET /health responds within 1s with 200 and reports fuel and petroleum statistics coverage\nok 1 - GET /health responds within 1s with 200 and reports fuel and petroleum statistics coverage\n  ---\n  duration_ms: 54.4937\n  type: 'test'\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 1\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 342.8468",
   "history": [
     {
       "exit": 0,
@@ -24,6 +24,12 @@
       "exit": 0,
       "at": "2026-12-06T05:00:14.423Z",
       "head": "62c207a7a085b5db3c95ed538b05b94e60280741",
+      "fingerprint": "051194cd267731c853ac805bbab91473a1dde5a62e76d94cffd6508ba15d73f3"
+    },
+    {
+      "exit": 0,
+      "at": "2026-12-06T05:14:00.272Z",
+      "head": "9dcfe3afa22e0e3827ccc62b2ad5d3af3fd190fd",
       "fingerprint": "051194cd267731c853ac805bbab91473a1dde5a62e76d94cffd6508ba15d73f3"
     }
   ]

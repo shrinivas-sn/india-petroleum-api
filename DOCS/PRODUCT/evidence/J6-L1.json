@@ -1,12 +1,12 @@
 {
   "id": "J6-L1",
   "exit": 0,
-  "at": "2026-12-06T04:59:59.759Z",
-  "ms": 10474,
-  "head": "62c207a7a085b5db3c95ed538b05b94e60280741",
+  "at": "2026-12-06T05:13:54.634Z",
+  "ms": 2657,
+  "head": "9dcfe3afa22e0e3827ccc62b2ad5d3af3fd190fd",
   "dirty": false,
-  "fingerprint": "b2debdfd3508c3913d4baea4982809d066a11512e7ec2f454519fddb47cda14b",
-  "tail": "TAP version 13\n# Subtest: test-mode limit=1 live query against each PPAC resource returns valid records without modifying data/stats/\nok 1 - test-mode limit=1 live query against each PPAC resource returns valid records without modifying data/stats/\n  ---\n  duration_ms: 10201.8553\n  type: 'test'\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 1\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 10301.183",
+  "fingerprint": "ddb0a3e02ec2147034c3afaaf22dbcd682d658a6ec20c9245c138dc2b07c7f78",
+  "tail": "TAP version 13\n# Subtest: test-mode limit=1 live query against each PPAC resource returns valid records without modifying data/stats/\nok 1 - test-mode limit=1 live query against each PPAC resource returns valid records without modifying data/stats/\n  ---\n  duration_ms: 2420.4151\n  type: 'test'\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 1\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 2508.0971",
   "history": [
     {
       "exit": 0,
@@ -31,6 +31,12 @@
       "at": "2026-12-06T04:59:59.759Z",
       "head": "62c207a7a085b5db3c95ed538b05b94e60280741",
       "fingerprint": "b2debdfd3508c3913d4baea4982809d066a11512e7ec2f454519fddb47cda14b"
+    },
+    {
+      "exit": 0,
+      "at": "2026-12-06T05:13:54.634Z",
+      "head": "9dcfe3afa22e0e3827ccc62b2ad5d3af3fd190fd",
+      "fingerprint": "ddb0a3e02ec2147034c3afaaf22dbcd682d658a6ec20c9245c138dc2b07c7f78"
     }
   ]
 }

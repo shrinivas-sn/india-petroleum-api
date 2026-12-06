@@ -1,12 +1,12 @@
 {
   "id": "base/data-restore",
   "exit": 0,
-  "at": "2026-12-06T05:00:10.973Z",
-  "ms": 714,
-  "head": "62c207a7a085b5db3c95ed538b05b94e60280741",
+  "at": "2026-12-06T05:13:57.290Z",
+  "ms": 611,
+  "head": "9dcfe3afa22e0e3827ccc62b2ad5d3af3fd190fd",
   "dirty": false,
   "fingerprint": "2469c8b198512c51cce5158e064031943abf0a3a3849c5f2d99433a0a7b338ba",
-  "tail": "TAP version 13\n# Subtest: copying data/fuel and data/stats into an empty store yields identical API responses\nok 1 - copying data/fuel and data/stats into an empty store yields identical API responses\n  ---\n  duration_ms: 210.8958\n  type: 'test'\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 1\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 548.9198",
+  "tail": "TAP version 13\n# Subtest: copying data/fuel and data/stats into an empty store yields identical API responses\nok 1 - copying data/fuel and data/stats into an empty store yields identical API responses\n  ---\n  duration_ms: 191.3106\n  type: 'test'\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 1\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 465.9192",
   "history": [
     {
       "exit": 0,
@@ -24,6 +24,12 @@
       "exit": 0,
       "at": "2026-12-06T05:00:10.973Z",
       "head": "62c207a7a085b5db3c95ed538b05b94e60280741",
+      "fingerprint": "2469c8b198512c51cce5158e064031943abf0a3a3849c5f2d99433a0a7b338ba"
+    },
+    {
+      "exit": 0,
+      "at": "2026-12-06T05:13:57.290Z",
+      "head": "9dcfe3afa22e0e3827ccc62b2ad5d3af3fd190fd",
       "fingerprint": "2469c8b198512c51cce5158e064031943abf0a3a3849c5f2d99433a0a7b338ba"
     }
   ]

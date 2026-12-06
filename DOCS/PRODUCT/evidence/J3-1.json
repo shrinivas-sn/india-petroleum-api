@@ -1,12 +1,12 @@
 {
   "id": "J3-1",
   "exit": 0,
-  "at": "2026-12-06T05:01:28.645Z",
-  "ms": 2611,
-  "head": "e731fb646806539f978f18579dec2cf0f00a8513",
+  "at": "2026-12-06T05:13:37.282Z",
+  "ms": 1734,
+  "head": "9dcfe3afa22e0e3827ccc62b2ad5d3af3fd190fd",
   "dirty": false,
-  "fingerprint": "1684c9d2ca7819a49469061f14191dab1e02c0887aa48f9f99d2286cf2961fd2",
-  "tail": "  ...\n# Subtest: fuel-ingest runs on a schedule several times a day and can still be started by hand\nok 131 - fuel-ingest runs on a schedule several times a day and can still be started by hand\n  ---\n  duration_ms: 1.2639\n  type: 'test'\n  ...\n# Subtest: fuel-ingest never overlaps itself\nok 132 - fuel-ingest never overlaps itself\n  ---\n  duration_ms: 1.4212\n  type: 'test'\n  ...\n# Subtest: fetch-proof has no schedule, so two jobs do not both ask PPAC for the same file\nok 133 - fetch-proof has no schedule, so two jobs do not both ask PPAC for the same file\n  ---\n  duration_ms: 1.9036\n  type: 'test'\n  ...\n# Subtest: the commit step retries pull and push, so a concurrent push does not lose a day\nok 134 - the commit step retries pull and push, so a concurrent push does not lose a day\n  ---\n  duration_ms: 0.5928\n  type: 'test'\n  ...\n# Subtest: a failed or stale run opens one rolling issue and a good run closes it\nok 135 - a failed or stale run opens one rolling issue and a good run closes it\n  ---\n  duration_ms: 0.3899\n  type: 'test'\n  ...\n1..135\n# tests 135\n# suites 0\n# pass 135\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 2437.1855",
+  "fingerprint": "e5b0580915af5e3b2fd1fdaaa63b4143d7cc8d534e4d1df654f4b2722e8ab837",
+  "tail": "  ...\n# Subtest: fuel-ingest never overlaps itself\nok 131 - fuel-ingest never overlaps itself\n  ---\n  duration_ms: 2.3064\n  type: 'test'\n  ...\n# Subtest: fetch-proof has no schedule, so two jobs do not both ask PPAC for the same file\nok 132 - fetch-proof has no schedule, so two jobs do not both ask PPAC for the same file\n  ---\n  duration_ms: 1.2601\n  type: 'test'\n  ...\n# Subtest: the commit step retries pull and push, so a concurrent push does not lose a day\nok 133 - the commit step retries pull and push, so a concurrent push does not lose a day\n  ---\n  duration_ms: 0.6891\n  type: 'test'\n  ...\n# Subtest: a failed or stale run opens one rolling issue and a good run closes it\nok 134 - a failed or stale run opens one rolling issue and a good run closes it\n  ---\n  duration_ms: 0.5026\n  type: 'test'\n  ...\n# Subtest: npm test (ingest/**/*.test.js) does not include stats-live-smoke.test.js\nok 135 - npm test (ingest/**/*.test.js) does not include stats-live-smoke.test.js\n  ---\n  duration_ms: 9.0068\n  type: 'test'\n  ...\n1..135\n# tests 135\n# suites 0\n# pass 135\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 1562.5085",
   "history": [
     {
       "exit": 0,
@@ -37,6 +37,12 @@
       "at": "2026-12-06T05:01:28.645Z",
       "head": "e731fb646806539f978f18579dec2cf0f00a8513",
       "fingerprint": "1684c9d2ca7819a49469061f14191dab1e02c0887aa48f9f99d2286cf2961fd2"
+    },
+    {
+      "exit": 0,
+      "at": "2026-12-06T05:13:37.282Z",
+      "head": "9dcfe3afa22e0e3827ccc62b2ad5d3af3fd190fd",
+      "fingerprint": "e5b0580915af5e3b2fd1fdaaa63b4143d7cc8d534e4d1df654f4b2722e8ab837"
     }
   ]
 }

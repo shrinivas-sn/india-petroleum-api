@@ -1,12 +1,12 @@
 {
   "id": "J6-F1",
   "exit": 0,
-  "at": "2026-12-06T05:01:35.940Z",
-  "ms": 586,
-  "head": "e731fb646806539f978f18579dec2cf0f00a8513",
+  "at": "2026-12-06T05:13:51.856Z",
+  "ms": 614,
+  "head": "9dcfe3afa22e0e3827ccc62b2ad5d3af3fd190fd",
   "dirty": false,
   "fingerprint": "065b011be4742c7d922f99461f1163c80e8f13fbed028c670702243f197e4c6d",
-  "tail": "  ...\n# Subtest: fetchResourcePage requires https, sets redirect error, and passes AbortSignal\nok 5 - fetchResourcePage requires https, sets redirect error, and passes AbortSignal\n  ---\n  duration_ms: 1.8584\n  type: 'test'\n  ...\n# Subtest: fetchAllResourceRecords paginates offsets until total records are collected\nok 6 - fetchAllResourceRecords paginates offsets until total records are collected\n  ---\n  duration_ms: 1.4458\n  type: 'test'\n  ...\n# Subtest: fetchResourcePage refuses missing key or 401/403 without retrying or leaking key\nok 7 - fetchResourcePage refuses missing key or 401/403 without retrying or leaking key\n  ---\n  duration_ms: 0.7811\n  type: 'test'\n  ...\n# Subtest: valid normalized output passes completeness and schema validation\nok 8 - valid normalized output passes completeness and schema validation\n  ---\n  duration_ms: 1.5336\n  type: 'test'\n  ...\n# Subtest: upstream renamed columns, missing fields, or non-numeric quantities fail closed with clear diagnostic\nok 9 - upstream renamed columns, missing fields, or non-numeric quantities fail closed with clear diagnostic\n  ---\n  duration_ms: 0.8524\n  type: 'test'\n  ...\n1..9\n# tests 9\n# suites 0\n# pass 9\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 442.703",
+  "tail": "  ...\n# Subtest: fetchResourcePage requires https, sets redirect error, and passes AbortSignal\nok 5 - fetchResourcePage requires https, sets redirect error, and passes AbortSignal\n  ---\n  duration_ms: 2.0565\n  type: 'test'\n  ...\n# Subtest: fetchAllResourceRecords paginates offsets until total records are collected\nok 6 - fetchAllResourceRecords paginates offsets until total records are collected\n  ---\n  duration_ms: 1.6059\n  type: 'test'\n  ...\n# Subtest: fetchResourcePage refuses missing key or 401/403 without retrying or leaking key\nok 7 - fetchResourcePage refuses missing key or 401/403 without retrying or leaking key\n  ---\n  duration_ms: 0.9574\n  type: 'test'\n  ...\n# Subtest: valid normalized output passes completeness and schema validation\nok 8 - valid normalized output passes completeness and schema validation\n  ---\n  duration_ms: 2.0554\n  type: 'test'\n  ...\n# Subtest: upstream renamed columns, missing fields, or non-numeric quantities fail closed with clear diagnostic\nok 9 - upstream renamed columns, missing fields, or non-numeric quantities fail closed with clear diagnostic\n  ---\n  duration_ms: 1.2681\n  type: 'test'\n  ...\n1..9\n# tests 9\n# suites 0\n# pass 9\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 469.2123",
   "history": [
     {
       "exit": 1,
@@ -36,6 +36,12 @@
       "exit": 0,
       "at": "2026-12-06T05:01:35.940Z",
       "head": "e731fb646806539f978f18579dec2cf0f00a8513",
+      "fingerprint": "065b011be4742c7d922f99461f1163c80e8f13fbed028c670702243f197e4c6d"
+    },
+    {
+      "exit": 0,
+      "at": "2026-12-06T05:13:51.856Z",
+      "head": "9dcfe3afa22e0e3827ccc62b2ad5d3af3fd190fd",
       "fingerprint": "065b011be4742c7d922f99461f1163c80e8f13fbed028c670702243f197e4c6d"
     }
   ]

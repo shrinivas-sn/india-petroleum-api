@@ -1,12 +1,12 @@
 {
   "id": "http-api/input-validation",
   "exit": 0,
-  "at": "2026-12-06T05:00:13.723Z",
-  "ms": 813,
-  "head": "62c207a7a085b5db3c95ed538b05b94e60280741",
+  "at": "2026-12-06T05:13:59.678Z",
+  "ms": 707,
+  "head": "9dcfe3afa22e0e3827ccc62b2ad5d3af3fd190fd",
   "dirty": false,
   "fingerprint": "ad699859be3032515bec5993ee51e5a4bf6d86761a1393c8db53c22fec57e40e",
-  "tail": "TAP version 13\n# Subtest: Express 5 repeated array and object query params return 400 or 404 JSON envelopes, never 500\nok 1 - Express 5 repeated array and object query params return 400 or 404 JSON envelopes, never 500\n  ---\n  duration_ms: 99.2961\n  type: 'test'\n  ...\n# Subtest: unknown product, trade, series and invalid year, month, period ranges return clean 400/404 envelopes\nok 2 - unknown product, trade, series and invalid year, month, period ranges return clean 400/404 envelopes\n  ---\n  duration_ms: 149.1858\n  type: 'test'\n  ...\n# Subtest: oversized query string returns 4xx JSON error and dataset remains unmodified\nok 3 - oversized query string returns 4xx JSON error and dataset remains unmodified\n  ---\n  duration_ms: 33.1884\n  type: 'test'\n  ...\n1..3\n# tests 3\n# suites 0\n# pass 3\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 647.3864",
+  "tail": "TAP version 13\n# Subtest: Express 5 repeated array and object query params return 400 or 404 JSON envelopes, never 500\nok 1 - Express 5 repeated array and object query params return 400 or 404 JSON envelopes, never 500\n  ---\n  duration_ms: 112.1426\n  type: 'test'\n  ...\n# Subtest: unknown product, trade, series and invalid year, month, period ranges return clean 400/404 envelopes\nok 2 - unknown product, trade, series and invalid year, month, period ranges return clean 400/404 envelopes\n  ---\n  duration_ms: 108.8711\n  type: 'test'\n  ...\n# Subtest: oversized query string returns 4xx JSON error and dataset remains unmodified\nok 3 - oversized query string returns 4xx JSON error and dataset remains unmodified\n  ---\n  duration_ms: 33.2145\n  type: 'test'\n  ...\n1..3\n# tests 3\n# suites 0\n# pass 3\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 561.6227",
   "history": [
     {
       "exit": 0,
@@ -24,6 +24,12 @@
       "exit": 0,
       "at": "2026-12-06T05:00:13.723Z",
       "head": "62c207a7a085b5db3c95ed538b05b94e60280741",
+      "fingerprint": "ad699859be3032515bec5993ee51e5a4bf6d86761a1393c8db53c22fec57e40e"
+    },
+    {
+      "exit": 0,
+      "at": "2026-12-06T05:13:59.678Z",
+      "head": "9dcfe3afa22e0e3827ccc62b2ad5d3af3fd190fd",
       "fingerprint": "ad699859be3032515bec5993ee51e5a4bf6d86761a1393c8db53c22fec57e40e"
     }
   ]

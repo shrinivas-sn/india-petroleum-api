@@ -42,6 +42,192 @@
       "at": "2026-12-03T16:42:06.485Z",
       "reason": "Survey step 11: lock existing tests mapped to observed journeys J1, J2, J3",
       "count": 1
+    },
+    "J3-L1": {
+      "sha256": "3f8e2ec5a3ba7d587e5ed21de507fa403683b345ddcf5dfce1bd74b12e3f1344",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "J4-1": {
+      "sha256": "f80dca29c6ab2dc505385128e81f7d6a26760d1192122906d4e54aa112061f35",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "J5-1": {
+      "sha256": "df23e5dff6386d9420c408f8e902018f8ad49323bdf4be1a45f1f45d62c0679c",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "J6-1": {
+      "sha256": "b0bda7d4ecfdcc7aa460d7e6b4a01dcf38cf3ae4a353ee0dacadbfe9fad5ecb8",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "J6-F1": {
+      "sha256": "f7632d5a48d207b672d97db5b860cb659a9f0c09635d942f902bbc8da71e631e",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "J6-L1": {
+      "sha256": "b2debdfd3508c3913d4baea4982809d066a11512e7ec2f454519fddb47cda14b",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "J6/outside-data-api/retry-backoff": {
+      "sha256": "464c01c248152721fa80d220977814ad8d9cc56449c9bc5131e7df9fb936a774",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "J6/outside-data-api/timeout": {
+      "sha256": "97758db9d4d4952745827cd2a4de2230a360d07d53c5f35e77ae577e6921b761",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "J6/outside-data-api/credential-refused": {
+      "sha256": "b6e1802249ecc84a557529d07151f6646b07657aff697e5746dd252ca2c27307",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "J6/outside-data-api/no-secret-leak": {
+      "sha256": "3a6a752af6d610f01a9b48f414294cdbc4ef8783af92229b386bf05f1a634f04",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "base/skeleton": {
+      "sha256": "b753dc0b91fa35baf26bf22fdf25a0ab32de9153a2d6a79974d2fafff152cb78",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "base/secrets": {
+      "sha256": "a574bad3b8bfbea4ad14b0fe43d6339f30443595edb0ac2be4967bffa29f380f",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "base/dependencies": {
+      "sha256": "eae82541c6c4442db5179f2c84aa5a04ddbb45f22cc4362b347c9ca312094bd9",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "base/errors-visible": {
+      "sha256": "844d6246ecf064f34a65517c5188c6cf43e17498113f5e2e784c99ce9bfbf6e7",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "base/config-checked": {
+      "sha256": "ce6c02173bd37f2499a2aa3cc2065080a85f060c8cfb4ba6974f361109e32e40",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "base/data-restore": {
+      "sha256": "2469c8b198512c51cce5158e064031943abf0a3a3849c5f2d99433a0a7b338ba",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "base/rollback": {
+      "sha256": "103ee63eeea4d36b82f488b4a76f7bea0824ad391929132178b541f1555f168d",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "http-api/contract": {
+      "sha256": "0aec7ce1b611bd3017bfbd9986696251698b2132c19ab14f5a20cf87ba696607",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "http-api/input-validation": {
+      "sha256": "ad699859be3032515bec5993ee51e5a4bf6d86761a1393c8db53c22fec57e40e",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "http-api/health": {
+      "sha256": "051194cd267731c853ac805bbab91473a1dde5a62e76d94cffd6508ba15d73f3",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "web-ui/mobile": {
+      "sha256": "98098ea96569ca959fbfb155989332ccfba4a0fdeead06dc90d4a6b6ac749e52",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "web-ui/screen-states": {
+      "sha256": "0b7856487468093721571cc2b0072dbc7dfac927014e8c69c88990f0c339ceae",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "web-ui/speed-budget": {
+      "sha256": "9d5b7ef29514555d0f0f65f59f2051fc23400e5dfcc6b96a950cd98b1df60a56",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "web-ui/slop": {
+      "sha256": "25dbd5c8efa57ec63b5862ad55d6f5f41dd3ce93f9e2fc14a2b6916e8c364a10",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "web-ui/copy": {
+      "sha256": "291cf2b9adab4bf7dad7826d7ac425184c410e8f44886ac33c03cfa728cadebf",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "data-pipeline/rerun-safe": {
+      "sha256": "3d728d70200cfdacce8fdf6fdb6de36dbfda86554b6e7a7a240a4015e58de7b2",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "data-pipeline/crash-resume": {
+      "sha256": "984bb3b0b4afe653e8cebcb323dc6f63e51545ef563209ebb32be1045584c998",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "data-pipeline/upstream-change": {
+      "sha256": "5dccade5727e4031afae96d871cd49918add1732bb428e9ef002e9f5fc03ab35",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "data-pipeline/backfill": {
+      "sha256": "864fdbf622631984890c0834827d579994ba4c3d1d82b4cdbdd74c5c10d5aa79",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "data-pipeline/freshness-alert": {
+      "sha256": "17286d7e779c218e70ad8debf27698085f9d7d9acb5dc9f937e4e4c9e8738753",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
+    },
+    "data-pipeline/copy-run": {
+      "sha256": "7fe8f75b2a85d78242d688152299e35af52ceada6a4fac0d398ad6681c0a97a6",
+      "at": "2026-12-06T04:31:34.194Z",
+      "reason": "Module B and quality checks written",
+      "count": 1
     }
   },
   "approvals": {

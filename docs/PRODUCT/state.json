@@ -51,7 +51,12 @@
       "by": "owner",
       "words": "go ahead"
     },
-    "design": null,
+    "design": {
+      "hash": "30f2924e4e7a8c4e99b6a1021b6b6735a842281ac4481e48870cb93aeb0a6e93",
+      "at": "2026-12-06T04:22:26.390Z",
+      "by": "owner",
+      "words": "Yes — approve these picks and reuse DATA_GOV_API_KEY"
+    },
     "result": null
   },
   "job": {

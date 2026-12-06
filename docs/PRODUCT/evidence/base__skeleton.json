@@ -1,0 +1,18 @@
+{
+  "id": "base/skeleton",
+  "exit": 1,
+  "at": "2026-12-06T04:23:03.551Z",
+  "ms": 291,
+  "head": "be069b1fcafce67e7b22ecaf09f04569764ecd59",
+  "dirty": true,
+  "fingerprint": "9246e536380c2bb88f704b25e04868458c5a1e9755783ba4fc5103a7de9f814b",
+  "tail": "Could not find 'backend/test/skeleton.test.js'",
+  "history": [
+    {
+      "exit": 1,
+      "at": "2026-12-06T04:23:03.551Z",
+      "head": "be069b1fcafce67e7b22ecaf09f04569764ecd59",
+      "fingerprint": "9246e536380c2bb88f704b25e04868458c5a1e9755783ba4fc5103a7de9f814b"
+    }
+  ]
+}

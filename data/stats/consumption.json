@@ -10,7 +10,7 @@
       "unit": "'000 MT",
       "quantity_kt": 552.72,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-04",
@@ -22,7 +22,7 @@
       "unit": "'000 MT",
       "quantity_kt": 521.99,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-04",
@@ -34,7 +34,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7199.2,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-04",
@@ -46,31 +46,31 @@
       "unit": "'000 MT",
       "quantity_kt": 52.14,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-04",
       "year": 2022,
       "month": 4,
-      "product_slug": "ms",
-      "product": "Motor Spirit",
-      "source_product": "MS",
+      "product_slug": "lpg",
+      "product": "Liquefied Petroleum Gas",
+      "source_product": "LPG",
       "unit": "'000 MT",
-      "quantity_kt": 2797.37,
+      "quantity_kt": 2157.46,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-04",
       "year": 2022,
       "month": 4,
-      "product_slug": "others",
-      "product": "Others",
-      "source_product": "Others",
+      "product_slug": "naphtha",
+      "product": "Naphtha",
+      "source_product": "Naphtha",
       "unit": "'000 MT",
-      "quantity_kt": 1282.62,
+      "quantity_kt": 973.56,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-04",
@@ -82,43 +82,43 @@
       "unit": "'000 MT",
       "quantity_kt": 1726.36,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2022-04",
+      "year": 2022,
+      "month": 4,
+      "product_slug": "sko",
+      "product": "Superior Kerosene Oil",
+      "source_product": "SKO",
+      "unit": "'000 MT",
+      "quantity_kt": 72.28,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-05",
       "year": 2022,
       "month": 5,
-      "product_slug": "atf",
-      "product": "Aviation Turbine Fuel",
-      "source_product": "ATF",
+      "product_slug": "bitumen",
+      "product": "Bitumen",
+      "source_product": "Bitumen",
       "unit": "'000 MT",
-      "quantity_kt": 595.73,
+      "quantity_kt": 734.11,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-05",
       "year": 2022,
       "month": 5,
-      "product_slug": "hsd",
-      "product": "High Speed Diesel",
-      "source_product": "HSD",
+      "product_slug": "fuel-oil",
+      "product": "Fuel Oil / LSHS",
+      "source_product": "FO & LSHS",
       "unit": "'000 MT",
-      "quantity_kt": 7287.41,
+      "quantity_kt": 548.23,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2022-05",
-      "year": 2022,
-      "month": 5,
-      "product_slug": "ldo",
-      "product": "Light Diesel Oil",
-      "source_product": "LDO",
-      "unit": "'000 MT",
-      "quantity_kt": 54.76,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-05",
@@ -130,7 +130,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2158.68,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-05",
@@ -142,7 +142,7 @@
       "unit": "'000 MT",
       "quantity_kt": 300.48,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-05",
@@ -154,7 +154,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3016.92,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-05",
@@ -166,43 +166,31 @@
       "unit": "'000 MT",
       "quantity_kt": 828.49,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-05",
       "year": 2022,
       "month": 5,
-      "product_slug": "petcoke",
-      "product": "Petroleum Coke",
-      "source_product": "Petroleum coke",
+      "product_slug": "others",
+      "product": "Others",
+      "source_product": "Others",
       "unit": "'000 MT",
-      "quantity_kt": 1472.02,
+      "quantity_kt": 1305.15,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-06",
       "year": 2022,
       "month": 6,
-      "product_slug": "atf",
-      "product": "Aviation Turbine Fuel",
-      "source_product": "ATF",
+      "product_slug": "bitumen",
+      "product": "Bitumen",
+      "source_product": "Bitumen",
       "unit": "'000 MT",
-      "quantity_kt": 588.17,
+      "quantity_kt": 689.77,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2022-06",
-      "year": 2022,
-      "month": 6,
-      "product_slug": "fuel-oil",
-      "product": "Fuel Oil / LSHS",
-      "source_product": "FO & LSHS",
-      "unit": "'000 MT",
-      "quantity_kt": 550.19,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-06",
@@ -214,7 +202,19 @@
       "unit": "'000 MT",
       "quantity_kt": 7673.9,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2022-06",
+      "year": 2022,
+      "month": 6,
+      "product_slug": "ldo",
+      "product": "Light Diesel Oil",
+      "source_product": "LDO",
+      "unit": "'000 MT",
+      "quantity_kt": 57.36,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-06",
@@ -226,7 +226,7 @@
       "unit": "'000 MT",
       "quantity_kt": 290.45,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-06",
@@ -238,7 +238,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2968.47,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-06",
@@ -250,7 +250,7 @@
       "unit": "'000 MT",
       "quantity_kt": 947.95,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-06",
@@ -262,19 +262,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1190.7,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2022-06",
-      "year": 2022,
-      "month": 6,
-      "product_slug": "petcoke",
-      "product": "Petroleum Coke",
-      "source_product": "Petroleum coke",
-      "unit": "'000 MT",
-      "quantity_kt": 1297.11,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-06",
@@ -286,7 +274,7 @@
       "unit": "'000 MT",
       "quantity_kt": 45.29,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-07",
@@ -298,7 +286,7 @@
       "unit": "'000 MT",
       "quantity_kt": 578.59,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-07",
@@ -310,7 +298,19 @@
       "unit": "'000 MT",
       "quantity_kt": 340.91,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2022-07",
+      "year": 2022,
+      "month": 7,
+      "product_slug": "fuel-oil",
+      "product": "Fuel Oil / LSHS",
+      "source_product": "FO & LSHS",
+      "unit": "'000 MT",
+      "quantity_kt": 557.56,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-07",
@@ -322,7 +322,7 @@
       "unit": "'000 MT",
       "quantity_kt": 6633.36,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-07",
@@ -334,7 +334,19 @@
       "unit": "'000 MT",
       "quantity_kt": 60.01,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2022-07",
+      "year": 2022,
+      "month": 7,
+      "product_slug": "lpg",
+      "product": "Liquefied Petroleum Gas",
+      "source_product": "LPG",
+      "unit": "'000 MT",
+      "quantity_kt": 2403.59,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-07",
@@ -346,7 +358,7 @@
       "unit": "'000 MT",
       "quantity_kt": 310.63,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-07",
@@ -358,7 +370,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2808.35,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-07",
@@ -370,7 +382,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1150.92,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-07",
@@ -382,7 +394,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1213.42,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-07",
@@ -394,7 +406,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1668.61,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-07",
@@ -406,7 +418,7 @@
       "unit": "'000 MT",
       "quantity_kt": 23.24,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-08",
@@ -418,31 +430,19 @@
       "unit": "'000 MT",
       "quantity_kt": 595.69,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-08",
       "year": 2022,
       "month": 8,
-      "product_slug": "fuel-oil",
-      "product": "Fuel Oil / LSHS",
-      "source_product": "FO & LSHS",
+      "product_slug": "bitumen",
+      "product": "Bitumen",
+      "source_product": "Bitumen",
       "unit": "'000 MT",
-      "quantity_kt": 616.91,
+      "quantity_kt": 316.36,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2022-08",
-      "year": 2022,
-      "month": 8,
-      "product_slug": "hsd",
-      "product": "High Speed Diesel",
-      "source_product": "HSD",
-      "unit": "'000 MT",
-      "quantity_kt": 6342.57,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-08",
@@ -454,7 +454,7 @@
       "unit": "'000 MT",
       "quantity_kt": 66.31,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-08",
@@ -466,7 +466,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2388.17,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-08",
@@ -478,7 +478,7 @@
       "unit": "'000 MT",
       "quantity_kt": 242.82,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-08",
@@ -490,7 +490,19 @@
       "unit": "'000 MT",
       "quantity_kt": 3005.64,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2022-08",
+      "year": 2022,
+      "month": 8,
+      "product_slug": "naphtha",
+      "product": "Naphtha",
+      "source_product": "Naphtha",
+      "unit": "'000 MT",
+      "quantity_kt": 1088.62,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-08",
@@ -502,7 +514,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1516.43,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-08",
@@ -514,7 +526,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1230.47,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-08",
@@ -526,7 +538,7 @@
       "unit": "'000 MT",
       "quantity_kt": 31.55,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-09",
@@ -538,7 +550,7 @@
       "unit": "'000 MT",
       "quantity_kt": 592.14,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-09",
@@ -550,7 +562,7 @@
       "unit": "'000 MT",
       "quantity_kt": 362.76,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-09",
@@ -562,19 +574,19 @@
       "unit": "'000 MT",
       "quantity_kt": 604.33,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-09",
       "year": 2022,
       "month": 9,
-      "product_slug": "ldo",
-      "product": "Light Diesel Oil",
-      "source_product": "LDO",
+      "product_slug": "hsd",
+      "product": "High Speed Diesel",
+      "source_product": "HSD",
       "unit": "'000 MT",
-      "quantity_kt": 62.05,
+      "quantity_kt": 6252.52,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-09",
@@ -586,7 +598,19 @@
       "unit": "'000 MT",
       "quantity_kt": 2440.86,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2022-09",
+      "year": 2022,
+      "month": 9,
+      "product_slug": "lubricants",
+      "product": "Lubricants & Greases",
+      "source_product": "Lubricants & Greases",
+      "unit": "'000 MT",
+      "quantity_kt": 266.02,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-09",
@@ -598,7 +622,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2827.02,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-09",
@@ -610,19 +634,7 @@
       "unit": "'000 MT",
       "quantity_kt": 976.96,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2022-09",
-      "year": 2022,
-      "month": 9,
-      "product_slug": "others",
-      "product": "Others",
-      "source_product": "Others",
-      "unit": "'000 MT",
-      "quantity_kt": 1064.97,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-09",
@@ -634,7 +646,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1381.87,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-09",
@@ -646,7 +658,19 @@
       "unit": "'000 MT",
       "quantity_kt": 40.97,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2022-10",
+      "year": 2022,
+      "month": 10,
+      "product_slug": "atf",
+      "product": "Aviation Turbine Fuel",
+      "source_product": "ATF",
+      "unit": "'000 MT",
+      "quantity_kt": 615.78,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-10",
@@ -658,7 +682,7 @@
       "unit": "'000 MT",
       "quantity_kt": 590.08,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-10",
@@ -670,7 +694,7 @@
       "unit": "'000 MT",
       "quantity_kt": 592.4,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-10",
@@ -682,31 +706,7 @@
       "unit": "'000 MT",
       "quantity_kt": 6986.03,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2022-10",
-      "year": 2022,
-      "month": 10,
-      "product_slug": "ldo",
-      "product": "Light Diesel Oil",
-      "source_product": "LDO",
-      "unit": "'000 MT",
-      "quantity_kt": 66.19,
-      "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2022-10",
-      "year": 2022,
-      "month": 10,
-      "product_slug": "lpg",
-      "product": "Liquefied Petroleum Gas",
-      "source_product": "LPG",
-      "unit": "'000 MT",
-      "quantity_kt": 2394.04,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-10",
@@ -718,7 +718,7 @@
       "unit": "'000 MT",
       "quantity_kt": 354.57,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-10",
@@ -730,7 +730,19 @@
       "unit": "'000 MT",
       "quantity_kt": 860.54,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2022-10",
+      "year": 2022,
+      "month": 10,
+      "product_slug": "others",
+      "product": "Others",
+      "source_product": "Others",
+      "unit": "'000 MT",
+      "quantity_kt": 1366.52,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-10",
@@ -742,7 +754,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1722.47,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-10",
@@ -754,7 +766,31 @@
       "unit": "'000 MT",
       "quantity_kt": 33.56,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2022-11",
+      "year": 2022,
+      "month": 11,
+      "product_slug": "atf",
+      "product": "Aviation Turbine Fuel",
+      "source_product": "ATF",
+      "unit": "'000 MT",
+      "quantity_kt": 617.86,
+      "provisional": false,
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2022-11",
+      "year": 2022,
+      "month": 11,
+      "product_slug": "bitumen",
+      "product": "Bitumen",
+      "source_product": "Bitumen",
+      "unit": "'000 MT",
+      "quantity_kt": 845.25,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-11",
@@ -766,7 +802,7 @@
       "unit": "'000 MT",
       "quantity_kt": 581.76,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-11",
@@ -778,7 +814,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7762.96,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-11",
@@ -790,7 +826,7 @@
       "unit": "'000 MT",
       "quantity_kt": 56.86,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-11",
@@ -802,7 +838,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2461.31,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-11",
@@ -814,7 +850,7 @@
       "unit": "'000 MT",
       "quantity_kt": 301.78,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-11",
@@ -826,7 +862,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2860.92,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-11",
@@ -838,7 +874,19 @@
       "unit": "'000 MT",
       "quantity_kt": 931.29,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2022-11",
+      "year": 2022,
+      "month": 11,
+      "product_slug": "others",
+      "product": "Others",
+      "source_product": "Others",
+      "unit": "'000 MT",
+      "quantity_kt": 1127.79,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-11",
@@ -850,7 +898,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1514.64,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-11",
@@ -862,19 +910,7 @@
       "unit": "'000 MT",
       "quantity_kt": 38.47,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2022-12",
-      "year": 2022,
-      "month": 12,
-      "product_slug": "atf",
-      "product": "Aviation Turbine Fuel",
-      "source_product": "ATF",
-      "unit": "'000 MT",
-      "quantity_kt": 659,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-12",
@@ -886,19 +922,7 @@
       "unit": "'000 MT",
       "quantity_kt": 716.7,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2022-12",
-      "year": 2022,
-      "month": 12,
-      "product_slug": "fuel-oil",
-      "product": "Fuel Oil / LSHS",
-      "source_product": "FO & LSHS",
-      "unit": "'000 MT",
-      "quantity_kt": 622.03,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-12",
@@ -910,7 +934,31 @@
       "unit": "'000 MT",
       "quantity_kt": 65.14,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2022-12",
+      "year": 2022,
+      "month": 12,
+      "product_slug": "lpg",
+      "product": "Liquefied Petroleum Gas",
+      "source_product": "LPG",
+      "unit": "'000 MT",
+      "quantity_kt": 2569.59,
+      "provisional": false,
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2022-12",
+      "year": 2022,
+      "month": 12,
+      "product_slug": "lubricants",
+      "product": "Lubricants & Greases",
+      "source_product": "Lubricants & Greases",
+      "unit": "'000 MT",
+      "quantity_kt": 297.19,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-12",
@@ -922,7 +970,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2983.71,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-12",
@@ -934,7 +982,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1039.61,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-12",
@@ -946,7 +994,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1339.92,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2022-12",
@@ -958,19 +1006,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1418.6,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2022-12",
-      "year": 2022,
-      "month": 12,
-      "product_slug": "sko",
-      "product": "Superior Kerosene Oil",
-      "source_product": "SKO",
-      "unit": "'000 MT",
-      "quantity_kt": 39.73,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-01",
@@ -982,19 +1018,43 @@
       "unit": "'000 MT",
       "quantity_kt": 667.84,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-01",
       "year": 2023,
       "month": 1,
-      "product_slug": "hsd",
-      "product": "High Speed Diesel",
-      "source_product": "HSD",
+      "product_slug": "bitumen",
+      "product": "Bitumen",
+      "source_product": "Bitumen",
       "unit": "'000 MT",
-      "quantity_kt": 7178.07,
+      "quantity_kt": 708.47,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2023-01",
+      "year": 2023,
+      "month": 1,
+      "product_slug": "ldo",
+      "product": "Light Diesel Oil",
+      "source_product": "LDO",
+      "unit": "'000 MT",
+      "quantity_kt": 50.2,
+      "provisional": false,
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2023-01",
+      "year": 2023,
+      "month": 1,
+      "product_slug": "lpg",
+      "product": "Liquefied Petroleum Gas",
+      "source_product": "LPG",
+      "unit": "'000 MT",
+      "quantity_kt": 2506.88,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-01",
@@ -1006,7 +1066,7 @@
       "unit": "'000 MT",
       "quantity_kt": 301.6,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-01",
@@ -1018,7 +1078,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2827.48,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-01",
@@ -1030,7 +1090,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1132.8,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-01",
@@ -1042,7 +1102,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1127.12,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-01",
@@ -1054,7 +1114,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1382.12,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-01",
@@ -1066,7 +1126,7 @@
       "unit": "'000 MT",
       "quantity_kt": 33.31,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-02",
@@ -1078,7 +1138,7 @@
       "unit": "'000 MT",
       "quantity_kt": 626.08,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-02",
@@ -1090,19 +1150,7 @@
       "unit": "'000 MT",
       "quantity_kt": 874.03,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2023-02",
-      "year": 2023,
-      "month": 2,
-      "product_slug": "fuel-oil",
-      "product": "Fuel Oil / LSHS",
-      "source_product": "FO & LSHS",
-      "unit": "'000 MT",
-      "quantity_kt": 576.48,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-02",
@@ -1114,19 +1162,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7002.79,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2023-02",
-      "year": 2023,
-      "month": 2,
-      "product_slug": "ldo",
-      "product": "Light Diesel Oil",
-      "source_product": "LDO",
-      "unit": "'000 MT",
-      "quantity_kt": 56.05,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-02",
@@ -1138,7 +1174,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2391.3,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-02",
@@ -1150,7 +1186,7 @@
       "unit": "'000 MT",
       "quantity_kt": 333.17,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-02",
@@ -1162,7 +1198,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2776.4,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-02",
@@ -1174,7 +1210,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1067.14,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-02",
@@ -1186,7 +1222,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1354.23,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-02",
@@ -1198,7 +1234,19 @@
       "unit": "'000 MT",
       "quantity_kt": 1568.49,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2023-02",
+      "year": 2023,
+      "month": 2,
+      "product_slug": "sko",
+      "product": "Superior Kerosene Oil",
+      "source_product": "SKO",
+      "unit": "'000 MT",
+      "quantity_kt": 33.27,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-03",
@@ -1210,7 +1258,19 @@
       "unit": "'000 MT",
       "quantity_kt": 688.48,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2023-03",
+      "year": 2023,
+      "month": 3,
+      "product_slug": "bitumen",
+      "product": "Bitumen",
+      "source_product": "Bitumen",
+      "unit": "'000 MT",
+      "quantity_kt": 1061.63,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-03",
@@ -1222,19 +1282,19 @@
       "unit": "'000 MT",
       "quantity_kt": 591.16,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-03",
       "year": 2023,
       "month": 3,
-      "product_slug": "ldo",
-      "product": "Light Diesel Oil",
-      "source_product": "LDO",
+      "product_slug": "hsd",
+      "product": "High Speed Diesel",
+      "source_product": "HSD",
       "unit": "'000 MT",
-      "quantity_kt": 78.55,
+      "quantity_kt": 7794.21,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-03",
@@ -1246,7 +1306,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2406.46,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-03",
@@ -1258,7 +1318,7 @@
       "unit": "'000 MT",
       "quantity_kt": 420.29,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-03",
@@ -1270,19 +1330,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3107.59,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2023-03",
-      "year": 2023,
-      "month": 3,
-      "product_slug": "naphtha",
-      "product": "Naphtha",
-      "source_product": "Naphtha",
-      "unit": "'000 MT",
-      "quantity_kt": 1128.64,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-03",
@@ -1294,7 +1342,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1952.59,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-03",
@@ -1306,7 +1354,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1960.17,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-03",
@@ -1318,7 +1366,7 @@
       "unit": "'000 MT",
       "quantity_kt": 30.2,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-04",
@@ -1330,19 +1378,7 @@
       "unit": "'000 MT",
       "quantity_kt": 655.98,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2023-04",
-      "year": 2023,
-      "month": 4,
-      "product_slug": "bitumen",
-      "product": "Bitumen",
-      "source_product": "Bitumen",
-      "unit": "'000 MT",
-      "quantity_kt": 877.78,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-04",
@@ -1354,7 +1390,7 @@
       "unit": "'000 MT",
       "quantity_kt": 584.66,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-04",
@@ -1366,7 +1402,19 @@
       "unit": "'000 MT",
       "quantity_kt": 7818.33,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2023-04",
+      "year": 2023,
+      "month": 4,
+      "product_slug": "ldo",
+      "product": "Light Diesel Oil",
+      "source_product": "LDO",
+      "unit": "'000 MT",
+      "quantity_kt": 60.71,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-04",
@@ -1378,7 +1426,19 @@
       "unit": "'000 MT",
       "quantity_kt": 2154.3,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2023-04",
+      "year": 2023,
+      "month": 4,
+      "product_slug": "lubricants",
+      "product": "Lubricants & Greases",
+      "source_product": "Lubricants & Greases",
+      "unit": "'000 MT",
+      "quantity_kt": 273.71,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-04",
@@ -1390,7 +1450,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2877.18,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-04",
@@ -1402,7 +1462,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1112.61,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-04",
@@ -1414,7 +1474,7 @@
       "unit": "'000 MT",
       "quantity_kt": 883.36,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-04",
@@ -1426,7 +1486,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1379.06,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-04",
@@ -1438,19 +1498,19 @@
       "unit": "'000 MT",
       "quantity_kt": 30.35,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-05",
       "year": 2023,
       "month": 5,
-      "product_slug": "atf",
-      "product": "Aviation Turbine Fuel",
-      "source_product": "ATF",
+      "product_slug": "bitumen",
+      "product": "Bitumen",
+      "source_product": "Bitumen",
       "unit": "'000 MT",
-      "quantity_kt": 670.58,
+      "quantity_kt": 863.68,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-05",
@@ -1462,7 +1522,7 @@
       "unit": "'000 MT",
       "quantity_kt": 599.54,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-05",
@@ -1474,19 +1534,7 @@
       "unit": "'000 MT",
       "quantity_kt": 8217.11,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2023-05",
-      "year": 2023,
-      "month": 5,
-      "product_slug": "ldo",
-      "product": "Light Diesel Oil",
-      "source_product": "LDO",
-      "unit": "'000 MT",
-      "quantity_kt": 69.27,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-05",
@@ -1498,7 +1546,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2347.11,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-05",
@@ -1510,7 +1558,19 @@
       "unit": "'000 MT",
       "quantity_kt": 322.95,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2023-05",
+      "year": 2023,
+      "month": 5,
+      "product_slug": "ms",
+      "product": "Motor Spirit",
+      "source_product": "MS",
+      "unit": "'000 MT",
+      "quantity_kt": 3349.63,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-05",
@@ -1522,7 +1582,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1156.87,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-05",
@@ -1534,19 +1594,19 @@
       "unit": "'000 MT",
       "quantity_kt": 1812.42,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
-      "period": "2023-06",
+      "period": "2023-05",
       "year": 2023,
-      "month": 6,
-      "product_slug": "atf",
-      "product": "Aviation Turbine Fuel",
-      "source_product": "ATF",
+      "month": 5,
+      "product_slug": "sko",
+      "product": "Superior Kerosene Oil",
+      "source_product": "SKO",
       "unit": "'000 MT",
-      "quantity_kt": 642.33,
+      "quantity_kt": 41.52,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-06",
@@ -1558,7 +1618,19 @@
       "unit": "'000 MT",
       "quantity_kt": 751.98,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2023-06",
+      "year": 2023,
+      "month": 6,
+      "product_slug": "fuel-oil",
+      "product": "Fuel Oil / LSHS",
+      "source_product": "FO & LSHS",
+      "unit": "'000 MT",
+      "quantity_kt": 511.03,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-06",
@@ -1570,7 +1642,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7905.74,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-06",
@@ -1582,7 +1654,7 @@
       "unit": "'000 MT",
       "quantity_kt": 66.14,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-06",
@@ -1594,7 +1666,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2232.86,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-06",
@@ -1606,31 +1678,7 @@
       "unit": "'000 MT",
       "quantity_kt": 318.71,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2023-06",
-      "year": 2023,
-      "month": 6,
-      "product_slug": "ms",
-      "product": "Motor Spirit",
-      "source_product": "MS",
-      "unit": "'000 MT",
-      "quantity_kt": 3151.77,
-      "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2023-06",
-      "year": 2023,
-      "month": 6,
-      "product_slug": "naphtha",
-      "product": "Naphtha",
-      "source_product": "Naphtha",
-      "unit": "'000 MT",
-      "quantity_kt": 1057.4,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-06",
@@ -1642,7 +1690,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1197.64,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-06",
@@ -1654,7 +1702,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1595.94,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-06",
@@ -1666,31 +1714,7 @@
       "unit": "'000 MT",
       "quantity_kt": 51.11,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2023-07",
-      "year": 2023,
-      "month": 7,
-      "product_slug": "atf",
-      "product": "Aviation Turbine Fuel",
-      "source_product": "ATF",
-      "unit": "'000 MT",
-      "quantity_kt": 663.23,
-      "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2023-07",
-      "year": 2023,
-      "month": 7,
-      "product_slug": "bitumen",
-      "product": "Bitumen",
-      "source_product": "Bitumen",
-      "unit": "'000 MT",
-      "quantity_kt": 513.63,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-07",
@@ -1702,7 +1726,7 @@
       "unit": "'000 MT",
       "quantity_kt": 561.84,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-07",
@@ -1714,7 +1738,7 @@
       "unit": "'000 MT",
       "quantity_kt": 6885.45,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-07",
@@ -1726,7 +1750,7 @@
       "unit": "'000 MT",
       "quantity_kt": 62.51,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-07",
@@ -1738,43 +1762,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2389.57,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2023-07",
-      "year": 2023,
-      "month": 7,
-      "product_slug": "lubricants",
-      "product": "Lubricants & Greases",
-      "source_product": "Lubricants & Greases",
-      "unit": "'000 MT",
-      "quantity_kt": 410.04,
-      "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2023-07",
-      "year": 2023,
-      "month": 7,
-      "product_slug": "ms",
-      "product": "Motor Spirit",
-      "source_product": "MS",
-      "unit": "'000 MT",
-      "quantity_kt": 2983.66,
-      "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2023-07",
-      "year": 2023,
-      "month": 7,
-      "product_slug": "naphtha",
-      "product": "Naphtha",
-      "source_product": "Naphtha",
-      "unit": "'000 MT",
-      "quantity_kt": 1043.87,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-07",
@@ -1786,7 +1774,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1067.22,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-07",
@@ -1798,31 +1786,19 @@
       "unit": "'000 MT",
       "quantity_kt": 1659.73,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2023-07",
-      "year": 2023,
-      "month": 7,
-      "product_slug": "sko",
-      "product": "Superior Kerosene Oil",
-      "source_product": "SKO",
-      "unit": "'000 MT",
-      "quantity_kt": 49.87,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-08",
       "year": 2023,
       "month": 8,
-      "product_slug": "bitumen",
-      "product": "Bitumen",
-      "source_product": "Bitumen",
+      "product_slug": "atf",
+      "product": "Aviation Turbine Fuel",
+      "source_product": "ATF",
       "unit": "'000 MT",
-      "quantity_kt": 500.82,
+      "quantity_kt": 676.75,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-08",
@@ -1834,7 +1810,7 @@
       "unit": "'000 MT",
       "quantity_kt": 509.48,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-08",
@@ -1846,7 +1822,7 @@
       "unit": "'000 MT",
       "quantity_kt": 6669.83,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-08",
@@ -1858,7 +1834,7 @@
       "unit": "'000 MT",
       "quantity_kt": 75.5,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-08",
@@ -1870,7 +1846,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2460.41,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-08",
@@ -1882,7 +1858,7 @@
       "unit": "'000 MT",
       "quantity_kt": 326.04,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-08",
@@ -1894,7 +1870,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3093.25,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-08",
@@ -1906,7 +1882,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1206.06,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-08",
@@ -1918,19 +1894,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1516.09,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2023-08",
-      "year": 2023,
-      "month": 8,
-      "product_slug": "petcoke",
-      "product": "Petroleum Coke",
-      "source_product": "Petroleum coke",
-      "unit": "'000 MT",
-      "quantity_kt": 1759.01,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-09",
@@ -1942,7 +1906,7 @@
       "unit": "'000 MT",
       "quantity_kt": 657.26,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-09",
@@ -1954,7 +1918,19 @@
       "unit": "'000 MT",
       "quantity_kt": 499.02,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2023-09",
+      "year": 2023,
+      "month": 9,
+      "product_slug": "fuel-oil",
+      "product": "Fuel Oil / LSHS",
+      "source_product": "FO & LSHS",
+      "unit": "'000 MT",
+      "quantity_kt": 538.11,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-09",
@@ -1966,7 +1942,7 @@
       "unit": "'000 MT",
       "quantity_kt": 6493.1,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-09",
@@ -1978,7 +1954,7 @@
       "unit": "'000 MT",
       "quantity_kt": 62.52,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-09",
@@ -1990,7 +1966,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2551.11,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-09",
@@ -2002,7 +1978,19 @@
       "unit": "'000 MT",
       "quantity_kt": 340.05,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2023-09",
+      "year": 2023,
+      "month": 9,
+      "product_slug": "ms",
+      "product": "Motor Spirit",
+      "source_product": "MS",
+      "unit": "'000 MT",
+      "quantity_kt": 3058.14,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-09",
@@ -2014,7 +2002,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1026.57,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-09",
@@ -2026,7 +2014,43 @@
       "unit": "'000 MT",
       "quantity_kt": 1500.01,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2023-09",
+      "year": 2023,
+      "month": 9,
+      "product_slug": "sko",
+      "product": "Superior Kerosene Oil",
+      "source_product": "SKO",
+      "unit": "'000 MT",
+      "quantity_kt": 31.74,
+      "provisional": false,
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2023-10",
+      "year": 2023,
+      "month": 10,
+      "product_slug": "atf",
+      "product": "Aviation Turbine Fuel",
+      "source_product": "ATF",
+      "unit": "'000 MT",
+      "quantity_kt": 691.93,
+      "provisional": false,
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2023-10",
+      "year": 2023,
+      "month": 10,
+      "product_slug": "bitumen",
+      "product": "Bitumen",
+      "source_product": "Bitumen",
+      "unit": "'000 MT",
+      "quantity_kt": 747.19,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-10",
@@ -2038,19 +2062,7 @@
       "unit": "'000 MT",
       "quantity_kt": 524.51,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2023-10",
-      "year": 2023,
-      "month": 10,
-      "product_slug": "hsd",
-      "product": "High Speed Diesel",
-      "source_product": "HSD",
-      "unit": "'000 MT",
-      "quantity_kt": 7634.16,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-10",
@@ -2062,19 +2074,19 @@
       "unit": "'000 MT",
       "quantity_kt": 67.3,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-10",
       "year": 2023,
       "month": 10,
-      "product_slug": "lubricants",
-      "product": "Lubricants & Greases",
-      "source_product": "Lubricants & Greases",
+      "product_slug": "lpg",
+      "product": "Liquefied Petroleum Gas",
+      "source_product": "LPG",
       "unit": "'000 MT",
-      "quantity_kt": 319.71,
+      "quantity_kt": 2495.72,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-10",
@@ -2086,7 +2098,19 @@
       "unit": "'000 MT",
       "quantity_kt": 3140.4,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2023-10",
+      "year": 2023,
+      "month": 10,
+      "product_slug": "naphtha",
+      "product": "Naphtha",
+      "source_product": "Naphtha",
+      "unit": "'000 MT",
+      "quantity_kt": 1188.07,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-10",
@@ -2098,7 +2122,7 @@
       "unit": "'000 MT",
       "quantity_kt": 979.92,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-10",
@@ -2110,7 +2134,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1642.51,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-10",
@@ -2122,7 +2146,7 @@
       "unit": "'000 MT",
       "quantity_kt": 33.64,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-11",
@@ -2134,7 +2158,7 @@
       "unit": "'000 MT",
       "quantity_kt": 689.68,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-11",
@@ -2146,7 +2170,7 @@
       "unit": "'000 MT",
       "quantity_kt": 623.69,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-11",
@@ -2158,19 +2182,55 @@
       "unit": "'000 MT",
       "quantity_kt": 513.21,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-11",
       "year": 2023,
       "month": 11,
-      "product_slug": "lpg",
-      "product": "Liquefied Petroleum Gas",
-      "source_product": "LPG",
+      "product_slug": "ldo",
+      "product": "Light Diesel Oil",
+      "source_product": "LDO",
       "unit": "'000 MT",
-      "quantity_kt": 2486.52,
+      "quantity_kt": 54.45,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2023-11",
+      "year": 2023,
+      "month": 11,
+      "product_slug": "lubricants",
+      "product": "Lubricants & Greases",
+      "source_product": "Lubricants & Greases",
+      "unit": "'000 MT",
+      "quantity_kt": 352.79,
+      "provisional": false,
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2023-11",
+      "year": 2023,
+      "month": 11,
+      "product_slug": "ms",
+      "product": "Motor Spirit",
+      "source_product": "MS",
+      "unit": "'000 MT",
+      "quantity_kt": 3129.24,
+      "provisional": false,
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2023-11",
+      "year": 2023,
+      "month": 11,
+      "product_slug": "naphtha",
+      "product": "Naphtha",
+      "source_product": "Naphtha",
+      "unit": "'000 MT",
+      "quantity_kt": 1047.24,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-11",
@@ -2182,31 +2242,31 @@
       "unit": "'000 MT",
       "quantity_kt": 884.5,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2023-11",
+      "year": 2023,
+      "month": 11,
+      "product_slug": "sko",
+      "product": "Superior Kerosene Oil",
+      "source_product": "SKO",
+      "unit": "'000 MT",
+      "quantity_kt": 44.62,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-12",
       "year": 2023,
       "month": 12,
-      "product_slug": "atf",
-      "product": "Aviation Turbine Fuel",
-      "source_product": "ATF",
+      "product_slug": "fuel-oil",
+      "product": "Fuel Oil / LSHS",
+      "source_product": "FO & LSHS",
       "unit": "'000 MT",
-      "quantity_kt": 719.62,
+      "quantity_kt": 565.17,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2023-12",
-      "year": 2023,
-      "month": 12,
-      "product_slug": "bitumen",
-      "product": "Bitumen",
-      "source_product": "Bitumen",
-      "unit": "'000 MT",
-      "quantity_kt": 742.72,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-12",
@@ -2218,7 +2278,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7603.29,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-12",
@@ -2230,7 +2290,7 @@
       "unit": "'000 MT",
       "quantity_kt": 66.37,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-12",
@@ -2242,7 +2302,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2628.25,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-12",
@@ -2254,31 +2314,19 @@
       "unit": "'000 MT",
       "quantity_kt": 389.88,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-12",
       "year": 2023,
       "month": 12,
-      "product_slug": "naphtha",
-      "product": "Naphtha",
-      "source_product": "Naphtha",
+      "product_slug": "ms",
+      "product": "Motor Spirit",
+      "source_product": "MS",
       "unit": "'000 MT",
-      "quantity_kt": 1384.96,
+      "quantity_kt": 2989.78,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2023-12",
-      "year": 2023,
-      "month": 12,
-      "product_slug": "others",
-      "product": "Others",
-      "source_product": "Others",
-      "unit": "'000 MT",
-      "quantity_kt": 1399.96,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2023-12",
@@ -2290,19 +2338,19 @@
       "unit": "'000 MT",
       "quantity_kt": 1722.45,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
-      "period": "2024-01",
-      "year": 2024,
-      "month": 1,
-      "product_slug": "atf",
-      "product": "Aviation Turbine Fuel",
-      "source_product": "ATF",
+      "period": "2023-12",
+      "year": 2023,
+      "month": 12,
+      "product_slug": "sko",
+      "product": "Superior Kerosene Oil",
+      "source_product": "SKO",
       "unit": "'000 MT",
-      "quantity_kt": 716.68,
+      "quantity_kt": 40.67,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-01",
@@ -2314,7 +2362,7 @@
       "unit": "'000 MT",
       "quantity_kt": 753.78,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-01",
@@ -2326,7 +2374,19 @@
       "unit": "'000 MT",
       "quantity_kt": 561.98,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2024-01",
+      "year": 2024,
+      "month": 1,
+      "product_slug": "hsd",
+      "product": "High Speed Diesel",
+      "source_product": "HSD",
+      "unit": "'000 MT",
+      "quantity_kt": 7424.36,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-01",
@@ -2338,7 +2398,7 @@
       "unit": "'000 MT",
       "quantity_kt": 67.81,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-01",
@@ -2350,7 +2410,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2697.61,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-01",
@@ -2362,7 +2422,7 @@
       "unit": "'000 MT",
       "quantity_kt": 320.98,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-01",
@@ -2374,7 +2434,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3100.22,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-01",
@@ -2386,7 +2446,19 @@
       "unit": "'000 MT",
       "quantity_kt": 1311.51,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2024-01",
+      "year": 2024,
+      "month": 1,
+      "product_slug": "others",
+      "product": "Others",
+      "source_product": "Others",
+      "unit": "'000 MT",
+      "quantity_kt": 1282.03,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-01",
@@ -2398,7 +2470,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1591.3,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-01",
@@ -2410,7 +2482,7 @@
       "unit": "'000 MT",
       "quantity_kt": 35.8,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-02",
@@ -2422,7 +2494,7 @@
       "unit": "'000 MT",
       "quantity_kt": 705.13,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-02",
@@ -2434,19 +2506,7 @@
       "unit": "'000 MT",
       "quantity_kt": 881.66,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2024-02",
-      "year": 2024,
-      "month": 2,
-      "product_slug": "fuel-oil",
-      "product": "Fuel Oil / LSHS",
-      "source_product": "FO & LSHS",
-      "unit": "'000 MT",
-      "quantity_kt": 523.45,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-02",
@@ -2458,7 +2518,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7442.68,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-02",
@@ -2470,7 +2530,7 @@
       "unit": "'000 MT",
       "quantity_kt": 62.55,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-02",
@@ -2482,7 +2542,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2607.69,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-02",
@@ -2494,7 +2554,7 @@
       "unit": "'000 MT",
       "quantity_kt": 335.9,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-02",
@@ -2506,7 +2566,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3022.6,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-02",
@@ -2518,7 +2578,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1350.71,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-02",
@@ -2530,7 +2590,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2081.37,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-02",
@@ -2542,31 +2602,7 @@
       "unit": "'000 MT",
       "quantity_kt": 36.11,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2024-03",
-      "year": 2024,
-      "month": 3,
-      "product_slug": "atf",
-      "product": "Aviation Turbine Fuel",
-      "source_product": "ATF",
-      "unit": "'000 MT",
-      "quantity_kt": 757.87,
-      "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2024-03",
-      "year": 2024,
-      "month": 3,
-      "product_slug": "bitumen",
-      "product": "Bitumen",
-      "source_product": "Bitumen",
-      "unit": "'000 MT",
-      "quantity_kt": 1051.3,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-03",
@@ -2578,7 +2614,7 @@
       "unit": "'000 MT",
       "quantity_kt": 527.44,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-03",
@@ -2590,7 +2626,7 @@
       "unit": "'000 MT",
       "quantity_kt": 8007.1,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-03",
@@ -2602,7 +2638,19 @@
       "unit": "'000 MT",
       "quantity_kt": 66.77,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2024-03",
+      "year": 2024,
+      "month": 3,
+      "product_slug": "lpg",
+      "product": "Liquefied Petroleum Gas",
+      "source_product": "LPG",
+      "unit": "'000 MT",
+      "quantity_kt": 2612.46,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-03",
@@ -2614,7 +2662,7 @@
       "unit": "'000 MT",
       "quantity_kt": 376.44,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-03",
@@ -2626,7 +2674,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3323.51,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-03",
@@ -2638,7 +2686,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1134.64,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-03",
@@ -2650,19 +2698,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1441.85,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2024-03",
-      "year": 2024,
-      "month": 3,
-      "product_slug": "petcoke",
-      "product": "Petroleum Coke",
-      "source_product": "Petroleum coke",
-      "unit": "'000 MT",
-      "quantity_kt": 2241.58,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-03",
@@ -2674,7 +2710,7 @@
       "unit": "'000 MT",
       "quantity_kt": 31.65,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-04",
@@ -2686,7 +2722,7 @@
       "unit": "'000 MT",
       "quantity_kt": 742,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-04",
@@ -2698,7 +2734,7 @@
       "unit": "'000 MT",
       "quantity_kt": 835,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-04",
@@ -2710,7 +2746,7 @@
       "unit": "'000 MT",
       "quantity_kt": 532,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-04",
@@ -2722,19 +2758,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7925,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2024-04",
-      "year": 2024,
-      "month": 4,
-      "product_slug": "ldo",
-      "product": "Light Diesel Oil",
-      "source_product": "LDO",
-      "unit": "'000 MT",
-      "quantity_kt": 51,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-04",
@@ -2746,7 +2770,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2373,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-04",
@@ -2758,19 +2782,19 @@
       "unit": "'000 MT",
       "quantity_kt": 375,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-04",
       "year": 2024,
       "month": 4,
-      "product_slug": "naphtha",
-      "product": "Naphtha",
-      "source_product": "Naphtha",
+      "product_slug": "ms",
+      "product": "Motor Spirit",
+      "source_product": "MS",
       "unit": "'000 MT",
-      "quantity_kt": 1217,
+      "quantity_kt": 3285,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-04",
@@ -2782,7 +2806,7 @@
       "unit": "'000 MT",
       "quantity_kt": 996,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-04",
@@ -2794,7 +2818,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1805,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-04",
@@ -2806,7 +2830,7 @@
       "unit": "'000 MT",
       "quantity_kt": 27,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-05",
@@ -2818,7 +2842,7 @@
       "unit": "'000 MT",
       "quantity_kt": 744,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-05",
@@ -2830,7 +2854,7 @@
       "unit": "'000 MT",
       "quantity_kt": 940,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-05",
@@ -2842,19 +2866,19 @@
       "unit": "'000 MT",
       "quantity_kt": 620,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-05",
       "year": 2024,
       "month": 5,
-      "product_slug": "hsd",
-      "product": "High Speed Diesel",
-      "source_product": "HSD",
+      "product_slug": "ldo",
+      "product": "Light Diesel Oil",
+      "source_product": "LDO",
       "unit": "'000 MT",
-      "quantity_kt": 8412,
+      "quantity_kt": 62,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-05",
@@ -2866,7 +2890,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2410,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-05",
@@ -2878,7 +2902,7 @@
       "unit": "'000 MT",
       "quantity_kt": 471,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-05",
@@ -2890,19 +2914,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3463,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2024-05",
-      "year": 2024,
-      "month": 5,
-      "product_slug": "naphtha",
-      "product": "Naphtha",
-      "source_product": "Naphtha",
-      "unit": "'000 MT",
-      "quantity_kt": 1090,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-05",
@@ -2914,7 +2926,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1116,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-05",
@@ -2926,7 +2938,19 @@
       "unit": "'000 MT",
       "quantity_kt": 1723,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2024-05",
+      "year": 2024,
+      "month": 5,
+      "product_slug": "sko",
+      "product": "Superior Kerosene Oil",
+      "source_product": "SKO",
+      "unit": "'000 MT",
+      "quantity_kt": 30,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-06",
@@ -2938,7 +2962,7 @@
       "unit": "'000 MT",
       "quantity_kt": 707,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-06",
@@ -2950,7 +2974,7 @@
       "unit": "'000 MT",
       "quantity_kt": 744,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-06",
@@ -2962,31 +2986,19 @@
       "unit": "'000 MT",
       "quantity_kt": 575,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-06",
       "year": 2024,
       "month": 6,
-      "product_slug": "ldo",
-      "product": "Light Diesel Oil",
-      "source_product": "LDO",
+      "product_slug": "hsd",
+      "product": "High Speed Diesel",
+      "source_product": "HSD",
       "unit": "'000 MT",
-      "quantity_kt": 65,
+      "quantity_kt": 7982,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2024-06",
-      "year": 2024,
-      "month": 6,
-      "product_slug": "lpg",
-      "product": "Liquefied Petroleum Gas",
-      "source_product": "LPG",
-      "unit": "'000 MT",
-      "quantity_kt": 2320,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-06",
@@ -2998,7 +3010,19 @@
       "unit": "'000 MT",
       "quantity_kt": 436,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2024-06",
+      "year": 2024,
+      "month": 6,
+      "product_slug": "ms",
+      "product": "Motor Spirit",
+      "source_product": "MS",
+      "unit": "'000 MT",
+      "quantity_kt": 3296,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-06",
@@ -3010,7 +3034,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1014,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-06",
@@ -3022,19 +3046,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1230,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2024-06",
-      "year": 2024,
-      "month": 6,
-      "product_slug": "petcoke",
-      "product": "Petroleum Coke",
-      "source_product": "Petroleum coke",
-      "unit": "'000 MT",
-      "quantity_kt": 1532,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-06",
@@ -3046,7 +3058,7 @@
       "unit": "'000 MT",
       "quantity_kt": 36,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-07",
@@ -3058,19 +3070,31 @@
       "unit": "'000 MT",
       "quantity_kt": 727,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-07",
       "year": 2024,
       "month": 7,
-      "product_slug": "hsd",
-      "product": "High Speed Diesel",
-      "source_product": "HSD",
+      "product_slug": "bitumen",
+      "product": "Bitumen",
+      "source_product": "Bitumen",
       "unit": "'000 MT",
-      "quantity_kt": 7193,
+      "quantity_kt": 408,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2024-07",
+      "year": 2024,
+      "month": 7,
+      "product_slug": "fuel-oil",
+      "product": "Fuel Oil / LSHS",
+      "source_product": "FO & LSHS",
+      "unit": "'000 MT",
+      "quantity_kt": 509,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-07",
@@ -3082,7 +3106,7 @@
       "unit": "'000 MT",
       "quantity_kt": 61,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-07",
@@ -3094,7 +3118,7 @@
       "unit": "'000 MT",
       "quantity_kt": 318,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-07",
@@ -3106,7 +3130,19 @@
       "unit": "'000 MT",
       "quantity_kt": 3297,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2024-07",
+      "year": 2024,
+      "month": 7,
+      "product_slug": "naphtha",
+      "product": "Naphtha",
+      "source_product": "Naphtha",
+      "unit": "'000 MT",
+      "quantity_kt": 1224,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-07",
@@ -3118,7 +3154,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1446,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-07",
@@ -3130,7 +3166,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2368,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-07",
@@ -3142,7 +3178,7 @@
       "unit": "'000 MT",
       "quantity_kt": 41,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-08",
@@ -3154,7 +3190,7 @@
       "unit": "'000 MT",
       "quantity_kt": 286,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-08",
@@ -3166,7 +3202,7 @@
       "unit": "'000 MT",
       "quantity_kt": 498,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-08",
@@ -3178,7 +3214,7 @@
       "unit": "'000 MT",
       "quantity_kt": 6501,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-08",
@@ -3190,7 +3226,7 @@
       "unit": "'000 MT",
       "quantity_kt": 80,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-08",
@@ -3202,7 +3238,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2664,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-08",
@@ -3214,7 +3250,7 @@
       "unit": "'000 MT",
       "quantity_kt": 341,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-08",
@@ -3226,7 +3262,19 @@
       "unit": "'000 MT",
       "quantity_kt": 3360,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2024-08",
+      "year": 2024,
+      "month": 8,
+      "product_slug": "naphtha",
+      "product": "Naphtha",
+      "source_product": "Naphtha",
+      "unit": "'000 MT",
+      "quantity_kt": 1156,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-08",
@@ -3238,7 +3286,7 @@
       "unit": "'000 MT",
       "quantity_kt": 884,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-08",
@@ -3250,19 +3298,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1725,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2024-08",
-      "year": 2024,
-      "month": 8,
-      "product_slug": "sko",
-      "product": "Superior Kerosene Oil",
-      "source_product": "SKO",
-      "unit": "'000 MT",
-      "quantity_kt": 35,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-09",
@@ -3274,19 +3310,7 @@
       "unit": "'000 MT",
       "quantity_kt": 726,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2024-09",
-      "year": 2024,
-      "month": 9,
-      "product_slug": "bitumen",
-      "product": "Bitumen",
-      "source_product": "Bitumen",
-      "unit": "'000 MT",
-      "quantity_kt": 416,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-09",
@@ -3298,7 +3322,7 @@
       "unit": "'000 MT",
       "quantity_kt": 561,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-09",
@@ -3310,7 +3334,19 @@
       "unit": "'000 MT",
       "quantity_kt": 6369,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2024-09",
+      "year": 2024,
+      "month": 9,
+      "product_slug": "ldo",
+      "product": "Light Diesel Oil",
+      "source_product": "LDO",
+      "unit": "'000 MT",
+      "quantity_kt": 71,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-09",
@@ -3322,7 +3358,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2610,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-09",
@@ -3334,7 +3370,19 @@
       "unit": "'000 MT",
       "quantity_kt": 382,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2024-09",
+      "year": 2024,
+      "month": 9,
+      "product_slug": "ms",
+      "product": "Motor Spirit",
+      "source_product": "MS",
+      "unit": "'000 MT",
+      "quantity_kt": 3149,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-09",
@@ -3346,7 +3394,19 @@
       "unit": "'000 MT",
       "quantity_kt": 1018,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2024-09",
+      "year": 2024,
+      "month": 9,
+      "product_slug": "others",
+      "product": "Others",
+      "source_product": "Others",
+      "unit": "'000 MT",
+      "quantity_kt": 859,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-09",
@@ -3358,7 +3418,19 @@
       "unit": "'000 MT",
       "quantity_kt": 1213,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2024-09",
+      "year": 2024,
+      "month": 9,
+      "product_slug": "sko",
+      "product": "Superior Kerosene Oil",
+      "source_product": "SKO",
+      "unit": "'000 MT",
+      "quantity_kt": 36,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-10",
@@ -3370,7 +3442,7 @@
       "unit": "'000 MT",
       "quantity_kt": 757,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-10",
@@ -3382,7 +3454,7 @@
       "unit": "'000 MT",
       "quantity_kt": 638,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-10",
@@ -3394,7 +3466,7 @@
       "unit": "'000 MT",
       "quantity_kt": 631,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-10",
@@ -3406,7 +3478,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7645,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-10",
@@ -3418,7 +3490,7 @@
       "unit": "'000 MT",
       "quantity_kt": 69,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-10",
@@ -3430,7 +3502,31 @@
       "unit": "'000 MT",
       "quantity_kt": 2721,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2024-10",
+      "year": 2024,
+      "month": 10,
+      "product_slug": "lubricants",
+      "product": "Lubricants & Greases",
+      "source_product": "Lubricants & Greases",
+      "unit": "'000 MT",
+      "quantity_kt": 346,
+      "provisional": false,
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2024-10",
+      "year": 2024,
+      "month": 10,
+      "product_slug": "ms",
+      "product": "Motor Spirit",
+      "source_product": "MS",
+      "unit": "'000 MT",
+      "quantity_kt": 3412,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-10",
@@ -3442,7 +3538,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1164,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-10",
@@ -3454,7 +3550,7 @@
       "unit": "'000 MT",
       "quantity_kt": 803,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-10",
@@ -3466,19 +3562,31 @@
       "unit": "'000 MT",
       "quantity_kt": 2035,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2024-10",
+      "year": 2024,
+      "month": 10,
+      "product_slug": "sko",
+      "product": "Superior Kerosene Oil",
+      "source_product": "SKO",
+      "unit": "'000 MT",
+      "quantity_kt": 33,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-11",
       "year": 2024,
       "month": 11,
-      "product_slug": "atf",
-      "product": "Aviation Turbine Fuel",
-      "source_product": "ATF",
+      "product_slug": "bitumen",
+      "product": "Bitumen",
+      "source_product": "Bitumen",
       "unit": "'000 MT",
-      "quantity_kt": 748,
+      "quantity_kt": 708,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-11",
@@ -3490,19 +3598,7 @@
       "unit": "'000 MT",
       "quantity_kt": 505,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2024-11",
-      "year": 2024,
-      "month": 11,
-      "product_slug": "hsd",
-      "product": "High Speed Diesel",
-      "source_product": "HSD",
-      "unit": "'000 MT",
-      "quantity_kt": 8166,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-11",
@@ -3514,7 +3610,7 @@
       "unit": "'000 MT",
       "quantity_kt": 80,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-11",
@@ -3526,7 +3622,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2665,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-11",
@@ -3538,19 +3634,7 @@
       "unit": "'000 MT",
       "quantity_kt": 351,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2024-11",
-      "year": 2024,
-      "month": 11,
-      "product_slug": "ms",
-      "product": "Motor Spirit",
-      "source_product": "MS",
-      "unit": "'000 MT",
-      "quantity_kt": 3428,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-11",
@@ -3562,7 +3646,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1098,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-11",
@@ -3574,7 +3658,7 @@
       "unit": "'000 MT",
       "quantity_kt": 813,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-11",
@@ -3586,7 +3670,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2057,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-11",
@@ -3598,7 +3682,7 @@
       "unit": "'000 MT",
       "quantity_kt": 36,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-12",
@@ -3610,19 +3694,7 @@
       "unit": "'000 MT",
       "quantity_kt": 782,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2024-12",
-      "year": 2024,
-      "month": 12,
-      "product_slug": "bitumen",
-      "product": "Bitumen",
-      "source_product": "Bitumen",
-      "unit": "'000 MT",
-      "quantity_kt": 771,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-12",
@@ -3634,7 +3706,7 @@
       "unit": "'000 MT",
       "quantity_kt": 560,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-12",
@@ -3646,7 +3718,7 @@
       "unit": "'000 MT",
       "quantity_kt": 8054,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-12",
@@ -3658,7 +3730,7 @@
       "unit": "'000 MT",
       "quantity_kt": 70,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-12",
@@ -3670,7 +3742,19 @@
       "unit": "'000 MT",
       "quantity_kt": 2772,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2024-12",
+      "year": 2024,
+      "month": 12,
+      "product_slug": "lubricants",
+      "product": "Lubricants & Greases",
+      "source_product": "Lubricants & Greases",
+      "unit": "'000 MT",
+      "quantity_kt": 362,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-12",
@@ -3682,43 +3766,31 @@
       "unit": "'000 MT",
       "quantity_kt": 3320,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-12",
       "year": 2024,
       "month": 12,
-      "product_slug": "naphtha",
-      "product": "Naphtha",
-      "source_product": "Naphtha",
+      "product_slug": "others",
+      "product": "Others",
+      "source_product": "Others",
       "unit": "'000 MT",
-      "quantity_kt": 1010,
+      "quantity_kt": 964,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2024-12",
       "year": 2024,
       "month": 12,
-      "product_slug": "petcoke",
-      "product": "Petroleum Coke",
-      "source_product": "Petroleum coke",
+      "product_slug": "sko",
+      "product": "Superior Kerosene Oil",
+      "source_product": "SKO",
       "unit": "'000 MT",
-      "quantity_kt": 1954,
+      "quantity_kt": 35,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2025-01",
-      "year": 2025,
-      "month": 1,
-      "product_slug": "atf",
-      "product": "Aviation Turbine Fuel",
-      "source_product": "ATF",
-      "unit": "'000 MT",
-      "quantity_kt": 784,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-01",
@@ -3730,7 +3802,19 @@
       "unit": "'000 MT",
       "quantity_kt": 823,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2025-01",
+      "year": 2025,
+      "month": 1,
+      "product_slug": "fuel-oil",
+      "product": "Fuel Oil / LSHS",
+      "source_product": "FO & LSHS",
+      "unit": "'000 MT",
+      "quantity_kt": 549,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-01",
@@ -3742,7 +3826,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7738,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-01",
@@ -3754,19 +3838,19 @@
       "unit": "'000 MT",
       "quantity_kt": 2835,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-01",
       "year": 2025,
       "month": 1,
-      "product_slug": "lubricants",
-      "product": "Lubricants & Greases",
-      "source_product": "Lubricants & Greases",
+      "product_slug": "ms",
+      "product": "Motor Spirit",
+      "source_product": "MS",
       "unit": "'000 MT",
-      "quantity_kt": 406,
+      "quantity_kt": 3308,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-01",
@@ -3778,19 +3862,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1090,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2025-01",
-      "year": 2025,
-      "month": 1,
-      "product_slug": "others",
-      "product": "Others",
-      "source_product": "Others",
-      "unit": "'000 MT",
-      "quantity_kt": 910,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-01",
@@ -3802,7 +3874,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1985,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-01",
@@ -3814,7 +3886,19 @@
       "unit": "'000 MT",
       "quantity_kt": 35,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2025-02",
+      "year": 2025,
+      "month": 2,
+      "product_slug": "atf",
+      "product": "Aviation Turbine Fuel",
+      "source_product": "ATF",
+      "unit": "'000 MT",
+      "quantity_kt": 735,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-02",
@@ -3826,7 +3910,7 @@
       "unit": "'000 MT",
       "quantity_kt": 919,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-02",
@@ -3838,7 +3922,7 @@
       "unit": "'000 MT",
       "quantity_kt": 463,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-02",
@@ -3850,7 +3934,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7346,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-02",
@@ -3862,7 +3946,7 @@
       "unit": "'000 MT",
       "quantity_kt": 62,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-02",
@@ -3874,7 +3958,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2583,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-02",
@@ -3886,7 +3970,7 @@
       "unit": "'000 MT",
       "quantity_kt": 302,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-02",
@@ -3898,7 +3982,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3174,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-02",
@@ -3910,7 +3994,7 @@
       "unit": "'000 MT",
       "quantity_kt": 921,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-02",
@@ -3922,7 +4006,19 @@
       "unit": "'000 MT",
       "quantity_kt": 745,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2025-02",
+      "year": 2025,
+      "month": 2,
+      "product_slug": "petcoke",
+      "product": "Petroleum Coke",
+      "source_product": "Petroleum coke",
+      "unit": "'000 MT",
+      "quantity_kt": 2039,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-02",
@@ -3934,7 +4030,7 @@
       "unit": "'000 MT",
       "quantity_kt": 32,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-03",
@@ -3946,19 +4042,19 @@
       "unit": "'000 MT",
       "quantity_kt": 801,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-03",
       "year": 2025,
       "month": 3,
-      "product_slug": "fuel-oil",
-      "product": "Fuel Oil / LSHS",
-      "source_product": "FO & LSHS",
+      "product_slug": "bitumen",
+      "product": "Bitumen",
+      "source_product": "Bitumen",
       "unit": "'000 MT",
-      "quantity_kt": 493,
+      "quantity_kt": 1093,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-03",
@@ -3970,7 +4066,19 @@
       "unit": "'000 MT",
       "quantity_kt": 8075,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2025-03",
+      "year": 2025,
+      "month": 3,
+      "product_slug": "ldo",
+      "product": "Light Diesel Oil",
+      "source_product": "LDO",
+      "unit": "'000 MT",
+      "quantity_kt": 91,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-03",
@@ -3982,7 +4090,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2729,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-03",
@@ -3994,7 +4102,7 @@
       "unit": "'000 MT",
       "quantity_kt": 491,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-03",
@@ -4006,7 +4114,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3512,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-03",
@@ -4018,7 +4126,31 @@
       "unit": "'000 MT",
       "quantity_kt": 1026,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2025-03",
+      "year": 2025,
+      "month": 3,
+      "product_slug": "others",
+      "product": "Others",
+      "source_product": "Others",
+      "unit": "'000 MT",
+      "quantity_kt": 793,
+      "provisional": false,
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2025-03",
+      "year": 2025,
+      "month": 3,
+      "product_slug": "petcoke",
+      "product": "Petroleum Coke",
+      "source_product": "Petroleum coke",
+      "unit": "'000 MT",
+      "quantity_kt": 1566,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-03",
@@ -4030,7 +4162,7 @@
       "unit": "'000 MT",
       "quantity_kt": 33,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-04",
@@ -4042,7 +4174,7 @@
       "unit": "'000 MT",
       "quantity_kt": 771.7,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-04",
@@ -4054,19 +4186,19 @@
       "unit": "'000 MT",
       "quantity_kt": 862.28,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-04",
       "year": 2025,
       "month": 4,
-      "product_slug": "fuel-oil",
-      "product": "Fuel Oil / LSHS",
-      "source_product": "FO & LSHS",
+      "product_slug": "hsd",
+      "product": "High Speed Diesel",
+      "source_product": "HSD",
       "unit": "'000 MT",
-      "quantity_kt": 494.45,
+      "quantity_kt": 8261.09,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-04",
@@ -4078,7 +4210,43 @@
       "unit": "'000 MT",
       "quantity_kt": 85.54,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2025-04",
+      "year": 2025,
+      "month": 4,
+      "product_slug": "lpg",
+      "product": "Liquefied Petroleum Gas",
+      "source_product": "LPG",
+      "unit": "'000 MT",
+      "quantity_kt": 2544.53,
+      "provisional": false,
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2025-04",
+      "year": 2025,
+      "month": 4,
+      "product_slug": "naphtha",
+      "product": "Naphtha",
+      "source_product": "Naphtha",
+      "unit": "'000 MT",
+      "quantity_kt": 935.33,
+      "provisional": false,
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2025-04",
+      "year": 2025,
+      "month": 4,
+      "product_slug": "others",
+      "product": "Others",
+      "source_product": "Others",
+      "unit": "'000 MT",
+      "quantity_kt": 837.28,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-04",
@@ -4090,7 +4258,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1561.59,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-04",
@@ -4102,7 +4270,7 @@
       "unit": "'000 MT",
       "quantity_kt": 25.76,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-05",
@@ -4114,19 +4282,7 @@
       "unit": "'000 MT",
       "quantity_kt": 775.95,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2025-05",
-      "year": 2025,
-      "month": 5,
-      "product_slug": "fuel-oil",
-      "product": "Fuel Oil / LSHS",
-      "source_product": "FO & LSHS",
-      "unit": "'000 MT",
-      "quantity_kt": 504.21,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-05",
@@ -4138,7 +4294,7 @@
       "unit": "'000 MT",
       "quantity_kt": 8592.07,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-05",
@@ -4150,7 +4306,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2681.8,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-05",
@@ -4162,7 +4318,7 @@
       "unit": "'000 MT",
       "quantity_kt": 363.72,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-05",
@@ -4174,7 +4330,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3782.14,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-05",
@@ -4186,7 +4342,19 @@
       "unit": "'000 MT",
       "quantity_kt": 944.78,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2025-05",
+      "year": 2025,
+      "month": 5,
+      "product_slug": "others",
+      "product": "Others",
+      "source_product": "Others",
+      "unit": "'000 MT",
+      "quantity_kt": 874.27,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-05",
@@ -4198,7 +4366,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1810.24,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-05",
@@ -4210,7 +4378,7 @@
       "unit": "'000 MT",
       "quantity_kt": 38.68,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-06",
@@ -4222,7 +4390,7 @@
       "unit": "'000 MT",
       "quantity_kt": 730.26,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-06",
@@ -4234,7 +4402,19 @@
       "unit": "'000 MT",
       "quantity_kt": 698.89,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2025-06",
+      "year": 2025,
+      "month": 6,
+      "product_slug": "fuel-oil",
+      "product": "Fuel Oil / LSHS",
+      "source_product": "FO & LSHS",
+      "unit": "'000 MT",
+      "quantity_kt": 497.63,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-06",
@@ -4246,19 +4426,7 @@
       "unit": "'000 MT",
       "quantity_kt": 8105.41,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2025-06",
-      "year": 2025,
-      "month": 6,
-      "product_slug": "ldo",
-      "product": "Light Diesel Oil",
-      "source_product": "LDO",
-      "unit": "'000 MT",
-      "quantity_kt": 86.37,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-06",
@@ -4270,7 +4438,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2554.16,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-06",
@@ -4282,7 +4450,7 @@
       "unit": "'000 MT",
       "quantity_kt": 392.75,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-06",
@@ -4294,7 +4462,19 @@
       "unit": "'000 MT",
       "quantity_kt": 3521.86,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2025-06",
+      "year": 2025,
+      "month": 6,
+      "product_slug": "naphtha",
+      "product": "Naphtha",
+      "source_product": "Naphtha",
+      "unit": "'000 MT",
+      "quantity_kt": 984.01,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-06",
@@ -4306,7 +4486,7 @@
       "unit": "'000 MT",
       "quantity_kt": 925.84,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-06",
@@ -4318,7 +4498,19 @@
       "unit": "'000 MT",
       "quantity_kt": 1503.83,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2025-06",
+      "year": 2025,
+      "month": 6,
+      "product_slug": "sko",
+      "product": "Superior Kerosene Oil",
+      "source_product": "SKO",
+      "unit": "'000 MT",
+      "quantity_kt": 40.93,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-07",
@@ -4330,7 +4522,7 @@
       "unit": "'000 MT",
       "quantity_kt": 709.68,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-07",
@@ -4342,7 +4534,7 @@
       "unit": "'000 MT",
       "quantity_kt": 425.73,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-07",
@@ -4354,19 +4546,7 @@
       "unit": "'000 MT",
       "quantity_kt": 488.76,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2025-07",
-      "year": 2025,
-      "month": 7,
-      "product_slug": "hsd",
-      "product": "High Speed Diesel",
-      "source_product": "HSD",
-      "unit": "'000 MT",
-      "quantity_kt": 7356.26,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-07",
@@ -4378,7 +4558,7 @@
       "unit": "'000 MT",
       "quantity_kt": 85.98,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-07",
@@ -4390,7 +4570,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2809.64,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-07",
@@ -4402,7 +4582,7 @@
       "unit": "'000 MT",
       "quantity_kt": 393.36,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-07",
@@ -4414,31 +4594,31 @@
       "unit": "'000 MT",
       "quantity_kt": 3492.73,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-07",
       "year": 2025,
       "month": 7,
-      "product_slug": "naphtha",
-      "product": "Naphtha",
-      "source_product": "Naphtha",
+      "product_slug": "others",
+      "product": "Others",
+      "source_product": "Others",
       "unit": "'000 MT",
-      "quantity_kt": 961.77,
+      "quantity_kt": 874.12,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-07",
       "year": 2025,
       "month": 7,
-      "product_slug": "sko",
-      "product": "Superior Kerosene Oil",
-      "source_product": "SKO",
+      "product_slug": "petcoke",
+      "product": "Petroleum Coke",
+      "source_product": "Petroleum coke",
       "unit": "'000 MT",
-      "quantity_kt": 36.24,
+      "quantity_kt": 1720.09,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-08",
@@ -4450,7 +4630,7 @@
       "unit": "'000 MT",
       "quantity_kt": 710.4,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-08",
@@ -4462,7 +4642,7 @@
       "unit": "'000 MT",
       "quantity_kt": 368.72,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-08",
@@ -4474,7 +4654,7 @@
       "unit": "'000 MT",
       "quantity_kt": 500.79,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-08",
@@ -4486,7 +4666,7 @@
       "unit": "'000 MT",
       "quantity_kt": 6576.6,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-08",
@@ -4498,7 +4678,19 @@
       "unit": "'000 MT",
       "quantity_kt": 80.35,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2025-08",
+      "year": 2025,
+      "month": 8,
+      "product_slug": "lpg",
+      "product": "Liquefied Petroleum Gas",
+      "source_product": "LPG",
+      "unit": "'000 MT",
+      "quantity_kt": 2833.09,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-08",
@@ -4510,7 +4702,7 @@
       "unit": "'000 MT",
       "quantity_kt": 372.5,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-08",
@@ -4522,19 +4714,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3544.34,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2025-08",
-      "year": 2025,
-      "month": 8,
-      "product_slug": "naphtha",
-      "product": "Naphtha",
-      "source_product": "Naphtha",
-      "unit": "'000 MT",
-      "quantity_kt": 1065.45,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-08",
@@ -4546,7 +4726,19 @@
       "unit": "'000 MT",
       "quantity_kt": 817.63,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2025-08",
+      "year": 2025,
+      "month": 8,
+      "product_slug": "petcoke",
+      "product": "Petroleum Coke",
+      "source_product": "Petroleum coke",
+      "unit": "'000 MT",
+      "quantity_kt": 2238.79,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-08",
@@ -4558,7 +4750,19 @@
       "unit": "'000 MT",
       "quantity_kt": 34.26,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2025-09",
+      "year": 2025,
+      "month": 9,
+      "product_slug": "atf",
+      "product": "Aviation Turbine Fuel",
+      "source_product": "ATF",
+      "unit": "'000 MT",
+      "quantity_kt": 720.01,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-09",
@@ -4570,7 +4774,7 @@
       "unit": "'000 MT",
       "quantity_kt": 506.8,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-09",
@@ -4582,7 +4786,19 @@
       "unit": "'000 MT",
       "quantity_kt": 6786.12,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2025-09",
+      "year": 2025,
+      "month": 9,
+      "product_slug": "ldo",
+      "product": "Light Diesel Oil",
+      "source_product": "LDO",
+      "unit": "'000 MT",
+      "quantity_kt": 89.69,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-09",
@@ -4594,7 +4810,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2794.34,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-09",
@@ -4606,7 +4822,7 @@
       "unit": "'000 MT",
       "quantity_kt": 461.45,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-09",
@@ -4618,7 +4834,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3398.96,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-09",
@@ -4630,7 +4846,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1009.59,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-09",
@@ -4642,7 +4858,7 @@
       "unit": "'000 MT",
       "quantity_kt": 807.09,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-09",
@@ -4654,19 +4870,7 @@
       "unit": "'000 MT",
       "quantity_kt": 36.56,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2025-10",
-      "year": 2025,
-      "month": 10,
-      "product_slug": "atf",
-      "product": "Aviation Turbine Fuel",
-      "source_product": "ATF",
-      "unit": "'000 MT",
-      "quantity_kt": 772.64,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-10",
@@ -4678,7 +4882,7 @@
       "unit": "'000 MT",
       "quantity_kt": 603.81,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-10",
@@ -4690,7 +4894,7 @@
       "unit": "'000 MT",
       "quantity_kt": 566.12,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-10",
@@ -4702,7 +4906,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7620.32,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-10",
@@ -4714,7 +4918,7 @@
       "unit": "'000 MT",
       "quantity_kt": 75.48,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-10",
@@ -4726,31 +4930,19 @@
       "unit": "'000 MT",
       "quantity_kt": 2870.98,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-10",
       "year": 2025,
       "month": 10,
-      "product_slug": "ms",
-      "product": "Motor Spirit",
-      "source_product": "MS",
+      "product_slug": "lubricants",
+      "product": "Lubricants & Greases",
+      "source_product": "Lubricants & Greases",
       "unit": "'000 MT",
-      "quantity_kt": 3665.23,
+      "quantity_kt": 414.8,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2025-10",
-      "year": 2025,
-      "month": 10,
-      "product_slug": "naphtha",
-      "product": "Naphtha",
-      "source_product": "Naphtha",
-      "unit": "'000 MT",
-      "quantity_kt": 924.15,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-10",
@@ -4762,7 +4954,7 @@
       "unit": "'000 MT",
       "quantity_kt": 827.4,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-10",
@@ -4774,7 +4966,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1567.38,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-10",
@@ -4786,7 +4978,7 @@
       "unit": "'000 MT",
       "quantity_kt": 43.19,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-11",
@@ -4798,7 +4990,7 @@
       "unit": "'000 MT",
       "quantity_kt": 788.18,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-11",
@@ -4810,7 +5002,7 @@
       "unit": "'000 MT",
       "quantity_kt": 884.17,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-11",
@@ -4822,7 +5014,7 @@
       "unit": "'000 MT",
       "quantity_kt": 544.83,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-11",
@@ -4834,19 +5026,7 @@
       "unit": "'000 MT",
       "quantity_kt": 87.83,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2025-11",
-      "year": 2025,
-      "month": 11,
-      "product_slug": "lpg",
-      "product": "Liquefied Petroleum Gas",
-      "source_product": "LPG",
-      "unit": "'000 MT",
-      "quantity_kt": 2842.67,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-11",
@@ -4858,7 +5038,19 @@
       "unit": "'000 MT",
       "quantity_kt": 3517.06,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2025-11",
+      "year": 2025,
+      "month": 11,
+      "product_slug": "naphtha",
+      "product": "Naphtha",
+      "source_product": "Naphtha",
+      "unit": "'000 MT",
+      "quantity_kt": 917.53,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-11",
@@ -4870,7 +5062,7 @@
       "unit": "'000 MT",
       "quantity_kt": 869.26,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-11",
@@ -4882,7 +5074,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1329.89,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-11",
@@ -4894,7 +5086,7 @@
       "unit": "'000 MT",
       "quantity_kt": 42.91,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-12",
@@ -4906,7 +5098,7 @@
       "unit": "'000 MT",
       "quantity_kt": 784.01,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-12",
@@ -4918,7 +5110,7 @@
       "unit": "'000 MT",
       "quantity_kt": 873.34,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-12",
@@ -4930,7 +5122,7 @@
       "unit": "'000 MT",
       "quantity_kt": 550.19,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-12",
@@ -4942,7 +5134,7 @@
       "unit": "'000 MT",
       "quantity_kt": 8469.87,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-12",
@@ -4954,7 +5146,7 @@
       "unit": "'000 MT",
       "quantity_kt": 76.32,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-12",
@@ -4966,7 +5158,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3067.36,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-12",
@@ -4978,7 +5170,7 @@
       "unit": "'000 MT",
       "quantity_kt": 450.89,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-12",
@@ -4990,7 +5182,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3555.34,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2025-12",
@@ -5002,7 +5194,43 @@
       "unit": "'000 MT",
       "quantity_kt": 986.38,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2025-12",
+      "year": 2025,
+      "month": 12,
+      "product_slug": "others",
+      "product": "Others",
+      "source_product": "Others",
+      "unit": "'000 MT",
+      "quantity_kt": 963.96,
+      "provisional": false,
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2025-12",
+      "year": 2025,
+      "month": 12,
+      "product_slug": "petcoke",
+      "product": "Petroleum Coke",
+      "source_product": "Petroleum coke",
+      "unit": "'000 MT",
+      "quantity_kt": 1774.44,
+      "provisional": false,
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2025-12",
+      "year": 2025,
+      "month": 12,
+      "product_slug": "sko",
+      "product": "Superior Kerosene Oil",
+      "source_product": "SKO",
+      "unit": "'000 MT",
+      "quantity_kt": 41.56,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-01",
@@ -5014,7 +5242,7 @@
       "unit": "'000 MT",
       "quantity_kt": 827.49,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-01",
@@ -5026,7 +5254,7 @@
       "unit": "'000 MT",
       "quantity_kt": 822.47,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-01",
@@ -5038,7 +5266,7 @@
       "unit": "'000 MT",
       "quantity_kt": 547.53,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-01",
@@ -5050,7 +5278,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7992.68,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-01",
@@ -5062,7 +5290,7 @@
       "unit": "'000 MT",
       "quantity_kt": 83.12,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-01",
@@ -5074,7 +5302,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3011.72,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-01",
@@ -5086,7 +5314,7 @@
       "unit": "'000 MT",
       "quantity_kt": 370.66,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-01",
@@ -5098,7 +5326,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3510.6,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-01",
@@ -5110,7 +5338,19 @@
       "unit": "'000 MT",
       "quantity_kt": 1057.33,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2026-01",
+      "year": 2026,
+      "month": 1,
+      "product_slug": "others",
+      "product": "Others",
+      "source_product": "Others",
+      "unit": "'000 MT",
+      "quantity_kt": 953.09,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-01",
@@ -5122,19 +5362,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1390.56,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2026-01",
-      "year": 2026,
-      "month": 1,
-      "product_slug": "sko",
-      "product": "Superior Kerosene Oil",
-      "source_product": "SKO",
-      "unit": "'000 MT",
-      "quantity_kt": 37.62,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-02",
@@ -5146,7 +5374,19 @@
       "unit": "'000 MT",
       "quantity_kt": 764.22,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2026-02",
+      "year": 2026,
+      "month": 2,
+      "product_slug": "bitumen",
+      "product": "Bitumen",
+      "source_product": "Bitumen",
+      "unit": "'000 MT",
+      "quantity_kt": 908.52,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-02",
@@ -5158,19 +5398,19 @@
       "unit": "'000 MT",
       "quantity_kt": 513.6,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-02",
       "year": 2026,
       "month": 2,
-      "product_slug": "hsd",
-      "product": "High Speed Diesel",
-      "source_product": "HSD",
+      "product_slug": "ldo",
+      "product": "Light Diesel Oil",
+      "source_product": "LDO",
       "unit": "'000 MT",
-      "quantity_kt": 7664.67,
+      "quantity_kt": 82.17,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-02",
@@ -5182,7 +5422,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2800.98,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-02",
@@ -5194,19 +5434,7 @@
       "unit": "'000 MT",
       "quantity_kt": 443.68,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2026-02",
-      "year": 2026,
-      "month": 2,
-      "product_slug": "ms",
-      "product": "Motor Spirit",
-      "source_product": "MS",
-      "unit": "'000 MT",
-      "quantity_kt": 3368.95,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-02",
@@ -5218,7 +5446,7 @@
       "unit": "'000 MT",
       "quantity_kt": 991.29,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-02",
@@ -5230,7 +5458,7 @@
       "unit": "'000 MT",
       "quantity_kt": 851.71,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-02",
@@ -5242,7 +5470,7 @@
       "unit": "'000 MT",
       "quantity_kt": 943.42,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-02",
@@ -5254,7 +5482,7 @@
       "unit": "'000 MT",
       "quantity_kt": 37.9,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-03",
@@ -5266,7 +5494,7 @@
       "unit": "'000 MT",
       "quantity_kt": 806.84,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-03",
@@ -5278,7 +5506,7 @@
       "unit": "'000 MT",
       "quantity_kt": 885.67,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-03",
@@ -5290,7 +5518,7 @@
       "unit": "'000 MT",
       "quantity_kt": 643.07,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-03",
@@ -5302,7 +5530,19 @@
       "unit": "'000 MT",
       "quantity_kt": 8725.99,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2026-03",
+      "year": 2026,
+      "month": 3,
+      "product_slug": "ldo",
+      "product": "Light Diesel Oil",
+      "source_product": "LDO",
+      "unit": "'000 MT",
+      "quantity_kt": 95.28,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-03",
@@ -5314,7 +5554,7 @@
       "unit": "'000 MT",
       "quantity_kt": 497.9,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-03",
@@ -5326,19 +5566,19 @@
       "unit": "'000 MT",
       "quantity_kt": 3779.51,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-03",
       "year": 2026,
       "month": 3,
-      "product_slug": "others",
-      "product": "Others",
-      "source_product": "Others",
+      "product_slug": "naphtha",
+      "product": "Naphtha",
+      "source_product": "Naphtha",
       "unit": "'000 MT",
-      "quantity_kt": 753.93,
+      "quantity_kt": 948.14,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-03",
@@ -5350,7 +5590,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1065.34,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-03",
@@ -5362,7 +5602,7 @@
       "unit": "'000 MT",
       "quantity_kt": 44.02,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-04",
@@ -5374,7 +5614,7 @@
       "unit": "'000 MT",
       "quantity_kt": 771.18,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-04",
@@ -5386,19 +5626,7 @@
       "unit": "'000 MT",
       "quantity_kt": 412.22,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2026-04",
-      "year": 2026,
-      "month": 4,
-      "product_slug": "fuel-oil",
-      "product": "Fuel Oil / LSHS",
-      "source_product": "FO & LSHS",
-      "unit": "'000 MT",
-      "quantity_kt": 480.84,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-04",
@@ -5410,7 +5638,7 @@
       "unit": "'000 MT",
       "quantity_kt": 8329.8,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-04",
@@ -5422,7 +5650,7 @@
       "unit": "'000 MT",
       "quantity_kt": 45.31,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-04",
@@ -5434,7 +5662,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2191.81,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-04",
@@ -5446,7 +5674,7 @@
       "unit": "'000 MT",
       "quantity_kt": 361.58,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-04",
@@ -5458,7 +5686,31 @@
       "unit": "'000 MT",
       "quantity_kt": 3684.24,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2026-04",
+      "year": 2026,
+      "month": 4,
+      "product_slug": "naphtha",
+      "product": "Naphtha",
+      "source_product": "Naphtha",
+      "unit": "'000 MT",
+      "quantity_kt": 726.95,
+      "provisional": false,
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2026-04",
+      "year": 2026,
+      "month": 4,
+      "product_slug": "others",
+      "product": "Others",
+      "source_product": "Others",
+      "unit": "'000 MT",
+      "quantity_kt": 556.27,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-04",
@@ -5470,7 +5722,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1331.53,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-04",
@@ -5482,7 +5734,7 @@
       "unit": "'000 MT",
       "quantity_kt": 28.25,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-05",
@@ -5494,7 +5746,7 @@
       "unit": "'000 MT",
       "quantity_kt": 783.44,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-05",
@@ -5506,19 +5758,7 @@
       "unit": "'000 MT",
       "quantity_kt": 410.28,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2026-05",
-      "year": 2026,
-      "month": 5,
-      "product_slug": "fuel-oil",
-      "product": "Fuel Oil / LSHS",
-      "source_product": "FO & LSHS",
-      "unit": "'000 MT",
-      "quantity_kt": 610.06,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-05",
@@ -5530,19 +5770,31 @@
       "unit": "'000 MT",
       "quantity_kt": 8725.29,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-05",
       "year": 2026,
       "month": 5,
-      "product_slug": "ldo",
-      "product": "Light Diesel Oil",
-      "source_product": "LDO",
+      "product_slug": "lpg",
+      "product": "Liquefied Petroleum Gas",
+      "source_product": "LPG",
       "unit": "'000 MT",
-      "quantity_kt": 46.54,
+      "quantity_kt": 2114.44,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2026-05",
+      "year": 2026,
+      "month": 5,
+      "product_slug": "lubricants",
+      "product": "Lubricants & Greases",
+      "source_product": "Lubricants & Greases",
+      "unit": "'000 MT",
+      "quantity_kt": 346.7,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-05",
@@ -5554,7 +5806,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3909.79,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-05",
@@ -5566,31 +5818,7 @@
       "unit": "'000 MT",
       "quantity_kt": 951.35,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2026-05",
-      "year": 2026,
-      "month": 5,
-      "product_slug": "others",
-      "product": "Others",
-      "source_product": "Others",
-      "unit": "'000 MT",
-      "quantity_kt": 624.82,
-      "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2026-05",
-      "year": 2026,
-      "month": 5,
-      "product_slug": "petcoke",
-      "product": "Petroleum Coke",
-      "source_product": "Petroleum coke",
-      "unit": "'000 MT",
-      "quantity_kt": 1023.38,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-05",
@@ -5602,7 +5830,7 @@
       "unit": "'000 MT",
       "quantity_kt": 31.79,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-06",
@@ -5614,7 +5842,7 @@
       "unit": "'000 MT",
       "quantity_kt": 729.77,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-06",
@@ -5626,7 +5854,7 @@
       "unit": "'000 MT",
       "quantity_kt": 453.01,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-06",
@@ -5638,7 +5866,7 @@
       "unit": "'000 MT",
       "quantity_kt": 484.71,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-06",
@@ -5650,7 +5878,7 @@
       "unit": "'000 MT",
       "quantity_kt": 8602.98,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-06",
@@ -5662,19 +5890,7 @@
       "unit": "'000 MT",
       "quantity_kt": 45.89,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2026-06",
-      "year": 2026,
-      "month": 6,
-      "product_slug": "lpg",
-      "product": "Liquefied Petroleum Gas",
-      "source_product": "LPG",
-      "unit": "'000 MT",
-      "quantity_kt": 2172.74,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-06",
@@ -5686,7 +5902,7 @@
       "unit": "'000 MT",
       "quantity_kt": 282.9,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-06",
@@ -5698,7 +5914,19 @@
       "unit": "'000 MT",
       "quantity_kt": 3784.21,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2026-06",
+      "year": 2026,
+      "month": 6,
+      "product_slug": "naphtha",
+      "product": "Naphtha",
+      "source_product": "Naphtha",
+      "unit": "'000 MT",
+      "quantity_kt": 829.91,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-06",
@@ -5710,7 +5938,19 @@
       "unit": "'000 MT",
       "quantity_kt": 546.63,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2026-06",
+      "year": 2026,
+      "month": 6,
+      "product_slug": "petcoke",
+      "product": "Petroleum Coke",
+      "source_product": "Petroleum coke",
+      "unit": "'000 MT",
+      "quantity_kt": 1223.65,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-06",
@@ -5722,19 +5962,7 @@
       "unit": "'000 MT",
       "quantity_kt": 32.76,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2026-07",
-      "year": 2026,
-      "month": 7,
-      "product_slug": "atf",
-      "product": "Aviation Turbine Fuel",
-      "source_product": "ATF",
-      "unit": "'000 MT",
-      "quantity_kt": 705.47,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-07",
@@ -5746,7 +5974,7 @@
       "unit": "'000 MT",
       "quantity_kt": 465.68,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-07",
@@ -5758,7 +5986,7 @@
       "unit": "'000 MT",
       "quantity_kt": 8093.12,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-07",
@@ -5770,7 +5998,7 @@
       "unit": "'000 MT",
       "quantity_kt": 65.92,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-07",
@@ -5782,7 +6010,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2336.83,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-07",
@@ -5794,7 +6022,7 @@
       "unit": "'000 MT",
       "quantity_kt": 358.76,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-07",
@@ -5806,7 +6034,19 @@
       "unit": "'000 MT",
       "quantity_kt": 3814.73,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2026-07",
+      "year": 2026,
+      "month": 7,
+      "product_slug": "naphtha",
+      "product": "Naphtha",
+      "source_product": "Naphtha",
+      "unit": "'000 MT",
+      "quantity_kt": 803.61,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-07",
@@ -5818,19 +6058,7 @@
       "unit": "'000 MT",
       "quantity_kt": 823.3,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2026-07",
-      "year": 2026,
-      "month": 7,
-      "product_slug": "petcoke",
-      "product": "Petroleum Coke",
-      "source_product": "Petroleum coke",
-      "unit": "'000 MT",
-      "quantity_kt": 1032.48,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-07",
@@ -5842,7 +6070,7 @@
       "unit": "'000 MT",
       "quantity_kt": 43.61,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-08",
@@ -5854,19 +6082,7 @@
       "unit": "'000 MT",
       "quantity_kt": 726.36,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2026-08",
-      "year": 2026,
-      "month": 8,
-      "product_slug": "bitumen",
-      "product": "Bitumen",
-      "source_product": "Bitumen",
-      "unit": "'000 MT",
-      "quantity_kt": 413.83,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-08",
@@ -5878,7 +6094,7 @@
       "unit": "'000 MT",
       "quantity_kt": 511.89,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-08",
@@ -5890,7 +6106,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7023.16,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-08",
@@ -5902,7 +6118,7 @@
       "unit": "'000 MT",
       "quantity_kt": 46.71,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-08",
@@ -5914,7 +6130,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2338.3,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-08",
@@ -5926,7 +6142,7 @@
       "unit": "'000 MT",
       "quantity_kt": 311.64,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-08",
@@ -5938,7 +6154,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3835.97,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-08",
@@ -5950,7 +6166,19 @@
       "unit": "'000 MT",
       "quantity_kt": 810.16,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2026-08",
+      "year": 2026,
+      "month": 8,
+      "product_slug": "others",
+      "product": "Others",
+      "source_product": "Others",
+      "unit": "'000 MT",
+      "quantity_kt": 801.19,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-08",
@@ -5962,7 +6190,19 @@
       "unit": "'000 MT",
       "quantity_kt": 1238.56,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2026-08",
+      "year": 2026,
+      "month": 8,
+      "product_slug": "sko",
+      "product": "Superior Kerosene Oil",
+      "source_product": "SKO",
+      "unit": "'000 MT",
+      "quantity_kt": 40.15,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-09",
@@ -5974,7 +6214,7 @@
       "unit": "'000 MT",
       "quantity_kt": 726.63,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-09",
@@ -5986,19 +6226,7 @@
       "unit": "'000 MT",
       "quantity_kt": 590.25,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2026-09",
-      "year": 2026,
-      "month": 9,
-      "product_slug": "fuel-oil",
-      "product": "Fuel Oil / LSHS",
-      "source_product": "FO & LSHS",
-      "unit": "'000 MT",
-      "quantity_kt": 552.73,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-09",
@@ -6010,7 +6238,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7163.61,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-09",
@@ -6022,19 +6250,7 @@
       "unit": "'000 MT",
       "quantity_kt": 68.58,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2026-09",
-      "year": 2026,
-      "month": 9,
-      "product_slug": "lubricants",
-      "product": "Lubricants & Greases",
-      "source_product": "Lubricants & Greases",
-      "unit": "'000 MT",
-      "quantity_kt": 432.32,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-09",
@@ -6046,7 +6262,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3669.38,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-09",
@@ -6058,7 +6274,19 @@
       "unit": "'000 MT",
       "quantity_kt": 693.42,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2026-09",
+      "year": 2026,
+      "month": 9,
+      "product_slug": "others",
+      "product": "Others",
+      "source_product": "Others",
+      "unit": "'000 MT",
+      "quantity_kt": 769.8,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-09",
@@ -6070,7 +6298,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1468.37,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-09",
@@ -6082,7 +6310,7 @@
       "unit": "'000 MT",
       "quantity_kt": 38.16,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-10",
@@ -6094,7 +6322,7 @@
       "unit": "'000 MT",
       "quantity_kt": 776.14,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-10",
@@ -6106,7 +6334,19 @@
       "unit": "'000 MT",
       "quantity_kt": 703.52,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2026-10",
+      "year": 2026,
+      "month": 10,
+      "product_slug": "fuel-oil",
+      "product": "Fuel Oil / LSHS",
+      "source_product": "FO & LSHS",
+      "unit": "'000 MT",
+      "quantity_kt": 602.49,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-10",
@@ -6118,7 +6358,7 @@
       "unit": "'000 MT",
       "quantity_kt": 8534.26,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-10",
@@ -6130,19 +6370,7 @@
       "unit": "'000 MT",
       "quantity_kt": 410.38,
       "provisional": false,
-      "updated_date": "2026-12-04"
-    },
-    {
-      "period": "2026-10",
-      "year": 2026,
-      "month": 10,
-      "product_slug": "ms",
-      "product": "Motor Spirit",
-      "source_product": "MS",
-      "unit": "'000 MT",
-      "quantity_kt": 3795.13,
-      "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-10",
@@ -6154,7 +6382,19 @@
       "unit": "'000 MT",
       "quantity_kt": 939.99,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
+    },
+    {
+      "period": "2026-10",
+      "year": 2026,
+      "month": 10,
+      "product_slug": "others",
+      "product": "Others",
+      "source_product": "Others",
+      "unit": "'000 MT",
+      "quantity_kt": 723.06,
+      "provisional": false,
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-10",
@@ -6166,7 +6406,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1400.28,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     },
     {
       "period": "2026-10",
@@ -6178,7 +6418,7 @@
       "unit": "'000 MT",
       "quantity_kt": 37.2,
       "provisional": false,
-      "updated_date": "2026-12-04"
+      "updated_date": "2026-12-05"
     }
   ]
 }

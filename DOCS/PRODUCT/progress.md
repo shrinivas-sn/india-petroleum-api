@@ -57,6 +57,9 @@
 - 2026-12-06 lock J6-L1, J3-1, J6-1, J2-1, J5-1, http-api/contract, web-ui/screen-states: Fix live-smoke glob isolation, docs-parity stats-service coverage, and StatisticsPage Final badge/control checks
 - 2026-12-06 build: resolved all 13 verify findings (`app.js` sanitized startup error & removed `/health` field, `stats-ingest.yml` `freshness` `contents: read`, `api.json`/`example-paths.mjs`/`PlaygroundPage` `lpg` production slug, `StatisticsPage` `.chart-controls`/`.segmented`, plain `Final` text, summary below table, race fix, slice count text, `StatusPage`/`DocsPage` copy, `503 STATS_UNAVAILABLE` parity) and QA isolated `ingest-live/`. Next: commit, `wf check --needed`, and re-review round 1.
 - 2026-12-06 verify: re-review round 1 at `9dcfe3a` returned `none found` across all 6 lenses; closed all `e731fb6` rows (`J3-1`, `J6-1`, `J5-1`, `web-ui/screen-states`); `npm run verify` (`227+114+18`, SEO `0/0`) and `real-data-gate.js` (`0` findings) pass; `wf next` -> `accept` (`owner_needed: true`). Next: owner result approval & release from `feat/petroleum-statistics`.
+- 2026-12-07 verify: all six lenses re-reviewed at 729a839 (third round, over the cap of 2, because STATUS asked for it after the merge of main): 0 blockers, 2 majors, 5 minors open in reviews.md.
+  Lead's answer to the majors, rows left open for the owner at Accept: identity.json matches the generator (`sync-identity.js --check` -> OK 1 projects, exit 0); the spec and menu links are removed on purpose (api-projects/CONVENTIONS.md, Footer and GEO rules).
+  Next: owner accepts the result; DATA_GOV_API_KEY secret still missing.
 
 ## Problems
 
@@ -87,3 +90,5 @@
 | 2026-12-06 | build | qa | standard | subagent (`wf-qa`, verify blockers/majors + relock 7 checks) | not reported | 2.0 |
 | 2026-12-06 | verify | reviewer (`security`, re-review) | deep | subagent (`wf-reviewer`) | not reported | 1.5 |
 | 2026-12-06 | verify | reviewer (`code`, `reliability`, `product`, `ai-look`, `owner`, re-review) | light | subagent (`wf-reviewer`) | not reported | 1.5 |
+| 2026-12-07 | verify | reviewer (`security`, re-review) | deep | subagent (sonnet; lens security and a v1 journey names a feature pack) | 70898 | 2.3 |
+| 2026-12-07 | verify | reviewer (`code`, `reliability`, `product`, `ai-look`, `owner`, re-review) | light | subagent (haiku; reasoning low and coding low) | 91239 | 3.5 |

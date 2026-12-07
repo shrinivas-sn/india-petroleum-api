@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-07T13:57:58.290Z",
-  "head": "729a8391184f592ac3cdddeaf43b2c2e6428c656",
+  "at": "2026-12-07T18:08:42.045Z",
+  "head": "b8b05bce5c54a8f6abbe08a8b4ab7d76982283b9",
   "dirty": false,
   "results": [
     {
@@ -169,7 +169,6 @@
     "base/dependencies",
     "base/errors-visible",
     "base/config-checked",
-    "base/data-restore",
     "base/rollback",
     "http-api/contract",
     "http-api/input-validation",

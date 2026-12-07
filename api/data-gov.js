@@ -3,10 +3,9 @@
 // public API: it needs INGEST_RELAY_SECRET, and it fetches only the three PPAC resources. The
 // data.gov.in key arrives in a header from the job and is not stored here.
 import { createHash, timingSafeEqual } from 'node:crypto';
-import { DEFAULT_BASE_URL, PPAC_RESOURCES } from '../ingest/stats-client.js';
+import { DEFAULT_BASE_URL, PAGE_LIMIT, PPAC_RESOURCES } from '../ingest/stats-client.js';
 
 const UPSTREAM_TIMEOUT_MS = 12000;
-const MAX_LIMIT = 1000;
 const RESOURCES = new Set(Object.values(PPAC_RESOURCES));
 
 const digest = (text) => createHash('sha256').update(text).digest();
@@ -36,8 +35,8 @@ export function createRelay({
     if (typeof resource !== 'string' || !RESOURCES.has(resource)) return refuse(400, 'INVALID_RESOURCE', 'Unknown resource.');
     const offset = wholeNumber(req.query.offset);
     const limit = wholeNumber(req.query.limit);
-    if (offset === null || limit === null || limit < 1 || limit > MAX_LIMIT) {
-      return refuse(400, 'INVALID_PAGE', `offset must be a whole number and limit 1 to ${MAX_LIMIT}.`);
+    if (offset === null || limit === null || limit < 1 || limit > PAGE_LIMIT) {
+      return refuse(400, 'INVALID_PAGE', `offset must be a whole number and limit 1 to ${PAGE_LIMIT}.`);
     }
 
     const url = new URL(`${DEFAULT_BASE_URL}/${resource}`);

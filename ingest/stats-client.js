@@ -10,6 +10,10 @@ export const PPAC_RESOURCES = {
   trade: '518e560e-7fa7-4f5b-8aed-3b90323ed965',
 };
 
+// More rows than any of the three tables has, so each comes in one request. data.gov.in does not keep
+// one row order between requests: on 2026-12-08 pages of 500 gave 524 to 538 of the 660 consumption rows.
+export const PAGE_LIMIT = 10000;
+
 export class StatsAuthError extends Error {
   constructor(message) {
     super(message);
@@ -143,7 +147,7 @@ export async function fetchResourcePage({
 export async function fetchAllResourceRecords({
   resourceId,
   apiKey = process.env.DATA_GOV_API_KEY,
-  limit = 500,
+  limit = PAGE_LIMIT,
   baseUrl = DEFAULT_BASE_URL,
   relayUrl = '',
   relaySecret = '',
@@ -214,6 +218,11 @@ export async function fetchAllResourceRecords({
       break;
     }
     offset += page.records.length;
+  }
+
+  const distinct = new Set(records.map((row) => JSON.stringify(row))).size;
+  if (distinct < total) {
+    throw new Error(`Incomplete data.gov.in resource ${resourceId}: ${distinct} of ${total} rows`);
   }
 
   return {

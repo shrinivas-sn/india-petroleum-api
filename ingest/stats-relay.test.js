@@ -53,7 +53,7 @@ test('the relay fetches only the three PPAC resources with a bounded page', asyn
     { offset: '0', limit: '10' },
     { resource, offset: '-1', limit: '10' },
     { resource, offset: '0', limit: '0' },
-    { resource, offset: '0', limit: '1001' },
+    { resource, offset: '0', limit: '10001' },
     { resource, offset: '0', limit: '1&x=1' },
     { resource, offset: '99999999999', limit: '10' },
   ];

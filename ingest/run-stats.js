@@ -4,7 +4,7 @@
 import { mkdirSync, mkdtempSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { fetchAllResourceRecords, PPAC_RESOURCES, sanitizeSecret, StatsAuthError } from './stats-client.js';
+import { fetchAllResourceRecords, PAGE_LIMIT, PPAC_RESOURCES, sanitizeSecret, StatsAuthError } from './stats-client.js';
 import { buildProductsCatalog, normalizeConsumption, normalizeProduction, normalizeTrade } from './stats-normalize.js';
 import { validateStatsOutput } from './stats-validate.js';
 
@@ -42,7 +42,7 @@ export async function runStats({
   apiKey = process.env.DATA_GOV_API_KEY,
   outDir = DEFAULT_OUT_DIR,
   dryRun = false,
-  limit = 500,
+  limit = PAGE_LIMIT,
   baseUrl,
   relayUrl = (process.env.DATA_GOV_RELAY_URL || '').trim(),
   relaySecret = process.env.INGEST_RELAY_SECRET,

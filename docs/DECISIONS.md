@@ -145,6 +145,13 @@ Each finding was re-read against the code before acting.
 ## 2026-12-08 — Mumbai relay for the monthly statistics job
 
 - **Why.** The first `stats-ingest` run on GitHub (`47888125827`) ended in `fetch failed` before any answer from `api.data.gov.in`. `mandi-api` had the same failure from GitHub's runners and solved it with a relay on Vercel in Mumbai.
-- **Decision (owner approved).** `api/data-gov.js` fetches one page for the job. It needs `INGEST_RELAY_SECRET`, serves only the three PPAC resources, at most 1,000 rows a page, follows no redirect and is never cached. The data.gov.in key stays in the GitHub secrets and travels in a header; it is not stored on Vercel.
+- **Decision (owner approved).** `api/data-gov.js` fetches one page for the job. It needs `INGEST_RELAY_SECRET`, serves only the three PPAC resources, at most 10,000 rows a request, follows no redirect and is never cached. The data.gov.in key stays in the GitHub secrets and travels in a header; it is not stored on Vercel.
 - **Not part of the public API.** It is not in the docs page or `openapi.json`.
 - **To change the secret:** set a new value on Vercel and in the GitHub secrets, then redeploy.
+
+## 2026-12-08 — Each statistics table is fetched in one request
+
+- **Corrects the 2026-12-06 finding.** The consumption table does not repeat rows. It has 660 different rows (12 products, 55 months); the "145 identical duplicates" came from fetching it in pages of 500.
+- **Evidence.** data.gov.in does not keep one row order between requests for this table. Two fetches in pages of 500 gave 538 and 524 different rows of 660; two fetches in one request gave 660 both times. Production and trade gave every row either way.
+- **Effect until fixed.** The stored consumption data had 515, then 535 of the 660 rows. The stored values were right; months were missing for every product.
+- **Decision.** `PAGE_LIMIT` is 10,000, more than any table holds, and a fetch with fewer different rows than data.gov.in's own total is refused, so the last stored data stays.

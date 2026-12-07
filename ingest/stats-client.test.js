@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { runStats } from './run-stats.js';
 import { PPAC_RESOURCES, fetchAllResourceRecords, fetchResourcePage } from './stats-client.js';
 
 test('fetchResourcePage requires https, sets redirect error, and passes AbortSignal', async () => {
@@ -65,6 +66,38 @@ test('fetchAllResourceRecords paginates offsets until total records are collecte
   });
   assert.equal(out.records.length, 5);
   assert.deepEqual(calls.map((c) => c.offset), [0, 2, 4]);
+});
+
+test('a table whose pages repeat or miss rows is refused, not stored with gaps', async () => {
+  const run = (pages, total) => fetchAllResourceRecords({
+    resourceId: PPAC_RESOURCES.consumption,
+    apiKey: 'KEY_ABC',
+    limit: 2,
+    fetchFn: async (url) => ({
+      status: 200,
+      ok: true,
+      json: async () => ({ records: pages[Number(new URL(url).searchParams.get('offset')) / 2] ?? [], total }),
+    }),
+    sleepFn: async () => {},
+  });
+  // Row 2 comes twice, so row 3 was never sent, although four rows arrived.
+  await assert.rejects(run([[{ id: 1 }, { id: 2 }], [{ id: 2 }, { id: 4 }]], 4), /incomplete.*3 of 4/i);
+  await assert.rejects(run([[{ id: 1 }, { id: 2 }], []], 4), /incomplete.*2 of 4/i);
+  assert.equal((await run([[{ id: 1 }, { id: 2 }], [{ id: 3 }, { id: 4 }]], 4)).records.length, 4);
+});
+
+test('a run asks for each whole table in one request', async () => {
+  const seen = [];
+  await runStats({
+    apiKey: 'KEY_ABC',
+    dryRun: true,
+    maxAttempts: 1,
+    fetchFn: async (url) => {
+      seen.push(Number(new URL(url).searchParams.get('limit')));
+      return { status: 200, ok: true, json: async () => ({ records: [], total: 0 }) };
+    },
+  });
+  assert.ok(seen.length > 0 && seen.every((limit) => limit === 10000), String(seen));
 });
 
 test('fetchResourcePage refuses missing key or 401/403 without retrying or leaking key', async () => {

@@ -21,7 +21,8 @@ function runAudit(cwd) {
 test('lockfiles exist and root + frontend dependencies have no unmitigated high or critical vulnerabilities', () => {
   assert.ok(existsSync(`${rootDir}/package-lock.json`), 'root package-lock.json missing');
   assert.ok(existsSync(`${frontendDir}/package-lock.json`), 'frontend package-lock.json missing');
-  const decisions = readFileSync(`${rootDir}/DOCS/DECISIONS.md`, 'utf8');
+  // Lower-case `docs/` is the path in git; a Linux runner does not accept `DOCS/`.
+  const decisions = readFileSync(`${rootDir}/docs/DECISIONS.md`, 'utf8');
 
   for (const [label, dir] of [['root', rootDir], ['frontend', frontendDir]]) {
     const audit = runAudit(dir);
@@ -30,7 +31,7 @@ test('lockfiles exist and root + frontend dependencies have no unmitigated high 
       if (info.severity === 'high' || info.severity === 'critical') {
         assert.ok(
           decisions.includes(pkg),
-          `${label} dependency "${pkg}" has ${info.severity} vulnerability with no recorded mitigation in DOCS/DECISIONS.md`,
+          `${label} dependency "${pkg}" has ${info.severity} vulnerability with no recorded mitigation in docs/DECISIONS.md`,
         );
       }
     }

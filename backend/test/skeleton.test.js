@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import http from 'node:http';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
@@ -72,12 +72,16 @@ test('starting from README entrypoint serves /health, /v1/prices/latest, /v1/sta
     assert.equal(statsJson.success, true);
     assert.ok(statsJson.data.consumption && statsJson.data.production && statsJson.data.trade);
 
-    const page = await fetch(`${base}/statistics`, { headers: { Accept: 'text/html' } });
-    assert.equal(page.status, 200);
-    assert.match(page.headers.get('content-type') || '', /text\/html/);
-    const html = await page.text();
-    assert.match(html, /Petroleum Planning &amp; Analysis Cell \(PPAC\)/);
-    assert.match(html, /<h1[ >]/);
+    // `npm test` also runs on a clean runner before any build (ci, fuel-ingest, stats-ingest), where
+    // there is no page to serve. After a build, frontend/scripts/after-build always checks this page.
+    if (existsSync(`${rootDir}/frontend/dist/statistics/index.html`)) {
+      const page = await fetch(`${base}/statistics`, { headers: { Accept: 'text/html' } });
+      assert.equal(page.status, 200);
+      assert.match(page.headers.get('content-type') || '', /text\/html/);
+      const html = await page.text();
+      assert.match(html, /Petroleum Planning &amp; Analysis Cell \(PPAC\)/);
+      assert.match(html, /<h1[ >]/);
+    }
   } finally {
     child.kill();
   }

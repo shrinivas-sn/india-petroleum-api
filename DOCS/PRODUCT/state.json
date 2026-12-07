@@ -243,7 +243,12 @@
       "by": "owner",
       "words": "Yes — approve these picks and reuse DATA_GOV_API_KEY"
     },
-    "result": null
+    "result": {
+      "hash": "bc0cf202b9570f16f3b4236ecc124066273a9332596105acbd8f472f47207b34",
+      "at": "2026-12-07T15:24:19.742Z",
+      "by": "owner",
+      "words": "yes whatever accepeted"
+    }
   },
   "job": {
     "kind": "change",

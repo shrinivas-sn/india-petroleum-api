@@ -44,6 +44,8 @@ export async function runStats({
   dryRun = false,
   limit = 500,
   baseUrl,
+  relayUrl = (process.env.DATA_GOV_RELAY_URL || '').trim(),
+  relaySecret = process.env.INGEST_RELAY_SECRET,
   timeoutMs = 15000,
   maxAttempts = 4,
   baseDelayMs = 250,
@@ -62,7 +64,7 @@ export async function runStats({
   }
 
   try {
-    const common = { apiKey: key, limit, baseUrl, timeoutMs, maxAttempts, baseDelayMs, fetchFn, ...(sleepFn ? { sleepFn } : {}) };
+    const common = { apiKey: key, limit, baseUrl, relayUrl, relaySecret, timeoutMs, maxAttempts, baseDelayMs, fetchFn, ...(sleepFn ? { sleepFn } : {}) };
     const consRaw = await fetchAllResourceRecords({ ...common, resourceId: PPAC_RESOURCES.consumption });
     const prodRaw = await fetchAllResourceRecords({ ...common, resourceId: PPAC_RESOURCES.production });
     const tradeRaw = await fetchAllResourceRecords({ ...common, resourceId: PPAC_RESOURCES.trade });

@@ -42,6 +42,8 @@ All optional; set them as environment variables on the server.
 | `STATS_DATA_BASE_URL` | this repository's `main` branch, `data/stats` on raw.githubusercontent.com | Where the newest monthly statistics files are fetched from; must be https |
 | `DATA_TTL_SECONDS` | `600` | Least time between checks for newer data on one server instance (values under 30 are ignored) |
 | `DATA_GOV_API_KEY` | unset (ingest only) | Key for `ingest/run-stats.js` to fetch PPAC resources from `api.data.gov.in`; never needed by the HTTP API |
+| `DATA_GOV_RELAY_URL` | unset (ingest only) | Address of the relay `api/data-gov.js`, for a machine that cannot reach `api.data.gov.in`; needs `INGEST_RELAY_SECRET` |
+| `INGEST_RELAY_SECRET` | unset | Shared secret for the relay, the same value on Vercel and in the GitHub Actions secrets; without it the relay refuses every request |
 | `PORT` | `3000` | Port for `npm start` |
 | `SITE_URL` | Vercel's production host | Canonical origin for the sitemap and canonical tags; without one the build emits none |
 

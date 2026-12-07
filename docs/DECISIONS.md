@@ -141,3 +141,10 @@ Each finding was re-read against the code before acting.
 
 - **Finding.** Direct inspection of `data.gov.in` PPAC consumption resource (`7b624b4a-1456-4945-80d0-dfb5e40ddcff`) returned `660` raw rows (`0` non-data rows, `0` null quantities) collapsing to `515` unique `(period, product_slug)` keys (`145` duplicates, e.g. `January|2026|others`, `February|2026|ldo`, `February|2026|bitumen`). All `145` duplicate pairs have identical `quantity_000_metric_tonnes_` (`0` differing-quantity duplicates).
 - **Decision.** Keep deterministic `byKey.set(\`${period}|${slug}\`, ...)` deduplication in `ingest/stats-normalize.js` without summing or disambiguating, as the upstream resource repeats identical rows rather than splitting sub-categories.
+
+## 2026-12-08 — Mumbai relay for the monthly statistics job
+
+- **Why.** The first `stats-ingest` run on GitHub (`47888125827`) ended in `fetch failed` before any answer from `api.data.gov.in`. `mandi-api` had the same failure from GitHub's runners and solved it with a relay on Vercel in Mumbai.
+- **Decision (owner approved).** `api/data-gov.js` fetches one page for the job. It needs `INGEST_RELAY_SECRET`, serves only the three PPAC resources, at most 1,000 rows a page, follows no redirect and is never cached. The data.gov.in key stays in the GitHub secrets and travels in a header; it is not stored on Vercel.
+- **Not part of the public API.** It is not in the docs page or `openapi.json`.
+- **To change the secret:** set a new value on Vercel and in the GitHub secrets, then redeploy.

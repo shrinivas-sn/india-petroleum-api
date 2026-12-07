@@ -45,12 +45,25 @@ function assertSafeHttpsBaseUrl(baseUrl) {
   return baseUrl.replace(/\/+$/, '');
 }
 
+// Where one page comes from: data.gov.in itself, or the relay (api/data-gov.js) when its address is set.
+function buildRequest({ resourceId, key, offset, limit, baseUrl, relayUrl, relaySecret }) {
+  if (!relayUrl) {
+    const url = `${assertSafeHttpsBaseUrl(baseUrl)}/${encodeURIComponent(resourceId)}?api-key=${encodeURIComponent(key)}&format=json&offset=${offset}&limit=${limit}`;
+    return { url, headers: { Accept: 'application/json' } };
+  }
+  if (!relaySecret) throw new StatsAuthError('DATA_GOV_RELAY_URL is set but INGEST_RELAY_SECRET is missing');
+  const url = `${assertSafeHttpsBaseUrl(relayUrl)}?resource=${encodeURIComponent(resourceId)}&offset=${offset}&limit=${limit}`;
+  return { url, headers: { Accept: 'application/json', Authorization: `Bearer ${relaySecret}`, 'x-data-gov-api-key': key } };
+}
+
 export async function fetchResourcePage({
   resourceId,
   apiKey = process.env.DATA_GOV_API_KEY,
   offset = 0,
   limit = 100,
   baseUrl = DEFAULT_BASE_URL,
+  relayUrl = '',
+  relaySecret = '',
   timeoutMs = 15000,
   fetchFn = globalThis.fetch,
 } = {}) {
@@ -62,8 +75,8 @@ export async function fetchResourcePage({
     throw new Error('PPAC resourceId is required');
   }
 
-  const safeBase = assertSafeHttpsBaseUrl(baseUrl);
-  const url = `${safeBase}/${encodeURIComponent(resourceId)}?api-key=${encodeURIComponent(key)}&format=json&offset=${offset}&limit=${limit}`;
+  const secret = String(relaySecret ?? '').trim();
+  const { url, headers } = buildRequest({ resourceId, key, offset, limit, baseUrl, relayUrl, relaySecret: secret });
 
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
@@ -73,7 +86,7 @@ export async function fetchResourcePage({
     res = await fetchFn(url, {
       redirect: 'error',
       signal: controller.signal,
-      headers: { Accept: 'application/json' },
+      headers,
     });
   } catch (err) {
     if (err?.name === 'AbortError' || /abort/i.test(String(err?.message))) {
@@ -81,19 +94,24 @@ export async function fetchResourcePage({
       e.retryable = true;
       throw e;
     }
-    const e = new Error(sanitizeSecret(err?.message || 'Upstream fetch failed', key));
+    // "fetch failed" alone hides the reason; the network error's code is in `cause`.
+    const cause = err?.cause?.code ? ` (${err.cause.code})` : '';
+    const e = new Error(sanitizeSecret(sanitizeSecret(`${err?.message || 'Upstream fetch failed'}${cause}`, key), secret));
     e.retryable = true;
     throw e;
   } finally {
     clearTimeout(timer);
   }
 
+  if (relayUrl && res.status === 401) {
+    throw new StatsAuthError('INGEST_RELAY_SECRET refused by the relay (HTTP 401)');
+  }
   if (res.status === 401 || res.status === 403) {
     throw new StatsAuthError(`DATA_GOV_API_KEY rejected by data.gov.in (HTTP ${res.status})`);
   }
 
   if (!res.ok) {
-    const err = new Error(`data.gov.in HTTP ${res.status} for resource ${resourceId}`);
+    const err = new Error(`data.gov.in${relayUrl ? ' relay' : ''} HTTP ${res.status} for resource ${resourceId}`);
     err.status = res.status;
     err.retryable = res.status === 429 || res.status >= 500;
     throw err;
@@ -127,6 +145,8 @@ export async function fetchAllResourceRecords({
   apiKey = process.env.DATA_GOV_API_KEY,
   limit = 500,
   baseUrl = DEFAULT_BASE_URL,
+  relayUrl = '',
+  relaySecret = '',
   timeoutMs = 15000,
   maxAttempts = 4,
   baseDelayMs = 250,
@@ -157,6 +177,8 @@ export async function fetchAllResourceRecords({
           offset,
           limit,
           baseUrl,
+          relayUrl,
+          relaySecret,
           timeoutMs,
           fetchFn,
         });

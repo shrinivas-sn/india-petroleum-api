@@ -35,6 +35,9 @@ jobs:
         continue-on-error: true
         env:
           DATA_GOV_API_KEY: ${{ secrets.DATA_GOV_API_KEY }}
+          # GitHub's runners could not connect to data.gov.in; api/data-gov.js fetches from Mumbai.
+          DATA_GOV_RELAY_URL: https://india-petroleum-api.vercel.app/api/data-gov
+          INGEST_RELAY_SECRET: ${{ secrets.INGEST_RELAY_SECRET }}
         run: node ingest/run-stats.js
 
       - name: Tests

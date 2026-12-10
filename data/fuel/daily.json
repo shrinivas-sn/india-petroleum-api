@@ -3462,5 +3462,6 @@
 {"date":"2026-12-06","petrol":{"delhi":102.12,"mumbai":111.21,"chennai":107.77,"kolkata":113.51},"diesel":{"delhi":95.2,"mumbai":97.83,"chennai":99.55,"kolkata":99.82}},
 {"date":"2026-12-07","petrol":{"delhi":102.12,"mumbai":111.21,"chennai":107.77,"kolkata":113.51},"diesel":{"delhi":95.2,"mumbai":97.83,"chennai":99.55,"kolkata":99.82}},
 {"date":"2026-12-08","petrol":{"delhi":102.12,"mumbai":111.21,"chennai":107.77,"kolkata":113.51},"diesel":{"delhi":95.2,"mumbai":97.83,"chennai":99.55,"kolkata":99.82}},
-{"date":"2026-12-09","petrol":{"delhi":102.12,"mumbai":111.21,"chennai":107.77,"kolkata":113.51},"diesel":{"delhi":95.2,"mumbai":97.83,"chennai":99.55,"kolkata":99.82}}
+{"date":"2026-12-09","petrol":{"delhi":102.12,"mumbai":111.21,"chennai":107.77,"kolkata":113.51},"diesel":{"delhi":95.2,"mumbai":97.83,"chennai":99.55,"kolkata":99.82}},
+{"date":"2026-12-10","petrol":{"delhi":102.12,"mumbai":111.21,"chennai":107.77,"kolkata":113.51},"diesel":{"delhi":95.2,"mumbai":97.83,"chennai":99.55,"kolkata":99.82}}
 ]}

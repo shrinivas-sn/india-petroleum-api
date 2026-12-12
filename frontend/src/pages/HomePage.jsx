@@ -48,7 +48,7 @@ export default function HomePage() {
     <>
       <section className="wrap hero">
         <div className="hero__text">
-          <h1>Daily petrol and diesel prices for Delhi, Mumbai, Chennai and Kolkata, since June 2017</h1>
+          <h1>Petrol and diesel price API for India: four metros, daily since 2017</h1>
           <p className="lede">
             The figures are PPAC&rsquo;s published metro price table, stored as JSON. The API answers from those files
             and never calls PPAC when you ask, so it stays up when PPAC&rsquo;s site is slow. No key, no signup.

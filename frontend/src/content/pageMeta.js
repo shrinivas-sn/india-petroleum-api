@@ -8,9 +8,9 @@ import about from './about.json' with { type: 'json' };
  */
 export const PAGE_META = {
   '/': {
-    title: 'India Petroleum API: daily petrol and diesel prices',
+    title: 'Petrol and Diesel Price API India — Free, Since 2017',
     description:
-      'Free, keyless REST API for daily petrol and diesel prices in Delhi, Mumbai, Chennai and Kolkata since June 2017, from the PPAC price table.',
+      'Free, keyless fuel price API for India: daily petrol and diesel prices in Delhi, Mumbai, Chennai and Kolkata since June 2017, from PPAC. JSON.',
   },
   '/statistics': {
     title: 'Monthly petroleum statistics | India Petroleum API',

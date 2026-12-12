@@ -76,4 +76,5 @@ The fuel module is live at https://india-petroleum-api.vercel.app (deployed from
 ## Built by
 
 Built and maintained by [Shrinivas Nemagoudar](https://www.shrinivasn.com/) ([GitHub](https://github.com/shrinivas-sn)). Why this API exists, and how to report a bug, a data error or a feature request: [About page](https://india-petroleum-api.vercel.app/about).
+More free India data APIs by Shrinivas Nemagoudar: [23 more on the About page](https://india-petroleum-api.vercel.app/about#more-apis).
 <!-- identity:end -->

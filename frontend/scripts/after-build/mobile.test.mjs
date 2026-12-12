@@ -9,7 +9,7 @@ import { createApp } from '../../../backend/src/app.js';
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
 const distDir = path.join(rootDir, 'frontend', 'dist');
 const cssPath = path.join(rootDir, 'frontend', 'src', 'index.css');
-const ROUTES = ['/', '/statistics', '/docs', '/playground', '/guides', '/status', '/about'];
+const ROUTES = ['/', '/petrol-price-history', '/statistics', '/docs', '/playground', '/guides', '/status', '/about'];
 const fileFor = (route) => (route === '/' ? 'index.html' : `${route.slice(1)}/index.html`);
 
 test('all routes including /statistics exist in dist with viewport meta and table-scroll wrappers', () => {

@@ -37,6 +37,9 @@ test('renders /about page with creator identity, scope bounds, contact selector 
     const homeHtml = renderRoute('/');
     assert.ok(homeHtml.includes('href="/about"'));
     assert.ok(homeHtml.includes(identity.person.name));
+
+    const toolHtml = renderRoute('/petrol-price-history');
+    assert.ok(toolHtml.includes('Petrol and diesel price history in India (four metros)'));
   } finally {
     await vite.close();
   }

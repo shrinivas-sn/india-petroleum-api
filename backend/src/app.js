@@ -25,7 +25,7 @@ const ENDPOINTS = [
   'GET /v1/stats/latest',
 ];
 const distDir = fileURLToPath(new URL('../../frontend/dist', import.meta.url));
-const PAGES = ['/', '/statistics', '/docs', '/playground', '/status', '/guides', '/about'];
+const PAGES = ['/', '/petrol-price-history', '/statistics', '/docs', '/playground', '/status', '/guides', '/about'];
 
 export function createApp(options = {}) {
   const app = express();

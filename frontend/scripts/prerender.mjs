@@ -51,6 +51,7 @@ try {
   // client-side navigation cannot drift apart.
   const mainPages = [
     { route: '/', file: path.join(distDir, 'index.html'), includeWebApi: true },
+    { route: '/petrol-price-history', file: path.join(distDir, 'petrol-price-history', 'index.html'), breadcrumbLabel: 'Petrol Price History' },
     { route: '/statistics', file: path.join(distDir, 'statistics', 'index.html'), breadcrumbLabel: 'Monthly Statistics' },
     { route: '/docs', file: path.join(distDir, 'docs', 'index.html'), includeWebApi: true, breadcrumbLabel: 'API Documentation' },
     { route: '/playground', file: path.join(distDir, 'playground', 'index.html'), breadcrumbLabel: 'Playground' },

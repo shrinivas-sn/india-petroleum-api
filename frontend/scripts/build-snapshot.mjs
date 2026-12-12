@@ -46,6 +46,48 @@ export async function writeSnapshot() {
   const snapshot = buildSnapshot({ days, moves, meta, examples: await collectExamples(meta), statistics });
   fs.mkdirSync(path.dirname(outFile), { recursive: true });
   fs.writeFileSync(outFile, `${JSON.stringify(snapshot)}\n`);
+
+  const cities = ['delhi', 'mumbai', 'chennai', 'kolkata'];
+  const fuels = ['petrol', 'diesel'];
+  const round2 = (n) => Math.round(n * 100) / 100;
+  const series = {};
+  for (const city of cities) {
+    series[city] = {};
+    for (const fuel of fuels) {
+      const byYear = new Map();
+      for (const d of days) {
+        const y = d.date.slice(0, 4);
+        if (!byYear.has(y)) byYear.set(y, d);
+      }
+      const rows = [];
+      let prev = null;
+      for (const [year, day] of byYear) {
+        const price = day[fuel][city];
+        const change = prev !== null ? round2(price - prev) : null;
+        rows.push({ year, date: day.date, price, change });
+        prev = price;
+      }
+      const lastDay = days[days.length - 1];
+      series[city][fuel] = {
+        rows,
+        latest: { date: lastDay.date, price: lastDay[fuel][city] },
+      };
+    }
+  }
+  const historyOutFile = path.join(here, '..', 'src', 'generated', 'petrol-price-history.json');
+  fs.writeFileSync(
+    historyOutFile,
+    `${JSON.stringify({
+      meta: {
+        first_date: meta.first_date,
+        last_date: meta.last_date,
+        day_count: meta.day_count,
+        attribution: meta.attribution,
+        source_posted_date: meta.source_posted_date,
+      },
+      series,
+    })}\n`,
+  );
   return snapshot;
 }
 

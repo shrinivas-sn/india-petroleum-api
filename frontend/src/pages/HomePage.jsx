@@ -56,7 +56,8 @@ export default function HomePage() {
           <p>
             <Link className="button" to="/playground">
               Try a request in the playground
-            </Link>
+            </Link>{' '}
+            <Link to="/petrol-price-history">Petrol and diesel price history in India (four metros)</Link>
           </p>
         </div>
         <div>

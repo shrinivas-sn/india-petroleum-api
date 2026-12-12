@@ -12,6 +12,11 @@ export const PAGE_META = {
     description:
       'Free, keyless fuel price API for India: daily petrol and diesel prices in Delhi, Mumbai, Chennai and Kolkata since June 2017, from PPAC. JSON.',
   },
+  '/petrol-price-history': {
+    title: 'Petrol Price History in India — Delhi, Mumbai, 2017–Today',
+    description:
+      'Petrol and diesel price history for Delhi, Mumbai, Chennai and Kolkata since June 2017, year by year, from PPAC daily prices. Free data.',
+  },
   '/statistics': {
     title: 'Monthly petroleum statistics | India Petroleum API',
     description:

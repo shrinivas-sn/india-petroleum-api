@@ -18,6 +18,7 @@
     { "source": "/v1", "destination": "/api/index.js" },
     { "source": "/v1/(.*)", "destination": "/api/index.js" },
     { "source": "/statistics", "destination": "/statistics/index.html" },
+    { "source": "/petrol-price-history", "destination": "/petrol-price-history/index.html" },
     { "source": "/docs", "destination": "/docs/index.html" },
     { "source": "/playground", "destination": "/playground/index.html" },
     { "source": "/status", "destination": "/status/index.html" },

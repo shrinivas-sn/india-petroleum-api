@@ -136,7 +136,8 @@ export async function fetchResourcePage({
     throw new Error(`Unexpected response structure from data.gov.in resource ${resourceId}: missing records array`);
   }
 
-  const parsedTotal = Number(payload.total);
+  const hasTotal = payload.total !== undefined && payload.total !== null && String(payload.total).trim() !== '';
+  const parsedTotal = hasTotal ? Number(payload.total) : NaN;
   return {
     records: payload.records,
     total: Number.isFinite(parsedTotal) && parsedTotal >= 0 ? parsedTotal : payload.records.length,

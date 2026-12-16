@@ -127,3 +127,23 @@ test('fetchResourcePage refuses missing key or 401/403 without retrying or leaki
   );
   assert.equal(called, 1);
 });
+
+test('fetchResourcePage falls back to records.length when payload.total is null or empty string', async () => {
+  for (const emptyTotal of [null, '', '   ']) {
+    const fetchFn = async () => ({
+      status: 200,
+      ok: true,
+      headers: { get: () => 'application/json' },
+      json: async () => ({ records: [{ a: 1 }, { a: 2 }], total: emptyTotal }),
+      text: async () => JSON.stringify({ records: [{ a: 1 }, { a: 2 }], total: emptyTotal }),
+    });
+    const res = await fetchResourcePage({
+      resourceId: PPAC_RESOURCES.consumption,
+      apiKey: 'KEY_ABC',
+      offset: 0,
+      limit: 10,
+      fetchFn,
+    });
+    assert.equal(res.total, 2, `expected records.length for total=${JSON.stringify(emptyTotal)}`);
+  }
+});

@@ -10,7 +10,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1010.21,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-04",
@@ -22,7 +22,7 @@
       "unit": "'000 MT",
       "quantity_kt": 547.64,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-04",
@@ -30,11 +30,11 @@
       "month": 4,
       "product_slug": "fuel-oil",
       "product": "Fuel Oil / LSHS",
-      "source_product": "LSHS",
+      "source_product": "FO",
       "unit": "'000 MT",
-      "quantity_kt": 57.93,
+      "quantity_kt": 751.96,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-04",
@@ -46,7 +46,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2902.9,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-04",
@@ -58,7 +58,7 @@
       "unit": "'000 MT",
       "quantity_kt": 6903.99,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-04",
@@ -70,7 +70,7 @@
       "unit": "'000 MT",
       "quantity_kt": 59.92,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-04",
@@ -82,7 +82,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1093.25,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-04",
@@ -94,7 +94,7 @@
       "unit": "'000 MT",
       "quantity_kt": 115.53,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-04",
@@ -106,7 +106,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1292.5,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-04",
@@ -118,7 +118,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2347.81,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-04",
@@ -130,7 +130,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1571.54,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-04",
@@ -142,7 +142,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2695.66,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-04",
@@ -154,7 +154,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1313.98,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-04",
@@ -166,7 +166,7 @@
       "unit": "'000 MT",
       "quantity_kt": 119.58,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-05",
@@ -178,7 +178,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1114.57,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-05",
@@ -190,7 +190,7 @@
       "unit": "'000 MT",
       "quantity_kt": 509,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-05",
@@ -198,11 +198,11 @@
       "month": 5,
       "product_slug": "fuel-oil",
       "product": "Fuel Oil / LSHS",
-      "source_product": "LSHS",
+      "source_product": "FO",
       "unit": "'000 MT",
-      "quantity_kt": 66.94,
+      "quantity_kt": 886.47,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-05",
@@ -214,7 +214,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3221.32,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-05",
@@ -226,7 +226,7 @@
       "unit": "'000 MT",
       "quantity_kt": 6898.01,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-05",
@@ -238,7 +238,7 @@
       "unit": "'000 MT",
       "quantity_kt": 31.23,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-05",
@@ -250,7 +250,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1131.1,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-05",
@@ -262,7 +262,7 @@
       "unit": "'000 MT",
       "quantity_kt": 104.36,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-05",
@@ -274,7 +274,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1283.87,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-05",
@@ -286,7 +286,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2422.94,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-05",
@@ -298,7 +298,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1511.55,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-05",
@@ -310,7 +310,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2618.19,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-05",
@@ -322,7 +322,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1320.9,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-05",
@@ -334,7 +334,7 @@
       "unit": "'000 MT",
       "quantity_kt": 130.97,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-06",
@@ -346,7 +346,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1179.8,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-06",
@@ -358,7 +358,7 @@
       "unit": "'000 MT",
       "quantity_kt": 410.3,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-06",
@@ -366,11 +366,11 @@
       "month": 6,
       "product_slug": "fuel-oil",
       "product": "Fuel Oil / LSHS",
-      "source_product": "LSHS",
+      "source_product": "FO",
       "unit": "'000 MT",
-      "quantity_kt": 50.12,
+      "quantity_kt": 659.32,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-06",
@@ -382,7 +382,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2711.83,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-06",
@@ -394,7 +394,7 @@
       "unit": "'000 MT",
       "quantity_kt": 6858.39,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-06",
@@ -406,7 +406,7 @@
       "unit": "'000 MT",
       "quantity_kt": 45.24,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-06",
@@ -418,7 +418,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1065.08,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-06",
@@ -430,7 +430,7 @@
       "unit": "'000 MT",
       "quantity_kt": 79.39,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-06",
@@ -442,7 +442,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1288.51,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-06",
@@ -454,7 +454,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2394.6,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-06",
@@ -466,7 +466,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1541.4,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-06",
@@ -478,7 +478,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2413.87,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-06",
@@ -490,7 +490,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1266.82,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-06",
@@ -502,7 +502,7 @@
       "unit": "'000 MT",
       "quantity_kt": 92.68,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-07",
@@ -514,7 +514,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1220.98,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-07",
@@ -526,7 +526,7 @@
       "unit": "'000 MT",
       "quantity_kt": 247.94,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-07",
@@ -538,7 +538,7 @@
       "unit": "'000 MT",
       "quantity_kt": 33.72,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-07",
@@ -550,7 +550,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2724.29,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-07",
@@ -562,7 +562,7 @@
       "unit": "'000 MT",
       "quantity_kt": 6589.46,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-07",
@@ -574,7 +574,7 @@
       "unit": "'000 MT",
       "quantity_kt": 83.26,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-07",
@@ -586,7 +586,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1079.87,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-07",
@@ -598,7 +598,7 @@
       "unit": "'000 MT",
       "quantity_kt": 79.38,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-07",
@@ -610,7 +610,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1165.39,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-07",
@@ -622,7 +622,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2466.66,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-07",
@@ -634,7 +634,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1421.19,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-07",
@@ -646,7 +646,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2640.84,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-07",
@@ -658,7 +658,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1311.27,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-07",
@@ -670,7 +670,7 @@
       "unit": "'000 MT",
       "quantity_kt": 76.43,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-08",
@@ -682,7 +682,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1204.66,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-08",
@@ -694,7 +694,7 @@
       "unit": "'000 MT",
       "quantity_kt": 195.25,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-08",
@@ -706,7 +706,7 @@
       "unit": "'000 MT",
       "quantity_kt": 53.43,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-08",
@@ -718,7 +718,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2745.65,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-08",
@@ -730,7 +730,7 @@
       "unit": "'000 MT",
       "quantity_kt": 6100.25,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-08",
@@ -742,7 +742,7 @@
       "unit": "'000 MT",
       "quantity_kt": 38.59,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-08",
@@ -754,7 +754,7 @@
       "unit": "'000 MT",
       "quantity_kt": 950.72,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-08",
@@ -766,7 +766,7 @@
       "unit": "'000 MT",
       "quantity_kt": 101.41,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-08",
@@ -778,7 +778,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1071.46,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-08",
@@ -790,7 +790,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2213.92,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-08",
@@ -802,7 +802,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1419.68,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-08",
@@ -814,7 +814,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2603.09,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-08",
@@ -826,7 +826,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1216.23,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-08",
@@ -838,7 +838,7 @@
       "unit": "'000 MT",
       "quantity_kt": 48.34,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-09",
@@ -850,7 +850,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1299.8,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-09",
@@ -862,7 +862,7 @@
       "unit": "'000 MT",
       "quantity_kt": 267.77,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-09",
@@ -874,7 +874,7 @@
       "unit": "'000 MT",
       "quantity_kt": 31.12,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-09",
@@ -886,7 +886,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2587.7,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-09",
@@ -898,7 +898,7 @@
       "unit": "'000 MT",
       "quantity_kt": 6200.32,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-09",
@@ -910,7 +910,7 @@
       "unit": "'000 MT",
       "quantity_kt": 49.82,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-09",
@@ -922,7 +922,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1043.81,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-09",
@@ -934,7 +934,7 @@
       "unit": "'000 MT",
       "quantity_kt": 107.77,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-09",
@@ -946,7 +946,7 @@
       "unit": "'000 MT",
       "quantity_kt": 878.4,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-09",
@@ -958,7 +958,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2230.69,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-09",
@@ -970,7 +970,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1360.99,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-09",
@@ -982,7 +982,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2163.36,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-09",
@@ -994,7 +994,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1237.87,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-09",
@@ -1006,7 +1006,7 @@
       "unit": "'000 MT",
       "quantity_kt": 68.94,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-10",
@@ -1018,7 +1018,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1307.16,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-10",
@@ -1030,7 +1030,7 @@
       "unit": "'000 MT",
       "quantity_kt": 343.86,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-10",
@@ -1038,11 +1038,11 @@
       "month": 10,
       "product_slug": "fuel-oil",
       "product": "Fuel Oil / LSHS",
-      "source_product": "FO",
+      "source_product": "LSHS",
       "unit": "'000 MT",
-      "quantity_kt": 989.55,
+      "quantity_kt": 49.73,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-10",
@@ -1054,7 +1054,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1979.58,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-10",
@@ -1066,7 +1066,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7041.12,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-10",
@@ -1078,7 +1078,7 @@
       "unit": "'000 MT",
       "quantity_kt": 35.81,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-10",
@@ -1090,7 +1090,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1154.43,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-10",
@@ -1102,7 +1102,7 @@
       "unit": "'000 MT",
       "quantity_kt": 109.93,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-10",
@@ -1114,7 +1114,7 @@
       "unit": "'000 MT",
       "quantity_kt": 882.04,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-10",
@@ -1126,7 +1126,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2458.42,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-10",
@@ -1138,7 +1138,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1207.88,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-10",
@@ -1150,7 +1150,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2132.14,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-10",
@@ -1162,7 +1162,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1219.8,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-10",
@@ -1174,7 +1174,7 @@
       "unit": "'000 MT",
       "quantity_kt": 15.19,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-11",
@@ -1186,7 +1186,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1184.47,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-11",
@@ -1198,7 +1198,7 @@
       "unit": "'000 MT",
       "quantity_kt": 440.03,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-11",
@@ -1210,7 +1210,7 @@
       "unit": "'000 MT",
       "quantity_kt": 55.21,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-11",
@@ -1222,7 +1222,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2394.05,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-11",
@@ -1234,7 +1234,7 @@
       "unit": "'000 MT",
       "quantity_kt": 6051.47,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-11",
@@ -1246,7 +1246,7 @@
       "unit": "'000 MT",
       "quantity_kt": 57.09,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-11",
@@ -1258,7 +1258,7 @@
       "unit": "'000 MT",
       "quantity_kt": 979.95,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-11",
@@ -1270,7 +1270,7 @@
       "unit": "'000 MT",
       "quantity_kt": 116.29,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-11",
@@ -1282,7 +1282,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1084.42,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-11",
@@ -1294,7 +1294,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2246.29,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-11",
@@ -1306,7 +1306,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1239.29,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-11",
@@ -1318,7 +1318,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2504.03,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-11",
@@ -1330,7 +1330,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1059.97,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-11",
@@ -1342,7 +1342,7 @@
       "unit": "'000 MT",
       "quantity_kt": 66.99,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-12",
@@ -1354,7 +1354,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1343.5,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-12",
@@ -1366,7 +1366,7 @@
       "unit": "'000 MT",
       "quantity_kt": 448.9,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-12",
@@ -1378,7 +1378,7 @@
       "unit": "'000 MT",
       "quantity_kt": 62.23,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-12",
@@ -1390,7 +1390,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2759.51,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-12",
@@ -1402,7 +1402,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7235.03,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-12",
@@ -1414,7 +1414,7 @@
       "unit": "'000 MT",
       "quantity_kt": 41.73,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-12",
@@ -1426,7 +1426,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1059.84,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-12",
@@ -1438,7 +1438,7 @@
       "unit": "'000 MT",
       "quantity_kt": 130.09,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-12",
@@ -1450,7 +1450,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1302.67,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-12",
@@ -1462,7 +1462,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2386.63,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-12",
@@ -1474,7 +1474,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1378.04,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-12",
@@ -1486,7 +1486,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3212.57,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-12",
@@ -1498,7 +1498,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1361.12,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2022-12",
@@ -1510,7 +1510,7 @@
       "unit": "'000 MT",
       "quantity_kt": 44.46,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-01",
@@ -1522,7 +1522,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1408.16,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-01",
@@ -1534,7 +1534,7 @@
       "unit": "'000 MT",
       "quantity_kt": 436.75,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-01",
@@ -1546,7 +1546,7 @@
       "unit": "'000 MT",
       "quantity_kt": 790.86,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-01",
@@ -1558,7 +1558,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2696.6,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-01",
@@ -1570,7 +1570,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7506.72,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-01",
@@ -1582,7 +1582,7 @@
       "unit": "'000 MT",
       "quantity_kt": 70.19,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-01",
@@ -1594,7 +1594,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1119.04,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-01",
@@ -1606,7 +1606,7 @@
       "unit": "'000 MT",
       "quantity_kt": 125.75,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-01",
@@ -1618,7 +1618,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1456.01,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-01",
@@ -1630,7 +1630,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2365.84,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-01",
@@ -1642,7 +1642,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1528.16,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-01",
@@ -1654,7 +1654,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2957.01,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-01",
@@ -1666,7 +1666,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1439.45,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-01",
@@ -1678,7 +1678,7 @@
       "unit": "'000 MT",
       "quantity_kt": 77.73,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-02",
@@ -1690,7 +1690,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1323.31,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-02",
@@ -1702,7 +1702,7 @@
       "unit": "'000 MT",
       "quantity_kt": 445.19,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-02",
@@ -1710,11 +1710,11 @@
       "month": 2,
       "product_slug": "fuel-oil",
       "product": "Fuel Oil / LSHS",
-      "source_product": "LSHS",
+      "source_product": "FO",
       "unit": "'000 MT",
-      "quantity_kt": 75.35,
+      "quantity_kt": 713.27,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-02",
@@ -1726,7 +1726,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2439.95,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-02",
@@ -1738,7 +1738,7 @@
       "unit": "'000 MT",
       "quantity_kt": 6922.13,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-02",
@@ -1750,7 +1750,7 @@
       "unit": "'000 MT",
       "quantity_kt": 54.27,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-02",
@@ -1762,7 +1762,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1005.14,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-02",
@@ -1774,7 +1774,7 @@
       "unit": "'000 MT",
       "quantity_kt": 105.79,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-02",
@@ -1786,7 +1786,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1344.42,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-02",
@@ -1798,7 +1798,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2182.5,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-02",
@@ -1810,7 +1810,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1368.98,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-02",
@@ -1822,7 +1822,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2539.95,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-02",
@@ -1834,7 +1834,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1248.8,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-02",
@@ -1846,7 +1846,7 @@
       "unit": "'000 MT",
       "quantity_kt": 100.17,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-03",
@@ -1858,7 +1858,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1442.28,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-03",
@@ -1870,7 +1870,7 @@
       "unit": "'000 MT",
       "quantity_kt": 621.5,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-03",
@@ -1878,11 +1878,11 @@
       "month": 3,
       "product_slug": "fuel-oil",
       "product": "Fuel Oil / LSHS",
-      "source_product": "FO",
+      "source_product": "LSHS",
       "unit": "'000 MT",
-      "quantity_kt": 573.35,
+      "quantity_kt": 74.24,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-03",
@@ -1894,7 +1894,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2794.05,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-03",
@@ -1906,7 +1906,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7519.69,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-03",
@@ -1918,7 +1918,7 @@
       "unit": "'000 MT",
       "quantity_kt": 79.14,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-03",
@@ -1930,7 +1930,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1148.91,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-03",
@@ -1942,7 +1942,7 @@
       "unit": "'000 MT",
       "quantity_kt": 269.04,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-03",
@@ -1954,7 +1954,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1631.96,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-03",
@@ -1966,7 +1966,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2419.18,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-03",
@@ -1978,7 +1978,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1487.28,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-03",
@@ -1990,7 +1990,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2963.41,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-03",
@@ -2002,7 +2002,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1390.45,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-03",
@@ -2014,7 +2014,7 @@
       "unit": "'000 MT",
       "quantity_kt": 99.2,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-04",
@@ -2026,7 +2026,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1349.18,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-04",
@@ -2038,7 +2038,7 @@
       "unit": "'000 MT",
       "quantity_kt": 537.58,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-04",
@@ -2050,7 +2050,7 @@
       "unit": "'000 MT",
       "quantity_kt": 982.75,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-04",
@@ -2062,7 +2062,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2298.86,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-04",
@@ -2074,7 +2074,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7155.18,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-04",
@@ -2086,7 +2086,7 @@
       "unit": "'000 MT",
       "quantity_kt": 40.66,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-04",
@@ -2098,7 +2098,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1112.97,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-04",
@@ -2110,7 +2110,7 @@
       "unit": "'000 MT",
       "quantity_kt": 85.82,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-04",
@@ -2122,7 +2122,7 @@
       "unit": "'000 MT",
       "quantity_kt": 117.1,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-04",
@@ -2134,7 +2134,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1440.15,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-04",
@@ -2146,7 +2146,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2177.77,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-04",
@@ -2158,7 +2158,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1376.5,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-04",
@@ -2170,7 +2170,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2587.04,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-04",
@@ -2182,7 +2182,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1178.12,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-04",
@@ -2194,7 +2194,7 @@
       "unit": "'000 MT",
       "quantity_kt": 31.55,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-05",
@@ -2206,7 +2206,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1432.21,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-05",
@@ -2218,7 +2218,7 @@
       "unit": "'000 MT",
       "quantity_kt": 507.71,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-05",
@@ -2230,7 +2230,7 @@
       "unit": "'000 MT",
       "quantity_kt": 746.03,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-05",
@@ -2242,7 +2242,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2648.91,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-05",
@@ -2254,7 +2254,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7433.14,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-05",
@@ -2266,7 +2266,7 @@
       "unit": "'000 MT",
       "quantity_kt": 41.72,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-05",
@@ -2278,7 +2278,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1144.48,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-05",
@@ -2290,7 +2290,7 @@
       "unit": "'000 MT",
       "quantity_kt": 64.67,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-05",
@@ -2302,7 +2302,7 @@
       "unit": "'000 MT",
       "quantity_kt": 117.97,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-05",
@@ -2314,7 +2314,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1437.96,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-05",
@@ -2326,7 +2326,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2388.04,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-05",
@@ -2338,7 +2338,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1616.2,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-05",
@@ -2350,7 +2350,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2844.66,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-05",
@@ -2362,7 +2362,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1375.4,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-05",
@@ -2374,7 +2374,7 @@
       "unit": "'000 MT",
       "quantity_kt": 98.43,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-06",
@@ -2386,7 +2386,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1383.14,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-06",
@@ -2398,7 +2398,7 @@
       "unit": "'000 MT",
       "quantity_kt": 470.84,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-06",
@@ -2410,7 +2410,7 @@
       "unit": "'000 MT",
       "quantity_kt": 847.1,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-06",
@@ -2422,7 +2422,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2504.75,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-06",
@@ -2434,7 +2434,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7254.32,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-06",
@@ -2446,7 +2446,7 @@
       "unit": "'000 MT",
       "quantity_kt": 60.85,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-06",
@@ -2458,7 +2458,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1085.86,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-06",
@@ -2470,7 +2470,7 @@
       "unit": "'000 MT",
       "quantity_kt": 49.73,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-06",
@@ -2482,7 +2482,7 @@
       "unit": "'000 MT",
       "quantity_kt": 132.77,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-06",
@@ -2494,7 +2494,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1460.75,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-06",
@@ -2506,7 +2506,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2321.12,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-06",
@@ -2518,7 +2518,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1478.84,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-06",
@@ -2530,7 +2530,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2693.54,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-06",
@@ -2542,7 +2542,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1245.46,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-06",
@@ -2554,7 +2554,7 @@
       "unit": "'000 MT",
       "quantity_kt": 79.76,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-07",
@@ -2566,7 +2566,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1439.24,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-07",
@@ -2578,7 +2578,7 @@
       "unit": "'000 MT",
       "quantity_kt": 268.44,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-07",
@@ -2590,7 +2590,7 @@
       "unit": "'000 MT",
       "quantity_kt": 889.83,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-07",
@@ -2602,7 +2602,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2680.62,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-07",
@@ -2614,7 +2614,7 @@
       "unit": "'000 MT",
       "quantity_kt": 6830.01,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-07",
@@ -2626,7 +2626,7 @@
       "unit": "'000 MT",
       "quantity_kt": 50.04,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-07",
@@ -2638,7 +2638,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1101.04,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-07",
@@ -2650,7 +2650,7 @@
       "unit": "'000 MT",
       "quantity_kt": 67.61,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-07",
@@ -2662,7 +2662,7 @@
       "unit": "'000 MT",
       "quantity_kt": 120.06,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-07",
@@ -2674,7 +2674,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1359.02,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-07",
@@ -2686,7 +2686,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2433.38,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-07",
@@ -2698,7 +2698,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1474.03,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-07",
@@ -2710,7 +2710,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2598.4,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-07",
@@ -2722,7 +2722,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1330.88,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-07",
@@ -2734,7 +2734,7 @@
       "unit": "'000 MT",
       "quantity_kt": 114.24,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-08",
@@ -2746,7 +2746,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1482.34,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-08",
@@ -2758,7 +2758,7 @@
       "unit": "'000 MT",
       "quantity_kt": 282.43,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-08",
@@ -2770,7 +2770,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1001.21,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-08",
@@ -2782,7 +2782,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2681.54,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-08",
@@ -2794,7 +2794,7 @@
       "unit": "'000 MT",
       "quantity_kt": 6800.97,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-08",
@@ -2806,7 +2806,7 @@
       "unit": "'000 MT",
       "quantity_kt": 78.74,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-08",
@@ -2818,7 +2818,7 @@
       "unit": "'000 MT",
       "quantity_kt": 984.15,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-08",
@@ -2830,7 +2830,7 @@
       "unit": "'000 MT",
       "quantity_kt": 61.57,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-08",
@@ -2842,7 +2842,7 @@
       "unit": "'000 MT",
       "quantity_kt": 102.36,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-08",
@@ -2854,7 +2854,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1350.37,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-08",
@@ -2866,7 +2866,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2484.39,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-08",
@@ -2878,7 +2878,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1548.79,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-08",
@@ -2890,7 +2890,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2710.48,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-08",
@@ -2902,7 +2902,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1247.57,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-08",
@@ -2914,7 +2914,7 @@
       "unit": "'000 MT",
       "quantity_kt": 105.2,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-09",
@@ -2926,7 +2926,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1278.43,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-09",
@@ -2938,7 +2938,7 @@
       "unit": "'000 MT",
       "quantity_kt": 277.59,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-09",
@@ -2950,7 +2950,7 @@
       "unit": "'000 MT",
       "quantity_kt": 991.23,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-09",
@@ -2962,7 +2962,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2605.6,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-09",
@@ -2974,7 +2974,7 @@
       "unit": "'000 MT",
       "quantity_kt": 6344.44,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-09",
@@ -2986,7 +2986,7 @@
       "unit": "'000 MT",
       "quantity_kt": 74.46,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-09",
@@ -2998,7 +2998,7 @@
       "unit": "'000 MT",
       "quantity_kt": 878.52,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-09",
@@ -3010,7 +3010,7 @@
       "unit": "'000 MT",
       "quantity_kt": 66.65,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-09",
@@ -3022,7 +3022,7 @@
       "unit": "'000 MT",
       "quantity_kt": 95.82,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-09",
@@ -3034,7 +3034,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1126.52,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-09",
@@ -3046,7 +3046,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2434.11,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-09",
@@ -3058,7 +3058,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1378.92,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-09",
@@ -3070,7 +3070,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2666.26,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-09",
@@ -3082,7 +3082,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1149.52,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-09",
@@ -3094,7 +3094,7 @@
       "unit": "'000 MT",
       "quantity_kt": 107.51,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-10",
@@ -3106,7 +3106,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1293.19,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-10",
@@ -3118,7 +3118,7 @@
       "unit": "'000 MT",
       "quantity_kt": 436.03,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-10",
@@ -3130,7 +3130,7 @@
       "unit": "'000 MT",
       "quantity_kt": 649.83,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-10",
@@ -3142,7 +3142,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2619.01,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-10",
@@ -3154,7 +3154,7 @@
       "unit": "'000 MT",
       "quantity_kt": 6792.82,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-10",
@@ -3166,7 +3166,7 @@
       "unit": "'000 MT",
       "quantity_kt": 64.91,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-10",
@@ -3178,7 +3178,7 @@
       "unit": "'000 MT",
       "quantity_kt": 958.52,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-10",
@@ -3190,7 +3190,7 @@
       "unit": "'000 MT",
       "quantity_kt": 49.63,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-10",
@@ -3202,7 +3202,7 @@
       "unit": "'000 MT",
       "quantity_kt": 123.88,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-10",
@@ -3214,7 +3214,7 @@
       "unit": "'000 MT",
       "quantity_kt": 903.86,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-10",
@@ -3226,7 +3226,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2390.48,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-10",
@@ -3238,7 +3238,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1442.22,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-10",
@@ -3250,7 +3250,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2947.69,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-10",
@@ -3262,7 +3262,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1090.83,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-10",
@@ -3274,7 +3274,7 @@
       "unit": "'000 MT",
       "quantity_kt": 45.19,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-11",
@@ -3286,7 +3286,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1409.7,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-11",
@@ -3298,7 +3298,7 @@
       "unit": "'000 MT",
       "quantity_kt": 384.13,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-11",
@@ -3310,7 +3310,7 @@
       "unit": "'000 MT",
       "quantity_kt": 638.4,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-11",
@@ -3322,7 +3322,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2797.48,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-11",
@@ -3334,7 +3334,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7164.39,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-11",
@@ -3346,7 +3346,7 @@
       "unit": "'000 MT",
       "quantity_kt": 50.58,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-11",
@@ -3358,7 +3358,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1069.79,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-11",
@@ -3370,7 +3370,7 @@
       "unit": "'000 MT",
       "quantity_kt": 51.45,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-11",
@@ -3382,7 +3382,7 @@
       "unit": "'000 MT",
       "quantity_kt": 117.03,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-11",
@@ -3394,7 +3394,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1076.96,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-11",
@@ -3406,7 +3406,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2480.85,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-11",
@@ -3418,7 +3418,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1472.76,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-11",
@@ -3430,7 +3430,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2745.64,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-11",
@@ -3442,7 +3442,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1251.04,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-11",
@@ -3454,7 +3454,7 @@
       "unit": "'000 MT",
       "quantity_kt": 71.8,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-12",
@@ -3466,7 +3466,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1502.6,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-12",
@@ -3478,7 +3478,7 @@
       "unit": "'000 MT",
       "quantity_kt": 460.83,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-12",
@@ -3490,7 +3490,7 @@
       "unit": "'000 MT",
       "quantity_kt": 730.73,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-12",
@@ -3502,7 +3502,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2937,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-12",
@@ -3514,7 +3514,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7301.8,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-12",
@@ -3526,7 +3526,7 @@
       "unit": "'000 MT",
       "quantity_kt": 54.66,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-12",
@@ -3538,7 +3538,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1167.25,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-12",
@@ -3550,7 +3550,7 @@
       "unit": "'000 MT",
       "quantity_kt": 43.74,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-12",
@@ -3562,7 +3562,7 @@
       "unit": "'000 MT",
       "quantity_kt": 114.17,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-12",
@@ -3574,7 +3574,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1511.27,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-12",
@@ -3586,7 +3586,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2750.64,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-12",
@@ -3598,7 +3598,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1487.87,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-12",
@@ -3610,7 +3610,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3038.01,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-12",
@@ -3622,7 +3622,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1343.54,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2023-12",
@@ -3634,7 +3634,7 @@
       "unit": "'000 MT",
       "quantity_kt": 104.07,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-01",
@@ -3646,7 +3646,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1545.47,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-01",
@@ -3658,7 +3658,7 @@
       "unit": "'000 MT",
       "quantity_kt": 455.24,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-01",
@@ -3670,7 +3670,7 @@
       "unit": "'000 MT",
       "quantity_kt": 710.25,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-01",
@@ -3682,7 +3682,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2505.54,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-01",
@@ -3694,7 +3694,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7012.89,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-01",
@@ -3706,7 +3706,7 @@
       "unit": "'000 MT",
       "quantity_kt": 47.85,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-01",
@@ -3718,7 +3718,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1114.34,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-01",
@@ -3730,7 +3730,7 @@
       "unit": "'000 MT",
       "quantity_kt": 91.11,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-01",
@@ -3742,7 +3742,7 @@
       "unit": "'000 MT",
       "quantity_kt": 111.89,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-01",
@@ -3754,7 +3754,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1316.95,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-01",
@@ -3766,7 +3766,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2436.17,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-01",
@@ -3778,7 +3778,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1688.6,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-01",
@@ -3790,7 +3790,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2587.3,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-01",
@@ -3802,7 +3802,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1284.41,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-01",
@@ -3814,7 +3814,7 @@
       "unit": "'000 MT",
       "quantity_kt": 102.05,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-02",
@@ -3826,7 +3826,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1446.7,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-02",
@@ -3838,7 +3838,7 @@
       "unit": "'000 MT",
       "quantity_kt": 522.52,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-02",
@@ -3850,7 +3850,7 @@
       "unit": "'000 MT",
       "quantity_kt": 707.55,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-02",
@@ -3862,7 +3862,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2654.59,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-02",
@@ -3874,7 +3874,7 @@
       "unit": "'000 MT",
       "quantity_kt": 6837.83,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-02",
@@ -3886,7 +3886,7 @@
       "unit": "'000 MT",
       "quantity_kt": 25.71,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-02",
@@ -3898,7 +3898,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1008.63,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-02",
@@ -3910,7 +3910,7 @@
       "unit": "'000 MT",
       "quantity_kt": 81.75,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-02",
@@ -3922,7 +3922,7 @@
       "unit": "'000 MT",
       "quantity_kt": 87.88,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-02",
@@ -3934,7 +3934,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1389.28,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-02",
@@ -3946,7 +3946,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2281.54,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-02",
@@ -3958,7 +3958,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1642.29,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-02",
@@ -3970,7 +3970,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2520.17,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-02",
@@ -3982,7 +3982,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1199.32,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-02",
@@ -3994,7 +3994,7 @@
       "unit": "'000 MT",
       "quantity_kt": 25.07,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-03",
@@ -4006,7 +4006,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1561.88,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-03",
@@ -4018,7 +4018,7 @@
       "unit": "'000 MT",
       "quantity_kt": 636.64,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-03",
@@ -4030,7 +4030,7 @@
       "unit": "'000 MT",
       "quantity_kt": 802.81,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-03",
@@ -4042,7 +4042,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2616.2,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-03",
@@ -4054,7 +4054,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7464.95,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-03",
@@ -4066,7 +4066,7 @@
       "unit": "'000 MT",
       "quantity_kt": 67.1,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-03",
@@ -4078,7 +4078,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1153.33,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-03",
@@ -4090,7 +4090,7 @@
       "unit": "'000 MT",
       "quantity_kt": 30.74,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-03",
@@ -4102,7 +4102,7 @@
       "unit": "'000 MT",
       "quantity_kt": 110.66,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-03",
@@ -4114,7 +4114,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1464.12,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-03",
@@ -4126,7 +4126,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2664.95,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-03",
@@ -4138,7 +4138,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1667.06,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-03",
@@ -4150,7 +4150,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3190.01,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-03",
@@ -4162,7 +4162,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1358.09,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-03",
@@ -4174,7 +4174,7 @@
       "unit": "'000 MT",
       "quantity_kt": 98.24,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-04",
@@ -4186,7 +4186,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1456.02,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-04",
@@ -4198,7 +4198,7 @@
       "unit": "'000 MT",
       "quantity_kt": 541.44,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-04",
@@ -4210,7 +4210,7 @@
       "unit": "'000 MT",
       "quantity_kt": 95.42,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-04",
@@ -4222,7 +4222,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1961.34,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-04",
@@ -4234,7 +4234,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7835.84,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-04",
@@ -4246,7 +4246,7 @@
       "unit": "'000 MT",
       "quantity_kt": 28.23,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-04",
@@ -4258,7 +4258,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1037.62,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-04",
@@ -4270,7 +4270,7 @@
       "unit": "'000 MT",
       "quantity_kt": 99.76,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-04",
@@ -4282,7 +4282,7 @@
       "unit": "'000 MT",
       "quantity_kt": 491.89,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-04",
@@ -4294,7 +4294,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3165.96,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-04",
@@ -4306,7 +4306,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1535.21,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-04",
@@ -4318,7 +4318,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2930.92,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-04",
@@ -4330,7 +4330,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1226.12,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-04",
@@ -4342,7 +4342,7 @@
       "unit": "'000 MT",
       "quantity_kt": 104.62,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-05",
@@ -4354,7 +4354,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1527.77,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-05",
@@ -4366,7 +4366,7 @@
       "unit": "'000 MT",
       "quantity_kt": 561.74,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-05",
@@ -4378,7 +4378,7 @@
       "unit": "'000 MT",
       "quantity_kt": 32.8,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-05",
@@ -4390,7 +4390,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1907.89,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-05",
@@ -4402,7 +4402,7 @@
       "unit": "'000 MT",
       "quantity_kt": 8097.38,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-05",
@@ -4414,7 +4414,7 @@
       "unit": "'000 MT",
       "quantity_kt": 50.33,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-05",
@@ -4426,7 +4426,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1074.26,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-05",
@@ -4438,7 +4438,7 @@
       "unit": "'000 MT",
       "quantity_kt": 125.32,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-05",
@@ -4450,7 +4450,7 @@
       "unit": "'000 MT",
       "quantity_kt": 531.32,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-05",
@@ -4462,7 +4462,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3595.64,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-05",
@@ -4474,7 +4474,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1565.03,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-05",
@@ -4486,7 +4486,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2738.06,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-05",
@@ -4498,7 +4498,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1266.88,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-05",
@@ -4510,7 +4510,7 @@
       "unit": "'000 MT",
       "quantity_kt": 45.54,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-06",
@@ -4522,7 +4522,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1407.73,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-06",
@@ -4534,7 +4534,7 @@
       "unit": "'000 MT",
       "quantity_kt": 498.78,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-06",
@@ -4546,7 +4546,7 @@
       "unit": "'000 MT",
       "quantity_kt": 810.3,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-06",
@@ -4558,7 +4558,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1803.51,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-06",
@@ -4570,7 +4570,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7525.98,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-06",
@@ -4582,7 +4582,7 @@
       "unit": "'000 MT",
       "quantity_kt": 48.84,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-06",
@@ -4594,7 +4594,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1077.89,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-06",
@@ -4606,7 +4606,7 @@
       "unit": "'000 MT",
       "quantity_kt": 112.85,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-06",
@@ -4618,7 +4618,7 @@
       "unit": "'000 MT",
       "quantity_kt": 495.31,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-06",
@@ -4630,7 +4630,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3353.1,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-06",
@@ -4642,7 +4642,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1458.22,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-06",
@@ -4654,7 +4654,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2779.23,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-06",
@@ -4666,7 +4666,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1199.15,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-06",
@@ -4678,7 +4678,7 @@
       "unit": "'000 MT",
       "quantity_kt": 120.26,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-07",
@@ -4690,7 +4690,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1474.85,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-07",
@@ -4702,7 +4702,7 @@
       "unit": "'000 MT",
       "quantity_kt": 281.6,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-07",
@@ -4714,7 +4714,7 @@
       "unit": "'000 MT",
       "quantity_kt": 32.64,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-07",
@@ -4726,7 +4726,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2208.74,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-07",
@@ -4738,7 +4738,7 @@
       "unit": "'000 MT",
       "quantity_kt": 8180.1,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-07",
@@ -4750,7 +4750,7 @@
       "unit": "'000 MT",
       "quantity_kt": 40.09,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-07",
@@ -4762,7 +4762,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1096.86,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-07",
@@ -4774,7 +4774,7 @@
       "unit": "'000 MT",
       "quantity_kt": 75.03,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-07",
@@ -4786,7 +4786,7 @@
       "unit": "'000 MT",
       "quantity_kt": 513.17,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-07",
@@ -4798,7 +4798,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3303.03,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-07",
@@ -4810,7 +4810,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1738.59,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-07",
@@ -4822,7 +4822,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3041.71,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-07",
@@ -4834,7 +4834,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1296.33,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-07",
@@ -4846,7 +4846,7 @@
       "unit": "'000 MT",
       "quantity_kt": 75.58,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-08",
@@ -4858,7 +4858,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1419.32,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-08",
@@ -4870,7 +4870,7 @@
       "unit": "'000 MT",
       "quantity_kt": 207.52,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-08",
@@ -4878,11 +4878,11 @@
       "month": 8,
       "product_slug": "fuel-oil",
       "product": "Fuel Oil / LSHS",
-      "source_product": "LSHS",
+      "source_product": "FO",
       "unit": "'000 MT",
-      "quantity_kt": 26.22,
+      "quantity_kt": 1008.5,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-08",
@@ -4894,7 +4894,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2039.37,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-08",
@@ -4906,7 +4906,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7118.62,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-08",
@@ -4918,7 +4918,7 @@
       "unit": "'000 MT",
       "quantity_kt": 48.21,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-08",
@@ -4930,7 +4930,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1047.09,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-08",
@@ -4942,7 +4942,7 @@
       "unit": "'000 MT",
       "quantity_kt": 106.39,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-08",
@@ -4954,7 +4954,7 @@
       "unit": "'000 MT",
       "quantity_kt": 525.12,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-08",
@@ -4966,7 +4966,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3459.99,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-08",
@@ -4978,7 +4978,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1458.39,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-08",
@@ -4990,7 +4990,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2893.74,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-08",
@@ -5002,7 +5002,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1243.53,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-08",
@@ -5014,7 +5014,7 @@
       "unit": "'000 MT",
       "quantity_kt": 101.24,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-09",
@@ -5026,7 +5026,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1518.02,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-09",
@@ -5038,7 +5038,7 @@
       "unit": "'000 MT",
       "quantity_kt": 209.64,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-09",
@@ -5046,11 +5046,11 @@
       "month": 9,
       "product_slug": "fuel-oil",
       "product": "Fuel Oil / LSHS",
-      "source_product": "FO",
+      "source_product": "LSHS",
       "unit": "'000 MT",
-      "quantity_kt": 1016.61,
+      "quantity_kt": 38.48,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-09",
@@ -5062,7 +5062,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2441.46,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-09",
@@ -5074,7 +5074,7 @@
       "unit": "'000 MT",
       "quantity_kt": 6545.75,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-09",
@@ -5086,7 +5086,7 @@
       "unit": "'000 MT",
       "quantity_kt": 80.44,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-09",
@@ -5098,7 +5098,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1002.25,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-09",
@@ -5110,7 +5110,7 @@
       "unit": "'000 MT",
       "quantity_kt": 88.62,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-09",
@@ -5122,7 +5122,7 @@
       "unit": "'000 MT",
       "quantity_kt": 534.54,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-09",
@@ -5134,7 +5134,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3319.86,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-09",
@@ -5146,7 +5146,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1442.93,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-09",
@@ -5158,7 +5158,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3279.44,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-09",
@@ -5170,7 +5170,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1131.35,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-09",
@@ -5182,7 +5182,7 @@
       "unit": "'000 MT",
       "quantity_kt": 75,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-10",
@@ -5194,7 +5194,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1518.13,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-10",
@@ -5206,7 +5206,7 @@
       "unit": "'000 MT",
       "quantity_kt": 297.76,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-10",
@@ -5214,11 +5214,11 @@
       "month": 10,
       "product_slug": "fuel-oil",
       "product": "Fuel Oil / LSHS",
-      "source_product": "LSHS",
+      "source_product": "FO",
       "unit": "'000 MT",
-      "quantity_kt": 28.89,
+      "quantity_kt": 894.05,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-10",
@@ -5230,7 +5230,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2228.55,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-10",
@@ -5242,7 +5242,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7198.13,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-10",
@@ -5254,7 +5254,7 @@
       "unit": "'000 MT",
       "quantity_kt": 62.78,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-10",
@@ -5266,7 +5266,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1039.5,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-10",
@@ -5278,7 +5278,7 @@
       "unit": "'000 MT",
       "quantity_kt": 89.84,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-10",
@@ -5290,7 +5290,7 @@
       "unit": "'000 MT",
       "quantity_kt": 580.95,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-10",
@@ -5302,7 +5302,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3283.56,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-10",
@@ -5314,7 +5314,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1505.6,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-10",
@@ -5326,7 +5326,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2940.57,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-10",
@@ -5338,7 +5338,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1211.36,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-10",
@@ -5350,7 +5350,7 @@
       "unit": "'000 MT",
       "quantity_kt": 76.99,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-11",
@@ -5362,7 +5362,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1555.36,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-11",
@@ -5374,7 +5374,7 @@
       "unit": "'000 MT",
       "quantity_kt": 411,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-11",
@@ -5382,11 +5382,11 @@
       "month": 11,
       "product_slug": "fuel-oil",
       "product": "Fuel Oil / LSHS",
-      "source_product": "LSHS",
+      "source_product": "FO",
       "unit": "'000 MT",
-      "quantity_kt": 49.57,
+      "quantity_kt": 741.15,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-11",
@@ -5398,7 +5398,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2109.16,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-11",
@@ -5410,7 +5410,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7562.61,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-11",
@@ -5422,7 +5422,7 @@
       "unit": "'000 MT",
       "quantity_kt": 59.46,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-11",
@@ -5434,7 +5434,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1025.44,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-11",
@@ -5446,7 +5446,7 @@
       "unit": "'000 MT",
       "quantity_kt": 122.75,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-11",
@@ -5458,7 +5458,7 @@
       "unit": "'000 MT",
       "quantity_kt": 408.79,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-11",
@@ -5470,7 +5470,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3578.84,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-11",
@@ -5482,7 +5482,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1408.37,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-11",
@@ -5494,7 +5494,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3005.41,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-11",
@@ -5506,7 +5506,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1254.56,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-11",
@@ -5518,7 +5518,7 @@
       "unit": "'000 MT",
       "quantity_kt": 98.11,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-12",
@@ -5530,7 +5530,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1660.16,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-12",
@@ -5542,7 +5542,7 @@
       "unit": "'000 MT",
       "quantity_kt": 571.29,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-12",
@@ -5554,7 +5554,7 @@
       "unit": "'000 MT",
       "quantity_kt": 42.5,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-12",
@@ -5566,7 +5566,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2278.03,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-12",
@@ -5578,7 +5578,7 @@
       "unit": "'000 MT",
       "quantity_kt": 8286.67,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-12",
@@ -5590,7 +5590,7 @@
       "unit": "'000 MT",
       "quantity_kt": 57.37,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-12",
@@ -5602,7 +5602,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1123.28,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-12",
@@ -5614,7 +5614,7 @@
       "unit": "'000 MT",
       "quantity_kt": 128.85,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-12",
@@ -5626,7 +5626,7 @@
       "unit": "'000 MT",
       "quantity_kt": 563.17,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-12",
@@ -5638,7 +5638,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3814.52,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-12",
@@ -5650,7 +5650,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1525.89,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-12",
@@ -5662,7 +5662,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2968.87,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-12",
@@ -5674,7 +5674,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1312.11,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2024-12",
@@ -5686,7 +5686,7 @@
       "unit": "'000 MT",
       "quantity_kt": 86.76,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-01",
@@ -5698,7 +5698,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1424.58,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-01",
@@ -5710,7 +5710,7 @@
       "unit": "'000 MT",
       "quantity_kt": 504.76,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-01",
@@ -5718,11 +5718,11 @@
       "month": 1,
       "product_slug": "fuel-oil",
       "product": "Fuel Oil / LSHS",
-      "source_product": "FO",
+      "source_product": "LSHS",
       "unit": "'000 MT",
-      "quantity_kt": 846.03,
+      "quantity_kt": 47.65,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-01",
@@ -5734,7 +5734,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2476.53,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-01",
@@ -5746,7 +5746,7 @@
       "unit": "'000 MT",
       "quantity_kt": 8294.09,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-01",
@@ -5758,7 +5758,7 @@
       "unit": "'000 MT",
       "quantity_kt": 42.41,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-01",
@@ -5770,7 +5770,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1183.3,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-01",
@@ -5782,7 +5782,7 @@
       "unit": "'000 MT",
       "quantity_kt": 125.24,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-01",
@@ -5794,7 +5794,7 @@
       "unit": "'000 MT",
       "quantity_kt": 471.59,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-01",
@@ -5806,7 +5806,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3776,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-01",
@@ -5818,7 +5818,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1527.01,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-01",
@@ -5830,7 +5830,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2749.56,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-01",
@@ -5842,7 +5842,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1315.89,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-01",
@@ -5854,7 +5854,7 @@
       "unit": "'000 MT",
       "quantity_kt": 87.43,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-02",
@@ -5866,7 +5866,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1303.34,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-02",
@@ -5878,7 +5878,7 @@
       "unit": "'000 MT",
       "quantity_kt": 544.53,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-02",
@@ -5890,7 +5890,7 @@
       "unit": "'000 MT",
       "quantity_kt": 47.03,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-02",
@@ -5902,7 +5902,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2193.24,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-02",
@@ -5914,7 +5914,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7372.59,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-02",
@@ -5926,7 +5926,7 @@
       "unit": "'000 MT",
       "quantity_kt": 48.01,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-02",
@@ -5938,7 +5938,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1008.67,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-02",
@@ -5950,7 +5950,7 @@
       "unit": "'000 MT",
       "quantity_kt": 98.6,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-02",
@@ -5962,7 +5962,7 @@
       "unit": "'000 MT",
       "quantity_kt": 433.6,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-02",
@@ -5974,7 +5974,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3631.23,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-02",
@@ -5986,7 +5986,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1284.13,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-02",
@@ -5998,7 +5998,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2621.75,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-02",
@@ -6010,7 +6010,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1190.42,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-02",
@@ -6022,7 +6022,7 @@
       "unit": "'000 MT",
       "quantity_kt": 71.73,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-03",
@@ -6034,7 +6034,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1489.25,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-03",
@@ -6046,7 +6046,7 @@
       "unit": "'000 MT",
       "quantity_kt": 673.29,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-03",
@@ -6054,11 +6054,11 @@
       "month": 3,
       "product_slug": "fuel-oil",
       "product": "Fuel Oil / LSHS",
-      "source_product": "FO",
+      "source_product": "LSHS",
       "unit": "'000 MT",
-      "quantity_kt": 756.94,
+      "quantity_kt": 57.84,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-03",
@@ -6070,7 +6070,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2402.94,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-03",
@@ -6082,7 +6082,7 @@
       "unit": "'000 MT",
       "quantity_kt": 8152.64,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-03",
@@ -6094,7 +6094,7 @@
       "unit": "'000 MT",
       "quantity_kt": 65.61,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-03",
@@ -6106,7 +6106,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1071.63,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-03",
@@ -6118,7 +6118,7 @@
       "unit": "'000 MT",
       "quantity_kt": 126.45,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-03",
@@ -6130,7 +6130,7 @@
       "unit": "'000 MT",
       "quantity_kt": 536.15,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-03",
@@ -6142,7 +6142,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3897.26,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-03",
@@ -6154,7 +6154,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1475.03,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-03",
@@ -6166,7 +6166,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2803.42,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-03",
@@ -6178,7 +6178,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1315.72,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-03",
@@ -6190,7 +6190,7 @@
       "unit": "'000 MT",
       "quantity_kt": 65.22,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-04",
@@ -6202,7 +6202,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1440.67,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-04",
@@ -6214,7 +6214,7 @@
       "unit": "'000 MT",
       "quantity_kt": 524.5,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-04",
@@ -6226,7 +6226,7 @@
       "unit": "'000 MT",
       "quantity_kt": 654.35,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-04",
@@ -6238,7 +6238,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1677.4,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-04",
@@ -6250,7 +6250,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7786.06,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-04",
@@ -6262,7 +6262,7 @@
       "unit": "'000 MT",
       "quantity_kt": 62.33,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-04",
@@ -6274,7 +6274,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1007.87,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-04",
@@ -6286,7 +6286,7 @@
       "unit": "'000 MT",
       "quantity_kt": 103.61,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-04",
@@ -6298,7 +6298,7 @@
       "unit": "'000 MT",
       "quantity_kt": 613.55,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-04",
@@ -6310,7 +6310,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3305.36,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-04",
@@ -6322,7 +6322,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1457.27,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-04",
@@ -6334,7 +6334,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2488.93,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-04",
@@ -6346,7 +6346,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1124.26,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-04",
@@ -6358,7 +6358,7 @@
       "unit": "'000 MT",
       "quantity_kt": 92.29,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-05",
@@ -6370,7 +6370,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1515.46,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-05",
@@ -6382,7 +6382,7 @@
       "unit": "'000 MT",
       "quantity_kt": 522.72,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-05",
@@ -6390,11 +6390,11 @@
       "month": 5,
       "product_slug": "fuel-oil",
       "product": "Fuel Oil / LSHS",
-      "source_product": "FO",
+      "source_product": "LSHS",
       "unit": "'000 MT",
-      "quantity_kt": 813.1,
+      "quantity_kt": 45.1,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-05",
@@ -6406,7 +6406,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2019.02,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-05",
@@ -6418,7 +6418,7 @@
       "unit": "'000 MT",
       "quantity_kt": 8205.26,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-05",
@@ -6430,7 +6430,7 @@
       "unit": "'000 MT",
       "quantity_kt": 66.14,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-05",
@@ -6442,7 +6442,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1071.97,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-05",
@@ -6454,7 +6454,7 @@
       "unit": "'000 MT",
       "quantity_kt": 104.06,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-05",
@@ -6466,7 +6466,7 @@
       "unit": "'000 MT",
       "quantity_kt": 411.19,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-05",
@@ -6478,7 +6478,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3750.33,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-05",
@@ -6490,7 +6490,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1655.44,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-05",
@@ -6502,7 +6502,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2802.8,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-05",
@@ -6514,7 +6514,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1186.84,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-05",
@@ -6526,7 +6526,7 @@
       "unit": "'000 MT",
       "quantity_kt": 96.24,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-06",
@@ -6538,7 +6538,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1366.96,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-06",
@@ -6550,7 +6550,7 @@
       "unit": "'000 MT",
       "quantity_kt": 412.93,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-06",
@@ -6562,7 +6562,7 @@
       "unit": "'000 MT",
       "quantity_kt": 32.32,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-06",
@@ -6574,7 +6574,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2043.92,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-06",
@@ -6586,7 +6586,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7950.52,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-06",
@@ -6598,7 +6598,7 @@
       "unit": "'000 MT",
       "quantity_kt": 57.2,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-06",
@@ -6610,7 +6610,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1056.86,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-06",
@@ -6622,7 +6622,7 @@
       "unit": "'000 MT",
       "quantity_kt": 115.29,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-06",
@@ -6634,7 +6634,7 @@
       "unit": "'000 MT",
       "quantity_kt": 398.46,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-06",
@@ -6646,7 +6646,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3564.65,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-06",
@@ -6658,7 +6658,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1624.27,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-06",
@@ -6670,7 +6670,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2759.82,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-06",
@@ -6682,7 +6682,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1226.7,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-06",
@@ -6694,7 +6694,7 @@
       "unit": "'000 MT",
       "quantity_kt": 76.55,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-07",
@@ -6706,7 +6706,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1410.01,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-07",
@@ -6718,7 +6718,7 @@
       "unit": "'000 MT",
       "quantity_kt": 266.12,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-07",
@@ -6730,7 +6730,7 @@
       "unit": "'000 MT",
       "quantity_kt": 945.48,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-07",
@@ -6742,7 +6742,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2202,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-07",
@@ -6754,7 +6754,7 @@
       "unit": "'000 MT",
       "quantity_kt": 8290.78,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-07",
@@ -6766,7 +6766,7 @@
       "unit": "'000 MT",
       "quantity_kt": 68.97,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-07",
@@ -6778,7 +6778,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1128.72,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-07",
@@ -6790,7 +6790,7 @@
       "unit": "'000 MT",
       "quantity_kt": 114.27,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-07",
@@ -6802,7 +6802,7 @@
       "unit": "'000 MT",
       "quantity_kt": 426.26,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-07",
@@ -6814,7 +6814,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3700.39,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-07",
@@ -6826,7 +6826,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1699.02,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-07",
@@ -6838,7 +6838,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2457.84,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-07",
@@ -6850,7 +6850,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1234.79,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-07",
@@ -6862,7 +6862,7 @@
       "unit": "'000 MT",
       "quantity_kt": 95.6,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-08",
@@ -6874,7 +6874,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1371.02,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-08",
@@ -6886,7 +6886,7 @@
       "unit": "'000 MT",
       "quantity_kt": 215.83,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-08",
@@ -6894,11 +6894,11 @@
       "month": 8,
       "product_slug": "fuel-oil",
       "product": "Fuel Oil / LSHS",
-      "source_product": "LSHS",
+      "source_product": "FO",
       "unit": "'000 MT",
-      "quantity_kt": 46.27,
+      "quantity_kt": 939.81,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-08",
@@ -6910,7 +6910,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2408.69,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-08",
@@ -6922,7 +6922,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7337.98,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-08",
@@ -6934,7 +6934,7 @@
       "unit": "'000 MT",
       "quantity_kt": 61.03,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-08",
@@ -6946,7 +6946,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1062.91,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-08",
@@ -6958,7 +6958,7 @@
       "unit": "'000 MT",
       "quantity_kt": 125.25,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-08",
@@ -6970,7 +6970,7 @@
       "unit": "'000 MT",
       "quantity_kt": 452.31,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-08",
@@ -6982,7 +6982,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3865.77,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-08",
@@ -6994,7 +6994,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1448.94,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-08",
@@ -7006,7 +7006,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2840.47,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-08",
@@ -7018,7 +7018,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1181.72,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-08",
@@ -7030,7 +7030,7 @@
       "unit": "'000 MT",
       "quantity_kt": 120.59,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-09",
@@ -7042,7 +7042,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1241.72,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-09",
@@ -7054,7 +7054,7 @@
       "unit": "'000 MT",
       "quantity_kt": 260.72,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-09",
@@ -7062,11 +7062,11 @@
       "month": 9,
       "product_slug": "fuel-oil",
       "product": "Fuel Oil / LSHS",
-      "source_product": "FO",
+      "source_product": "LSHS",
       "unit": "'000 MT",
-      "quantity_kt": 777.64,
+      "quantity_kt": 52.15,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-09",
@@ -7078,7 +7078,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2406.6,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-09",
@@ -7090,7 +7090,7 @@
       "unit": "'000 MT",
       "quantity_kt": 6954.96,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-09",
@@ -7102,7 +7102,7 @@
       "unit": "'000 MT",
       "quantity_kt": 67.98,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-09",
@@ -7114,7 +7114,7 @@
       "unit": "'000 MT",
       "quantity_kt": 951.27,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-09",
@@ -7126,7 +7126,7 @@
       "unit": "'000 MT",
       "quantity_kt": 123.61,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-09",
@@ -7138,7 +7138,7 @@
       "unit": "'000 MT",
       "quantity_kt": 505.89,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-09",
@@ -7150,7 +7150,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3523.68,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-09",
@@ -7162,7 +7162,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1349.52,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-09",
@@ -7174,7 +7174,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2587.03,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-09",
@@ -7186,7 +7186,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1102.85,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-09",
@@ -7198,7 +7198,7 @@
       "unit": "'000 MT",
       "quantity_kt": 77.4,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-10",
@@ -7210,7 +7210,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1516.03,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-10",
@@ -7222,7 +7222,7 @@
       "unit": "'000 MT",
       "quantity_kt": 358.06,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-10",
@@ -7234,7 +7234,7 @@
       "unit": "'000 MT",
       "quantity_kt": 771.67,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-10",
@@ -7246,7 +7246,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2409.88,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-10",
@@ -7258,7 +7258,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7844.33,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-10",
@@ -7270,7 +7270,7 @@
       "unit": "'000 MT",
       "quantity_kt": 54.28,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-10",
@@ -7282,7 +7282,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1072.6,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-10",
@@ -7294,7 +7294,7 @@
       "unit": "'000 MT",
       "quantity_kt": 96.86,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-10",
@@ -7306,7 +7306,7 @@
       "unit": "'000 MT",
       "quantity_kt": 464,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-10",
@@ -7318,7 +7318,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3827.97,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-10",
@@ -7330,7 +7330,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1541.39,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-10",
@@ -7342,7 +7342,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2786.13,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-10",
@@ -7354,7 +7354,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1309.72,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-10",
@@ -7366,7 +7366,7 @@
       "unit": "'000 MT",
       "quantity_kt": 83.92,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-11",
@@ -7378,7 +7378,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1356.41,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-11",
@@ -7390,7 +7390,7 @@
       "unit": "'000 MT",
       "quantity_kt": 493.91,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-11",
@@ -7398,11 +7398,11 @@
       "month": 11,
       "product_slug": "fuel-oil",
       "product": "Fuel Oil / LSHS",
-      "source_product": "LSHS",
+      "source_product": "FO",
       "unit": "'000 MT",
-      "quantity_kt": 31.05,
+      "quantity_kt": 792.18,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-11",
@@ -7414,7 +7414,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2166.91,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-11",
@@ -7426,7 +7426,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7526.28,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-11",
@@ -7438,7 +7438,7 @@
       "unit": "'000 MT",
       "quantity_kt": 58.74,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-11",
@@ -7450,7 +7450,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1035.64,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-11",
@@ -7462,7 +7462,7 @@
       "unit": "'000 MT",
       "quantity_kt": 105.91,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-11",
@@ -7474,7 +7474,7 @@
       "unit": "'000 MT",
       "quantity_kt": 471.74,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-11",
@@ -7486,7 +7486,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3756.18,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-11",
@@ -7498,7 +7498,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1477.88,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-11",
@@ -7510,7 +7510,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2715.22,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-11",
@@ -7522,7 +7522,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1267.17,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-11",
@@ -7534,7 +7534,7 @@
       "unit": "'000 MT",
       "quantity_kt": 78.98,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-12",
@@ -7546,7 +7546,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1433.1,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-12",
@@ -7558,7 +7558,7 @@
       "unit": "'000 MT",
       "quantity_kt": 566.39,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-12",
@@ -7570,7 +7570,7 @@
       "unit": "'000 MT",
       "quantity_kt": 53.28,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-12",
@@ -7582,7 +7582,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2098.14,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-12",
@@ -7594,7 +7594,7 @@
       "unit": "'000 MT",
       "quantity_kt": 8387.61,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-12",
@@ -7606,7 +7606,7 @@
       "unit": "'000 MT",
       "quantity_kt": 40.68,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-12",
@@ -7618,7 +7618,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1115.49,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-12",
@@ -7630,7 +7630,7 @@
       "unit": "'000 MT",
       "quantity_kt": 138.18,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-12",
@@ -7642,7 +7642,7 @@
       "unit": "'000 MT",
       "quantity_kt": 480.26,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-12",
@@ -7654,7 +7654,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3977.47,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-12",
@@ -7666,7 +7666,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1683.82,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-12",
@@ -7678,7 +7678,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2882.29,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-12",
@@ -7690,7 +7690,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1298.39,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2025-12",
@@ -7702,7 +7702,7 @@
       "unit": "'000 MT",
       "quantity_kt": 96.14,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-01",
@@ -7714,7 +7714,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1343.22,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-01",
@@ -7726,7 +7726,7 @@
       "unit": "'000 MT",
       "quantity_kt": 546.69,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-01",
@@ -7734,11 +7734,11 @@
       "month": 1,
       "product_slug": "fuel-oil",
       "product": "Fuel Oil / LSHS",
-      "source_product": "FO",
+      "source_product": "LSHS",
       "unit": "'000 MT",
-      "quantity_kt": 788.47,
+      "quantity_kt": 46.56,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-01",
@@ -7750,7 +7750,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2201.82,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-01",
@@ -7762,7 +7762,7 @@
       "unit": "'000 MT",
       "quantity_kt": 8588.97,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-01",
@@ -7774,7 +7774,7 @@
       "unit": "'000 MT",
       "quantity_kt": 45.08,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-01",
@@ -7786,7 +7786,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1158.47,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-01",
@@ -7798,7 +7798,7 @@
       "unit": "'000 MT",
       "quantity_kt": 141.4,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-01",
@@ -7810,7 +7810,7 @@
       "unit": "'000 MT",
       "quantity_kt": 563.41,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-01",
@@ -7822,7 +7822,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3608.53,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-01",
@@ -7834,7 +7834,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1593.63,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-01",
@@ -7846,7 +7846,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2963.24,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-01",
@@ -7858,7 +7858,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1334.29,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-01",
@@ -7870,7 +7870,7 @@
       "unit": "'000 MT",
       "quantity_kt": 56.81,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-02",
@@ -7882,7 +7882,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1183.96,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-02",
@@ -7894,7 +7894,7 @@
       "unit": "'000 MT",
       "quantity_kt": 587.07,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-02",
@@ -7902,11 +7902,11 @@
       "month": 2,
       "product_slug": "fuel-oil",
       "product": "Fuel Oil / LSHS",
-      "source_product": "FO",
+      "source_product": "LSHS",
       "unit": "'000 MT",
-      "quantity_kt": 799.01,
+      "quantity_kt": 56.03,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-02",
@@ -7918,7 +7918,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1558.55,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-02",
@@ -7930,7 +7930,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7996.24,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-02",
@@ -7942,7 +7942,7 @@
       "unit": "'000 MT",
       "quantity_kt": 55.58,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-02",
@@ -7954,7 +7954,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1061.67,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-02",
@@ -7966,7 +7966,7 @@
       "unit": "'000 MT",
       "quantity_kt": 134.35,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-02",
@@ -7978,7 +7978,7 @@
       "unit": "'000 MT",
       "quantity_kt": 437.58,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-02",
@@ -7990,7 +7990,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3407.8,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-02",
@@ -8002,7 +8002,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1412.02,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-02",
@@ -8014,7 +8014,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2473.5,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-02",
@@ -8026,7 +8026,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1221.39,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-02",
@@ -8038,7 +8038,7 @@
       "unit": "'000 MT",
       "quantity_kt": 85.72,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-03",
@@ -8050,7 +8050,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1254.62,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-03",
@@ -8062,7 +8062,7 @@
       "unit": "'000 MT",
       "quantity_kt": 605.34,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-03",
@@ -8070,11 +8070,11 @@
       "month": 3,
       "product_slug": "fuel-oil",
       "product": "Fuel Oil / LSHS",
-      "source_product": "LSHS",
+      "source_product": "FO",
       "unit": "'000 MT",
-      "quantity_kt": 43.83,
+      "quantity_kt": 968.15,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-03",
@@ -8086,7 +8086,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1870.87,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-03",
@@ -8098,7 +8098,7 @@
       "unit": "'000 MT",
       "quantity_kt": 8906.9,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-03",
@@ -8110,7 +8110,7 @@
       "unit": "'000 MT",
       "quantity_kt": 52.59,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-03",
@@ -8122,7 +8122,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1394.07,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-03",
@@ -8134,7 +8134,7 @@
       "unit": "'000 MT",
       "quantity_kt": 153.17,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-03",
@@ -8146,7 +8146,7 @@
       "unit": "'000 MT",
       "quantity_kt": 333.62,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-03",
@@ -8158,7 +8158,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3930.7,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-03",
@@ -8170,7 +8170,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1416.92,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-03",
@@ -8182,7 +8182,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2802,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-03",
@@ -8194,7 +8194,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1282.74,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-03",
@@ -8206,7 +8206,7 @@
       "unit": "'000 MT",
       "quantity_kt": 69.69,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-04",
@@ -8218,7 +8218,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1226.63,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-04",
@@ -8230,7 +8230,7 @@
       "unit": "'000 MT",
       "quantity_kt": 362.33,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-04",
@@ -8238,11 +8238,11 @@
       "month": 4,
       "product_slug": "fuel-oil",
       "product": "Fuel Oil / LSHS",
-      "source_product": "LSHS",
+      "source_product": "FO",
       "unit": "'000 MT",
-      "quantity_kt": 198.87,
+      "quantity_kt": 671.08,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-04",
@@ -8254,7 +8254,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1671.68,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-04",
@@ -8266,7 +8266,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7874.56,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-04",
@@ -8278,7 +8278,7 @@
       "unit": "'000 MT",
       "quantity_kt": 72.83,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-04",
@@ -8290,7 +8290,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1345.8,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-04",
@@ -8302,7 +8302,7 @@
       "unit": "'000 MT",
       "quantity_kt": 152.02,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-04",
@@ -8314,7 +8314,7 @@
       "unit": "'000 MT",
       "quantity_kt": 257.85,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-04",
@@ -8326,7 +8326,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3404.75,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-04",
@@ -8338,7 +8338,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1595.92,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-04",
@@ -8350,7 +8350,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2373.91,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-04",
@@ -8362,7 +8362,7 @@
       "unit": "'000 MT",
       "quantity_kt": 979.26,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-04",
@@ -8374,7 +8374,7 @@
       "unit": "'000 MT",
       "quantity_kt": 92.79,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-05",
@@ -8386,7 +8386,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1245.34,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-05",
@@ -8398,7 +8398,7 @@
       "unit": "'000 MT",
       "quantity_kt": 211.41,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-05",
@@ -8406,11 +8406,11 @@
       "month": 5,
       "product_slug": "fuel-oil",
       "product": "Fuel Oil / LSHS",
-      "source_product": "LSHS",
+      "source_product": "FO",
       "unit": "'000 MT",
-      "quantity_kt": 71.13,
+      "quantity_kt": 943.22,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-05",
@@ -8422,7 +8422,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1509.7,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-05",
@@ -8434,7 +8434,7 @@
       "unit": "'000 MT",
       "quantity_kt": 8185.05,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-05",
@@ -8446,7 +8446,7 @@
       "unit": "'000 MT",
       "quantity_kt": 33.16,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-05",
@@ -8458,7 +8458,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1417.27,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-05",
@@ -8470,7 +8470,7 @@
       "unit": "'000 MT",
       "quantity_kt": 129.14,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-05",
@@ -8482,7 +8482,7 @@
       "unit": "'000 MT",
       "quantity_kt": 206.49,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-05",
@@ -8494,7 +8494,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3704.32,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-05",
@@ -8506,7 +8506,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1452.85,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-05",
@@ -8518,7 +8518,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1997.77,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-05",
@@ -8530,7 +8530,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1051.58,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-05",
@@ -8542,7 +8542,7 @@
       "unit": "'000 MT",
       "quantity_kt": 73.83,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-06",
@@ -8554,7 +8554,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1145.06,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-06",
@@ -8566,7 +8566,7 @@
       "unit": "'000 MT",
       "quantity_kt": 276.37,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-06",
@@ -8574,11 +8574,11 @@
       "month": 6,
       "product_slug": "fuel-oil",
       "product": "Fuel Oil / LSHS",
-      "source_product": "FO",
+      "source_product": "LSHS",
       "unit": "'000 MT",
-      "quantity_kt": 819.59,
+      "quantity_kt": 138.75,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-06",
@@ -8590,7 +8590,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1425.91,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-06",
@@ -8602,7 +8602,7 @@
       "unit": "'000 MT",
       "quantity_kt": 8262.6,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-06",
@@ -8614,7 +8614,7 @@
       "unit": "'000 MT",
       "quantity_kt": 54.02,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-06",
@@ -8626,7 +8626,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1494.81,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-06",
@@ -8638,7 +8638,7 @@
       "unit": "'000 MT",
       "quantity_kt": 130.71,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-06",
@@ -8650,7 +8650,7 @@
       "unit": "'000 MT",
       "quantity_kt": 330.52,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-06",
@@ -8662,7 +8662,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3884.52,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-06",
@@ -8674,7 +8674,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1407.87,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-06",
@@ -8686,7 +8686,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2071.74,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-06",
@@ -8698,7 +8698,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1013.57,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-06",
@@ -8710,7 +8710,7 @@
       "unit": "'000 MT",
       "quantity_kt": 78.6,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-07",
@@ -8722,7 +8722,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1254.86,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-07",
@@ -8734,7 +8734,7 @@
       "unit": "'000 MT",
       "quantity_kt": 262.11,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-07",
@@ -8742,11 +8742,11 @@
       "month": 7,
       "product_slug": "fuel-oil",
       "product": "Fuel Oil / LSHS",
-      "source_product": "LSHS",
+      "source_product": "FO",
       "unit": "'000 MT",
-      "quantity_kt": 45.31,
+      "quantity_kt": 1061.45,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-07",
@@ -8758,7 +8758,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2255.64,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-07",
@@ -8770,7 +8770,7 @@
       "unit": "'000 MT",
       "quantity_kt": 8121.42,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-07",
@@ -8782,7 +8782,7 @@
       "unit": "'000 MT",
       "quantity_kt": 44.09,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-07",
@@ -8794,7 +8794,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1214.18,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-07",
@@ -8806,7 +8806,7 @@
       "unit": "'000 MT",
       "quantity_kt": 119.65,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-07",
@@ -8818,7 +8818,7 @@
       "unit": "'000 MT",
       "quantity_kt": 393.37,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-07",
@@ -8830,7 +8830,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3946.22,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-07",
@@ -8842,7 +8842,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1606.86,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-07",
@@ -8854,7 +8854,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3174.28,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-07",
@@ -8866,7 +8866,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1181.24,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-07",
@@ -8878,7 +8878,7 @@
       "unit": "'000 MT",
       "quantity_kt": 102.2,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-08",
@@ -8890,7 +8890,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1141.94,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-08",
@@ -8902,7 +8902,7 @@
       "unit": "'000 MT",
       "quantity_kt": 250.29,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-08",
@@ -8910,11 +8910,11 @@
       "month": 8,
       "product_slug": "fuel-oil",
       "product": "Fuel Oil / LSHS",
-      "source_product": "FO",
+      "source_product": "LSHS",
       "unit": "'000 MT",
-      "quantity_kt": 1169.07,
+      "quantity_kt": 58.45,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-08",
@@ -8926,7 +8926,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2299.26,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-08",
@@ -8938,7 +8938,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7843.89,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-08",
@@ -8950,7 +8950,7 @@
       "unit": "'000 MT",
       "quantity_kt": 42.92,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-08",
@@ -8962,7 +8962,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1155.42,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-08",
@@ -8974,7 +8974,7 @@
       "unit": "'000 MT",
       "quantity_kt": 139.79,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-08",
@@ -8986,7 +8986,7 @@
       "unit": "'000 MT",
       "quantity_kt": 267.42,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-08",
@@ -8998,7 +8998,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3845.43,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-08",
@@ -9010,7 +9010,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1458.65,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-08",
@@ -9022,7 +9022,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3306.47,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-08",
@@ -9034,7 +9034,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1194.58,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-08",
@@ -9046,7 +9046,7 @@
       "unit": "'000 MT",
       "quantity_kt": 77.5,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-09",
@@ -9058,7 +9058,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1304.57,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-09",
@@ -9070,7 +9070,7 @@
       "unit": "'000 MT",
       "quantity_kt": 306.93,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-09",
@@ -9082,7 +9082,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1020.19,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-09",
@@ -9094,7 +9094,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2191.12,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-09",
@@ -9106,7 +9106,7 @@
       "unit": "'000 MT",
       "quantity_kt": 7473.2,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-09",
@@ -9118,7 +9118,7 @@
       "unit": "'000 MT",
       "quantity_kt": 43.04,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-09",
@@ -9130,7 +9130,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1230.15,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-09",
@@ -9142,7 +9142,7 @@
       "unit": "'000 MT",
       "quantity_kt": 151.47,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-09",
@@ -9154,7 +9154,7 @@
       "unit": "'000 MT",
       "quantity_kt": 219.09,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-09",
@@ -9166,7 +9166,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3860.12,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-09",
@@ -9178,7 +9178,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1412.52,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-09",
@@ -9190,7 +9190,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3375.24,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-09",
@@ -9202,7 +9202,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1180.92,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-09",
@@ -9214,7 +9214,7 @@
       "unit": "'000 MT",
       "quantity_kt": 78.59,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-10",
@@ -9226,7 +9226,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1348.59,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-10",
@@ -9238,7 +9238,7 @@
       "unit": "'000 MT",
       "quantity_kt": 494.81,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-10",
@@ -9246,11 +9246,11 @@
       "month": 10,
       "product_slug": "fuel-oil",
       "product": "Fuel Oil / LSHS",
-      "source_product": "FO",
+      "source_product": "LSHS",
       "unit": "'000 MT",
-      "quantity_kt": 919.7,
+      "quantity_kt": 64.24,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-10",
@@ -9262,7 +9262,7 @@
       "unit": "'000 MT",
       "quantity_kt": 2359.72,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-10",
@@ -9274,7 +9274,7 @@
       "unit": "'000 MT",
       "quantity_kt": 8087,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-10",
@@ -9286,7 +9286,7 @@
       "unit": "'000 MT",
       "quantity_kt": 54.03,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-10",
@@ -9298,7 +9298,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1329.38,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-10",
@@ -9310,7 +9310,7 @@
       "unit": "'000 MT",
       "quantity_kt": 140.08,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-10",
@@ -9322,7 +9322,7 @@
       "unit": "'000 MT",
       "quantity_kt": 267.02,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-10",
@@ -9334,7 +9334,7 @@
       "unit": "'000 MT",
       "quantity_kt": 3942.04,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-10",
@@ -9346,7 +9346,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1424.99,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-10",
@@ -9356,9 +9356,9 @@
       "product": "Others",
       "source_product": "Others",
       "unit": "'000 MT",
-      "quantity_kt": 3153.46,
+      "quantity_kt": 2965.91,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-10",
@@ -9370,7 +9370,7 @@
       "unit": "'000 MT",
       "quantity_kt": 1301.63,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
     },
     {
       "period": "2026-10",
@@ -9382,7 +9382,175 @@
       "unit": "'000 MT",
       "quantity_kt": 112.47,
       "provisional": false,
-      "updated_date": "2026-12-17"
+      "updated_date": "2026-12-18"
+    },
+    {
+      "period": "2026-11",
+      "year": 2026,
+      "month": 11,
+      "product_slug": "atf",
+      "product": "Aviation Turbine Fuel",
+      "source_product": "ATF",
+      "unit": "'000 MT",
+      "quantity_kt": 1426.74,
+      "provisional": false,
+      "updated_date": "2026-12-18"
+    },
+    {
+      "period": "2026-11",
+      "year": 2026,
+      "month": 11,
+      "product_slug": "bitumen",
+      "product": "Bitumen",
+      "source_product": "BITUMEN",
+      "unit": "'000 MT",
+      "quantity_kt": 452.38,
+      "provisional": false,
+      "updated_date": "2026-12-18"
+    },
+    {
+      "period": "2026-11",
+      "year": 2026,
+      "month": 11,
+      "product_slug": "fuel-oil",
+      "product": "Fuel Oil / LSHS",
+      "source_product": "LSHS",
+      "unit": "'000 MT",
+      "quantity_kt": 46.97,
+      "provisional": false,
+      "updated_date": "2026-12-18"
+    },
+    {
+      "period": "2026-11",
+      "year": 2026,
+      "month": 11,
+      "product_slug": "hsd-others",
+      "product": "HSD Others",
+      "source_product": "HSD Others",
+      "unit": "'000 MT",
+      "quantity_kt": 1873.73,
+      "provisional": false,
+      "updated_date": "2026-12-18"
+    },
+    {
+      "period": "2026-11",
+      "year": 2026,
+      "month": 11,
+      "product_slug": "hsd-vi",
+      "product": "HSD-VI",
+      "source_product": "HSD-VI",
+      "unit": "'000 MT",
+      "quantity_kt": 8408.86,
+      "provisional": false,
+      "updated_date": "2026-12-18"
+    },
+    {
+      "period": "2026-11",
+      "year": 2026,
+      "month": 11,
+      "product_slug": "ldo",
+      "product": "Light Diesel Oil",
+      "source_product": "LDO",
+      "unit": "'000 MT",
+      "quantity_kt": 58.61,
+      "provisional": false,
+      "updated_date": "2026-12-18"
+    },
+    {
+      "period": "2026-11",
+      "year": 2026,
+      "month": 11,
+      "product_slug": "lpg",
+      "product": "Liquefied Petroleum Gas",
+      "source_product": "LPG",
+      "unit": "'000 MT",
+      "quantity_kt": 1197.62,
+      "provisional": false,
+      "updated_date": "2026-12-18"
+    },
+    {
+      "period": "2026-11",
+      "year": 2026,
+      "month": 11,
+      "product_slug": "lubricants",
+      "product": "Lubricants & Greases",
+      "source_product": "LUBES",
+      "unit": "'000 MT",
+      "quantity_kt": 129.94,
+      "provisional": false,
+      "updated_date": "2026-12-18"
+    },
+    {
+      "period": "2026-11",
+      "year": 2026,
+      "month": 11,
+      "product_slug": "ms-others",
+      "product": "MS Others",
+      "source_product": "MS Others",
+      "unit": "'000 MT",
+      "quantity_kt": 265.42,
+      "provisional": false,
+      "updated_date": "2026-12-18"
+    },
+    {
+      "period": "2026-11",
+      "year": 2026,
+      "month": 11,
+      "product_slug": "ms-vi",
+      "product": "MS-VI",
+      "source_product": "MS-VI",
+      "unit": "'000 MT",
+      "quantity_kt": 4192.04,
+      "provisional": false,
+      "updated_date": "2026-12-18"
+    },
+    {
+      "period": "2026-11",
+      "year": 2026,
+      "month": 11,
+      "product_slug": "naphtha",
+      "product": "Naphtha",
+      "source_product": "NAPHTHA",
+      "unit": "'000 MT",
+      "quantity_kt": 1144.81,
+      "provisional": false,
+      "updated_date": "2026-12-18"
+    },
+    {
+      "period": "2026-11",
+      "year": 2026,
+      "month": 11,
+      "product_slug": "others",
+      "product": "Others",
+      "source_product": "Others",
+      "unit": "'000 MT",
+      "quantity_kt": 2984.33,
+      "provisional": false,
+      "updated_date": "2026-12-18"
+    },
+    {
+      "period": "2026-11",
+      "year": 2026,
+      "month": 11,
+      "product_slug": "rpc-petcoke",
+      "product": "RPC/Petcoke",
+      "source_product": "RPC/Petcoke",
+      "unit": "'000 MT",
+      "quantity_kt": 1259.55,
+      "provisional": false,
+      "updated_date": "2026-12-18"
+    },
+    {
+      "period": "2026-11",
+      "year": 2026,
+      "month": 11,
+      "product_slug": "sko",
+      "product": "Superior Kerosene Oil",
+      "source_product": "SKO",
+      "unit": "'000 MT",
+      "quantity_kt": 77.32,
+      "provisional": false,
+      "updated_date": "2026-12-18"
     }
   ]
 }

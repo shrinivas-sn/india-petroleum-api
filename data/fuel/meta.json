@@ -1,11 +1,11 @@
 {
   "source": "PPAC",
   "attribution": "Source: Petroleum Planning & Analysis Cell (PPAC), Ministry of Petroleum and Natural Gas, Government of India",
-  "source_url": "https://ppac.gov.in/uploads/page-images/1798004746_PP_9_a_DailyPriceMSHSD_Metro_23.12.2026.pdf",
-  "source_posted_date": "2026-12-23",
-  "sha256": "7c261aa0eddfaded1795d866bfed352563c716df8970bb969230a4f5ce01994a",
-  "fetched_at": "2026-12-23T10:00:24.757Z",
+  "source_url": "https://ppac.gov.in/uploads/page-images/1798090196_PP_9_a_DailyPriceMSHSD_Metro_24.12.2026.pdf",
+  "source_posted_date": "2026-12-24",
+  "sha256": "8cdbbe93427b5877854430a94ef236fcce4f47f5380adee9701a7d248a8236b0",
+  "fetched_at": "2026-12-24T10:24:22.737Z",
   "first_date": "2017-06-16",
-  "last_date": "2026-12-23",
-  "day_count": 3478
+  "last_date": "2026-12-24",
+  "day_count": 3479
 }

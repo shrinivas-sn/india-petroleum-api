@@ -60,6 +60,8 @@
 - 2026-12-07 verify: all six lenses re-reviewed at 729a839 (third round, over the cap of 2, because STATUS asked for it after the merge of main): 0 blockers, 2 majors, 5 minors open in reviews.md.
   Lead's answer to the majors, rows left open for the owner at Accept: identity.json matches the generator (`sync-identity.js --check` -> OK 1 projects, exit 0); the spec and menu links are removed on purpose (api-projects/CONVENTIONS.md, Footer and GEO rules).
   Next: owner accepts the result; DATA_GOV_API_KEY secret still missing.
+- 2026-12-25 job change: fix the slow start in address-parser and petroleum, reduce my vercel usage
+- 2026-12-25 tiny change: fix the slow start in address-parser and petroleum, reduce my vercel usage (parks the open change job at foundation; baseline: test exit 0, 0 failing lines; build none)
 
 ## Problems
 

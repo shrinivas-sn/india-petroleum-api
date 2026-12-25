@@ -1,12 +1,12 @@
 {
-  "summary": "Why the India Petroleum API exists: official daily petrol and diesel prices for four metros since 2017 as JSON, who built it, and how to report issues.",
-  "problem": "PPAC publishes daily petrol and diesel retail prices for Delhi, Mumbai, Chennai and Kolkata in a PDF table that grows every day. Charting price history or checking a past date means downloading and parsing that file.",
-  "whyBuilt": "I built this API so the full daily history since 16 June 2017 is one keyless request away, with every price change marked.",
+  "summary": "Official daily petrol and diesel prices for four metros since 2017 and monthly PPAC petroleum statistics since 2022 as free, keyless JSON.",
+  "problem": "PPAC publishes daily petrol and diesel retail prices for Delhi, Mumbai, Chennai and Kolkata in a PDF table that grows every day, and monthly consumption, refinery production and trade statistics in separate data.gov.in tables. Charting history or comparing periods means fetching and reconciling those files.",
+  "whyBuilt": "I built this API so both the daily metro price history since 16 June 2017 and the monthly PPAC statistics since April 2022 are one keyless request away, with every price change marked.",
   "audiences": [
     "Developers of fuel, finance and logistics apps",
-    "Journalists and analysts tracking fuel prices",
-    "Students and researchers studying energy prices"
+    "Journalists and analysts tracking fuel prices and petroleum demand",
+    "Students and researchers studying energy prices and trade"
   ],
-  "howMade": "A scheduled job downloads PPAC's metro price PDF every three hours, rejects the data if a day is missing, repeated or implausible, and commits the new rows.",
-  "updated": "2026-12-02"
+  "howMade": "A scheduled job downloads PPAC's metro price PDF every three hours and validates continuity before committing new rows. A separate scheduled job fetches PPAC's monthly consumption, production and trade tables via a Mumbai relay and commits validated JSON snapshots.",
+  "updated": "2026-12-25"
 }

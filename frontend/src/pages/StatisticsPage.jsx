@@ -140,8 +140,8 @@ export default function StatisticsPage() {
       <p className="measure">
         Official monthly India petroleum consumption, refinery production, and crude or product imports and exports from{' '}
         {'Petroleum Planning & Analysis Cell (PPAC)'} via data.gov.in ({meta?.first_period} to {meta?.last_period}).
-        Quantities are in thousand metric tonnes (<code>&apos;000 MT</code>); trade values are in{' '}
-        <code>Rs crore</code> and <code>US$ million</code>.
+        Quantities are in thousand metric tonnes (<code className="unit-code">&apos;000 MT</code>); trade values are in{' '}
+        <code className="unit-code">Rs crore</code> and <code className="unit-code">US$ million</code>.
       </p>
 
       {statusState.notice && (

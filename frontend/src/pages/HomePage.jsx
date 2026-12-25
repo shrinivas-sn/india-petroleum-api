@@ -50,14 +50,16 @@ export default function HomePage() {
         <div className="hero__text">
           <h1>Petrol and diesel price API for India: four metros, daily since 2017</h1>
           <p className="lede">
-            The figures are PPAC&rsquo;s published metro price table, stored as JSON. The API answers from those files
-            and never calls PPAC when you ask, so it stays up when PPAC&rsquo;s site is slow. No key, no signup.
+            The figures are PPAC&rsquo;s published metro price table and monthly petroleum statistics, stored as JSON. The
+            API answers from those files and never calls PPAC when you ask, so it stays up when PPAC&rsquo;s site is
+            slow. No key, no signup.
           </p>
           <p>
             <Link className="button" to="/playground">
               Try a request in the playground
             </Link>{' '}
-            <Link to="/petrol-price-history">Petrol and diesel price history in India (four metros)</Link>
+            <Link to="/petrol-price-history">Price history</Link> &middot;{' '}
+            <Link to="/statistics">Monthly statistics</Link>
           </p>
         </div>
         <div>

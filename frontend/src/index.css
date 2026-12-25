@@ -129,6 +129,17 @@ code {
   border-radius: 3px;
 }
 
+p code,
+li code,
+td code {
+  overflow-wrap: anywhere;
+}
+
+code.unit-code {
+  white-space: nowrap;
+  overflow-wrap: normal;
+}
+
 :focus-visible {
   outline: 3px solid var(--focus);
   outline-offset: 2px;

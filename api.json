@@ -6,7 +6,7 @@
   "category": "Energy",
   "repo": "https://github.com/shrinivas-sn/india-petroleum-api",
   "source": {
-    "name": "Petroleum Planning & Analysis Cell (PPAC), Ministry of Petroleum and Natural Gas — RSP of Petrol and Diesel in Metro Cities since 16.6.2017 (daily PDF)",
+    "name": "Petroleum Planning & Analysis Cell (PPAC), Ministry of Petroleum and Natural Gas — daily metro RSP PDF since 16.6.2017 and monthly consumption, production and trade statistics (via data.gov.in)",
     "url": "https://ppac.gov.in/retail-selling-price-rsp-of-petrol-diesel-and-domestic-lpg/rsp-of-petrol-and-diesel-in-metro-cities-since-16-6-2017",
     "license": "PPAC terms: material may be reproduced free of charge if reproduced accurately, not in a misleading context, and with the source prominently acknowledged (https://ppac.gov.in/terms-conditions)."
   },

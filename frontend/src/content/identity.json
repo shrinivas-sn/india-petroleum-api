@@ -60,7 +60,7 @@
     "name": "India Petroleum API",
     "repo": "https://github.com/shrinivas-sn/india-petroleum-api",
     "portal": "https://india-petroleum-api.vercel.app",
-    "sourceName": "Petroleum Planning & Analysis Cell (PPAC), Ministry of Petroleum and Natural Gas — RSP of Petrol and Diesel in Metro Cities since 16.6.2017 (daily PDF)",
+    "sourceName": "Petroleum Planning & Analysis Cell (PPAC), Ministry of Petroleum and Natural Gas — daily metro RSP PDF since 16.6.2017 and monthly consumption, production and trade statistics (via data.gov.in)",
     "sourceUrl": "https://ppac.gov.in/retail-selling-price-rsp-of-petrol-diesel-and-domestic-lpg/rsp-of-petrol-and-diesel-in-metro-cities-since-16-6-2017",
     "sourceLicense": "PPAC terms: material may be reproduced free of charge if reproduced accurately, not in a misleading context, and with the source prominently acknowledged (https://ppac.gov.in/terms-conditions).",
     "notProvided": [
@@ -86,6 +86,11 @@
       "name": "India Census 2011 Demographics API",
       "portal": "https://india-census-2011-api.vercel.app",
       "oneLiner": "Free, keyless REST API for India Census 2011 Primary Census Abstract (PCA) demographics across 35 States/UTs and 640 Districts (Total, Rural, Urban)"
+    },
+    {
+      "name": "India Company Master Data (MCA) Lookup API",
+      "portal": "https://india-company-master-api.vercel.app",
+      "oneLiner": "Free, keyless REST API for Ministry of Corporate Affairs (MCA) company master lookup by CIN, name prefix, or state."
     },
     {
       "name": "India Criminal Law Crosswalk API",
@@ -156,6 +161,11 @@
       "name": "India Railway Station Directory API",
       "portal": "https://india-railway-stations-api.vercel.app",
       "oneLiner": "Free, keyless REST API serving Indian railway station codes, names, zones, states, and coordinates."
+    },
+    {
+      "name": "India Road Accidents API",
+      "portal": "https://india-road-accidents-api.vercel.app",
+      "oneLiner": "Free, keyless REST API for road accidents, deaths and injuries in India by state, city, cause, month and time of day, from official MoRTH tables."
     },
     {
       "name": "India RTO Directory & Vehicle Registration API",

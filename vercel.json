@@ -33,35 +33,35 @@
     },
     {
       "source": "/v1/prices(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=300" }]
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=3600" }]
     },
     {
       "source": "/v1/cities",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=300" }]
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=3600" }]
     },
     {
       "source": "/v1/meta",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=300" }]
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=3600" }]
     },
     {
       "source": "/v1/consumption(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=300" }]
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=3600" }]
     },
     {
       "source": "/v1/production(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=300" }]
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=3600" }]
     },
     {
       "source": "/v1/trade(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=300" }]
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=3600" }]
     },
     {
       "source": "/v1/products(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=300" }]
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=3600" }]
     },
     {
       "source": "/v1/stats/latest",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=300" }]
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=3600" }]
     },
     {
       "source": "/assets/(.*)",

@@ -1,3 +1,4 @@
+import Credit from './components/Credit';
 import RelatedApis from './components/RelatedApis';
 import { useEffect } from 'react';
 import { Route, Routes, useLocation } from 'react-router-dom';
@@ -52,6 +53,7 @@ export function AppContent() {
           </Routes>
         </ErrorBoundary>
       </main>
+      <Credit />
       <RelatedApis />
       <Footer />
     </div>

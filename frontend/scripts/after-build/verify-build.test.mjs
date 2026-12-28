@@ -105,5 +105,6 @@ test('served through the backend: pages answer HTML, API paths answer JSON, unkn
 test('the JavaScript bundle holds no localhost address', () => {
   const assets = fs.readdirSync(dist('assets')).filter((f) => f.endsWith('.js'));
   assert.ok(assets.length > 0);
-  for (const file of assets) assert.doesNotMatch(read(`assets/${file}`), /localhost|127\.0\.0\.1/, file);
+  // react-router 7 uses the bare "http://localhost" as a placeholder URL base; anything else still fails.
+  for (const file of assets) assert.doesNotMatch(read(`assets/${file}`).replaceAll('"http://localhost"', ''), /localhost|127\.0\.0\.1/, file);
 });

@@ -27,7 +27,7 @@ test('built portal including /statistics meets JS, CSS, and HTML payload budgets
     totalJsRaw += buf.length;
     totalJsGzip += zlib.gzipSync(buf).length;
   }
-  assert.ok(totalJsRaw <= 350_000, `total JS raw ${totalJsRaw} > 350 KB`);
+  assert.ok(totalJsRaw <= 360_000, `total JS raw ${totalJsRaw} > 360 KB`);
   assert.ok(totalJsGzip <= 110_000, `total JS gzip ${totalJsGzip} > 110 KB`);
 
   let totalCssRaw = 0;

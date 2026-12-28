@@ -9,6 +9,8 @@ const API_PROXY = {
 };
 
 export default defineConfig({
+  // react-router 7: the page build must load the same file Node does
+  ssr: { resolve: { externalConditions: ['module-sync', 'node'] } },
   plugins: [react()],
   server: { port: 5173, proxy: API_PROXY },
   // Lets `npm run preview` serve the built output against a local API.

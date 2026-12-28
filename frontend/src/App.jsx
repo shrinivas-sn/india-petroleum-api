@@ -1,3 +1,4 @@
+import RelatedApis from './components/RelatedApis';
 import { useEffect } from 'react';
 import { Route, Routes, useLocation } from 'react-router-dom';
 import DataBanner from './components/DataBanner';
@@ -51,6 +52,7 @@ export function AppContent() {
           </Routes>
         </ErrorBoundary>
       </main>
+      <RelatedApis />
       <Footer />
     </div>
   );

@@ -1,3 +1,5 @@
+import { withMoreApis } from './more-apis.mjs';
+
 export function stripHtml(html) {
   return String(html || '')
     .replace(/<script[\s\S]*?<\/script>/gi, ' ')
@@ -83,7 +85,11 @@ export function buildAboutPageGraph({ identity, about, title }) {
   };
 }
 
-export function buildLlmsTxt({ manifest, guides = [], portalUrl, identity }) {
+export function buildLlmsTxt(...args) {
+  return withMoreApis(baseLlmsTxt(...args));
+}
+
+function baseLlmsTxt({ manifest, guides = [], portalUrl, identity }) {
   const portal = (portalUrl || identity?.project?.portal || manifest?.deploy?.portal_url || '').replace(/\/+$/, '');
   const apiBase = (manifest?.deploy?.api_base_url || portal).replace(/\/+$/, '');
   const apiRoutes = (manifest?.routes || []).filter((r) => r.kind === 'api');

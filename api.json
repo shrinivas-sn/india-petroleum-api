@@ -68,7 +68,7 @@
     "targets": [
       {
         "repo": "public-apis/public-apis",
-        "pr": 9777,
+        "pr": null,
         "row": {
           "title": "India Fuel Prices",
           "url": "https://india-petroleum-api.vercel.app/docs",

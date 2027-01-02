@@ -1222,3 +1222,11 @@ code.unit-code {
   padding-top: var(--space-4);
   font-size: 0.875rem;
 }
+
+/* Tap targets of at least 24px on phones (WCAG 2.2). :where keeps utility classes in charge. */
+@media (max-width: 640px) {
+  :where(button, select, input:not([type='checkbox'], [type='radio']), nav a, header a) { min-height: 24px; }
+  :where(nav a, header a) { display: inline-flex; align-items: center; }
+}
+
+.related-apis { box-sizing: border-box; width: 100%; max-width: 1136px; margin-inline: auto; padding: 1rem 1rem 1.5rem; }
